@@ -207,6 +207,6 @@ It may also be ideal to use commands (such as [playSound](https://community.bist
 `tacr_sfx_banzai`  
 `x\tacr\addons\sounds\effects\banzai.ogg`
 
-Punji Trap  
-- `tacr_sfx_punjitrap`  
+- Punji Trap  
+`tacr_sfx_punjitrap`  
 `x\tacr\addons\sounds\effects\punjitrap.ogg`
