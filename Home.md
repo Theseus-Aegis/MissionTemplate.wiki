@@ -1,4 +1,4 @@
-# **Theseus Mission Template**
+# **Theseus Mission Template Wiki**
 Here you will find guides on how to set up your mission for Theseus use, general mission making tips & tricks, as well as a Resources page where you can easier browser the content available in the TAC Resources mod, and use it in your missions.
 
 ### Contents
