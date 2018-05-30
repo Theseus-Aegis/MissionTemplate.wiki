@@ -200,7 +200,7 @@ Note that the sound is local. If player A enters the trigger, and player B enter
 
 ## Effects
 Effects can be used in similar ways as ambient sounds, as in you can set up a trigger to play the sound.  
-It may also be ideal to use commands (such as [playSound](https://community.bistudio.com/wiki/playSound) or [playSound3D](https://community.bistudio.com/wiki/playSound3D)) to play a sound however, as it can give more control.  
+It may also be ideal to use commands (such as [playSound](https://community.bistudio.com/wiki/playSound) or [playSound3D](https://community.bistudio.com/wiki/playSound3D)) to play a sound instead, as it can give more control.  
 
 ### Classnames & Paths
 - Banzai Attack  
