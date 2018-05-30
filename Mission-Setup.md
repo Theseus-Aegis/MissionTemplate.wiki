@@ -53,9 +53,9 @@ When saving a mission, try and follow this naming convention, as it makes it eas
 - **Campaign missions:** `tac_ca_CampaignName01_MissionName`  
 Replace CampaginName with the name of your campaign. 01 indicates which number the mission is in the campaign (1st, 2nd, 3rd mission etc.). MissionName is the name of the mission itself.
 - **Contract missions:** `tac_co_MissionName`  
-Contracts are normal one-off missions that still uses Chronos, the persistence system we use.
+Contracts are normal one-off missions that still uses Apollo, the persistence system we use.
 - **Non-Contract missions:** `tac_nco_MissionName`  
-Non-Contracts are missions that do not use Chronos, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
+Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
 - **Gimmicks:** `tac_gim_MissionName`  
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting.
 
@@ -68,3 +68,12 @@ With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(
 ![Save Custom Composition](https://i.imgur.com/7TgwTZ8.png)  
 Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.  
 Additionally, the composition doesn't save the files such as `description.ext`, `initPlayerLocal.sqf` etc., so they will still need to be manually copied into your missions.
+
+
+
+## Disabling Apollo / Persistence
+Apollo is the persistence system we use. It allows us to save your current position as well as loadout across missions. It even allows us to save vehicles, and their contents!  
+However, for some mission types (Non-Contracts & Gimmicks) you'll want to disable Apollo.  
+To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
+Change `force tac_apollo_enabled = true;` from `true` to `false`.  
+Do remember that you'll now need to assign gear to units yourself.
