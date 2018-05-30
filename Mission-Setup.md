@@ -1,12 +1,20 @@
 _Work in progress_
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
+- [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
+- [Importing the required files from the template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-the-required-files-from-the-template)
+- [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention)
+- [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
+
+
 ## Initial Setup
 To set up your mission, first download the latest version of the Mission Template:  
 https://github.com/Theseus-Aegis/MissionTemplate/releases  
 Once downloaded, extract the files from the zip. You should have a folder named `TAC_Mission_Template_vXXX.VR` (XXX being the version number). Put this folder into your Arma 3 mission directory:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\`  
 (You can also choose `mpmissions` folder instead. Additionally, I usually put the template inside it's own folder named `_Templates` in order to seperate it from the rest of the missions saved here)
+
+
 
 ## Copying and pasting the template into your mission
 Hop in game and open the Eden Editor, then load the downloaded template.  
@@ -15,6 +23,41 @@ You should now have a mission that looks somewhat like this:
 Open your map (default key `M`), then click and drag to select everything. You need to do this from the map, as markers are not visible in the 3D editor, and you need to make sure the Respawn marker is selected.  
 From here, you can copy everything (`CTRL+C`).  
 Once you've copied everything, you can then start a new mission on the map you want. Once loaded, paste (`CTRL+V`) the template in. Confirm that you got everything (Units, Headless Client modules, Zeus/Game Master module, Spectator Screen & the Respawn Marker)
+
+You can now start making your mission. Think of an objective, plop down some enemies and off you go!
+
+
+
+## Importing & the required files from the template
+Theseus missions will need the required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
+Make sure you've saved your mission first, as otherwise there won't be a mission folder for you to copy these files into.  
+Go to wherever you've saved the Mission Template, and select everything except for the `mission.sqm` file:  
+![Selection of files](https://i.imgur.com/lvrSpEz.png)  
+Copy these files and then paste them into your new mission you are making. (Remember, you need to save your mission before it has a folder. The folder will be in your Arma 3 mission directory, as explained in the [initial setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)).
+
+Once the files have been copied over, you'll need to edit some of them.  
+First you'll want to open `description.ext`.  
+Edit the `OnLoadName` to have the name of your mission.  
+Edit the `OnLoadMission` to have a small summary. This is the text under the loading image. Keep it short, make a pun or whatever.  
+Finally, edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`
+
+Next, go to your `functions` folder and open `fn_briefing.sqf`.
+Edit BLUFOR briefing to contain the information. It is a good idea to have your briefing here as well, as it means you won't have to minimize the game to check certain details in the briefing.
+
+Once you've edited `description.ext` and `fn_briefing.sqf`, you're good to go.
+
+## Naming Convention
+When saving a mission, try and follow this naming convention, as it makes it easier for server admins to sort through and figure out which mission is which:  
+- **Campaign missions:** `tac_ca_CampaignName01_MissionName`  
+Replace CampaginName with the name of your campaign. 01 indicates which number the mission is in the campaign (1st, 2nd, 3rd mission etc.). MissionName is the name of the mission itself.
+- **Contract missions:** `tac_co_MissionName`  
+Contracts are normal one-off missions that still uses Chronos, the persistence system we use.
+- **Non-Contract missions:** `tac_nco_MissionName`  
+Non-Contracts are missions that do not use Chronos, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
+- **Gimmicks:** `tac_gim_MissionName`  
+These are gimmicky gamemodes, and can be anything from racing to wild west shooting.
+
+
 
 ## Saving the template as a custom composition
 Instead of loading the mission template and copy-pasting every time you want to make a new mission, you can instead save the template as a custom composition. To do this, start by selecting everything (don't forget the Respawn marker!).  
