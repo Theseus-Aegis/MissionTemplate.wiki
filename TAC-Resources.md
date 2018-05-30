@@ -8,13 +8,18 @@ This wiki page will have previews of the different files the mod adds, as well a
   * [Maps](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#maps)
   * [Signs](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#signs)
 * [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
+  * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
+  * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
 ---
 # Images
 To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the objects attributes, and then at the bottom insert the image path.
 
 ![Example](https://i.imgur.com/LPtL9QT.png)
+
+Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources, then using the above Eden attribute will not work on servers due to a BI bug).
 ## Maps
 ### Whiteboard maps
+These images are intended to be used on the whiteboard object, and may not show up correctly if used on other objects.
 <details><summary>Bukovina</summary>
 
 **Path:**
@@ -162,3 +167,41 @@ To add an image to an object, such as a sign or a whiteboard, the easiest way is
 
 ---
 # Sounds
+_Note: Currently no previews available here, will just have to try them out ingame._
+
+## Ambience
+There's different ways to use ambient sound effects. The most simple way to use them would be to use a trigger, which is set to play a selected SFX sound. SFX sounds automatically loop and are 3D positioned, so they're handy for ambience such as radio chatter coming from a radio object, without needing to write scripts that loop.
+An example on how to use the radio chatter sound:
+Place your "source" object emitting the sound (eg a radio), and a trigger with a radius of 25m inside the radio.
+
+![Example](https://i.imgur.com/lfKgMQ0.png)
+
+Next, open the trigger settings.  
+Set the activation to `Any Player`, make it repeatable, and then in the condition put in `player in thisList`  
+Finally go to the bottom, under `Trigger: Effects` and under SFX choose the sound you want to be played.
+
+![Example](https://i.imgur.com/BAYeWUW.png)
+
+Now, when a player enters the trigger area, the sound will start playing. It will automatically loop when finished, and if the player leaves the trigger the sound will stop. Setting the trigger to repeatable means that if the player enters the area again, the sound will continue.  
+Note that the sound is local. If player A enters the trigger, and player B enters the trigger 10 seconds later, they will not hear the exact same thing. It could be possible to play around with `playSound3D`, which is executed on the server, however then you'll need to start making a script that loops by itself. For the simple purpose of something like radio chatter, the method explained above works fine.
+
+### Paths & Classnames
+Radio Chatter - Chinese (Classname: `tacr_amb_radiochatter_chi`)  
+`x\tacr\addons\sounds\ambience\radiochatter_chi.ogg`
+
+Radio Chatter - English (Classname: `tacr_amb_radiochatter_eng`)  
+`x\tacr\addons\sounds\ambience\radiochatter_eng.ogg`
+
+Radio Chatter - Russian (Classname: `tacr_amb_radiochatter_rus`)  
+`x\tacr\addons\sounds\ambience\radiochatter_rus.ogg`
+
+## Effects
+Effects can be used in similar ways as ambient sounds, as in you can set up a trigger to play the sound.  
+It may also be ideal to use commands (such as [playSound](https://community.bistudio.com/wiki/playSound) or [playSound3D](https://community.bistudio.com/wiki/playSound3D)) to play a sound however, as it can give more control.  
+
+### Paths & Classnames
+Banzai Attack (Classname: `tacr_sfx_banzai.ogg`)  
+`x\tacr\addons\sounds\effects\banzai.ogg`
+
+Punji Trap (Classname: `tacr_sfx_punjitrap.ogg`)  
+`x\tacr\addons\sounds\effects\punjitrap.ogg`
