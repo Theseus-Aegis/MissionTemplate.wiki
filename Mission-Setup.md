@@ -2,7 +2,7 @@ _Work in progress_
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
 - [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
-- [Importing the required files from the template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-the-required-files-from-the-template)
+- [Importing and editing the required files from the template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template)
 - [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention)
 - [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
 
@@ -28,7 +28,7 @@ You can now start making your mission. Think of an objective, plop down some ene
 
 
 
-## Importing & the required files from the template
+## Importing & editing the required files from the template
 Theseus missions will need the required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
 Make sure you've saved your mission first, as otherwise there won't be a mission folder for you to copy these files into.  
 Go to wherever you've saved the Mission Template, and select everything except for the `mission.sqm` file:  
