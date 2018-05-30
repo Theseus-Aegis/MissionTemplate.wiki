@@ -1,1 +1,1 @@
-Welcome to the MissionTemplate wiki!
+Welcome to the Theseus Mission Wiki!
