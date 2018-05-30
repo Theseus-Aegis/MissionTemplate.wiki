@@ -167,7 +167,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 ---
 # Sounds
-_Note: Currently no previews available here, will just have to try them out ingame._
+_Note: Currently no previews available for sounds, so will just have to try them out ingame._
 
 ## Ambience
 There's different ways to use ambient sound effects. The most simple way to use them would be to use a trigger, which is set to play a selected SFX sound. SFX sounds automatically loop and are 3D positioned, so they're handy for ambience such as radio chatter coming from a radio object, without needing to write scripts that loop.
