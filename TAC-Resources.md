@@ -2,7 +2,7 @@
 ---
 **TAC Resources** is a collection of resources, such as images and sound files, that mission makers can use for their missions without having to increase the size of the mission itself.
 
-This wiki page will have previews of the different files the mod adds, as well as the path so they are easy to copy-paste into your missions.  
+This wiki page will have previews of the different files the mod adds, as well as the paths and classnames so they are easy to copy-paste into your missions.  
 #### Contents
 * [Images](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#images)
   * [Maps](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#maps)
@@ -12,7 +12,7 @@ This wiki page will have previews of the different files the mod adds, as well a
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
 ---
 # Images
-To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the objects attributes, and then at the bottom insert the image path.
+To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the object's attributes, and then at the bottom insert the image path.
 
 ![Example](https://i.imgur.com/LPtL9QT.png)
 
