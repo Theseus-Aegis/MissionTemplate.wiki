@@ -1,4 +1,3 @@
-_Work in progress_
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
 - [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
