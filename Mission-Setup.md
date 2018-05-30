@@ -44,7 +44,7 @@ Edit the `OnLoadMission` to have a small summary. This is the text under the loa
 Finally, edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
-Edit BLUFOR briefing to contain the information. It is a good idea to have your briefing here as well, as it means you won't have to minimize the game to check certain details in the briefing.
+Edit BLUFOR briefing to contain the information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details in the for the mission. This is especially true for Non-Contracts / Backup missions where there may not be a briefing page on the website.
 
 Once you've edited `description.ext` and `fn_briefing.sqf`, you're good to go.
 
