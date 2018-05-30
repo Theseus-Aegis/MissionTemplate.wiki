@@ -16,7 +16,7 @@ To add an image to an object, such as a sign or a whiteboard, the easiest way is
 
 ![Example](https://i.imgur.com/LPtL9QT.png)
 
-Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources, then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668)).
+Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668)).
 ## Maps
 ### Whiteboard maps
 These images are intended to be used on the whiteboard object, and may not show up correctly if used on other objects.
