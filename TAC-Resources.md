@@ -136,5 +136,29 @@ To add an image to an object, such as a sign or a whiteboard, the easiest way is
 </details>
 
 ## Signs
+<details><summary>Armory</summary>
+
+**Path:**
+`x\tacr\addons\images\signs\armory.paa`
+
+![](https://i.imgur.com/ydDQwGe.png)
+</details>
+
+<details><summary>Armory & Briefing</summary>
+
+**Path:**
+`x\tacr\addons\images\signs\armorybriefing.paa`
+
+![](https://i.imgur.com/D1b0Anv.png)
+</details>
+
+<details><summary>Briefing</summary>
+
+**Path:**
+`x\tacr\addons\images\signs\briefing.paa`
+
+![](https://i.imgur.com/bpkZmM2.png)
+</details>
+
 ---
 # Sounds
