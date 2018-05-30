@@ -19,6 +19,7 @@ Once downloaded, extract the files from the zip. You should have a folder named 
 ## Copying and pasting the template into your mission
 Hop in game and open the Eden Editor, then load the downloaded template.  
 You should now have a mission that looks somewhat like this:  
+
 ![Mission Template](https://i.imgur.com/5ovWcxb.png)  
 Open your map (default key `M`), then click and drag to select everything. You need to do this from the map, as markers are not visible in the 3D editor, and you need to make sure the Respawn marker is selected.  
 From here, you can copy everything (`CTRL+C`).  
@@ -32,6 +33,7 @@ You can now start making your mission. Think of an objective, plop down some ene
 Theseus missions will need the required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
 Make sure you've saved your mission first, as otherwise there won't be a mission folder for you to copy these files into.  
 Go to wherever you've saved the Mission Template, and select everything except for the `mission.sqm` file:  
+
 ![Selection of files](https://i.imgur.com/lvrSpEz.png)  
 Copy these files and then paste them into your new mission you are making. (Remember, you need to save your mission before it has a folder. The folder will be in your Arma 3 mission directory, as explained in the [initial setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)).
 
@@ -62,6 +64,7 @@ These are gimmicky gamemodes, and can be anything from racing to wild west shoot
 ## Saving the template as a custom composition
 Instead of loading the mission template and copy-pasting every time you want to make a new mission, you can instead save the template as a custom composition. To do this, start by selecting everything (don't forget the Respawn marker!).  
 With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(2)_ and then `Save New Composition` _(3)_. Once saved, you can now go to your custom compositions, select the saved template, and then put it in your mission.  
+
 ![Save Custom Composition](https://i.imgur.com/7TgwTZ8.png)  
 Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.  
 Additionally, the composition doesn't save the files such as `description.ext`, `initPlayerLocal.sqf` etc., so they will still need to be manually copied into your missions.
