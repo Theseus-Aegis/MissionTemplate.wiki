@@ -172,7 +172,8 @@ _Note: Currently no previews available for sounds, so will just have to try them
 ## Ambience
 There's different ways to use ambient sound effects. The most simple way to use them would be to use a trigger, which is set to play a selected SFX sound. SFX sounds automatically loop and are 3D positioned, so they're handy for ambience such as radio chatter coming from a radio object, without needing to write scripts that loop.
 An example on how to use the radio chatter sound:
-Place your "source" object emitting the sound (eg a radio), and a trigger with a radius of 25m inside the radio. The radius can be changed, and you may consider doing it depending on where your object is. The sound doesn't care much about buildings, so if your radio is inside a house, you may want a smaller radius instead for example.
+Place your "source" object emitting the sound (eg a radio), and a trigger with a radius of 25m inside the radio.  
+The radius can be changed, and you may consider doing it depending on where your object is. The sound doesn't care much about buildings, so if your radio is inside a house, you may want a smaller radius instead for example.
 
 ![Example](https://i.imgur.com/lfKgMQ0.png)
 
