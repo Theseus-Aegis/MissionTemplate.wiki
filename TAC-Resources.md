@@ -185,23 +185,28 @@ Finally go to the bottom, under `Trigger: Effects` and under SFX choose the soun
 Now, when a player enters the trigger area, the sound will start playing. It will automatically loop when finished, and if the player leaves the trigger the sound will stop. Setting the trigger to repeatable means that if the player enters the area again, the sound will continue.  
 Note that the sound is local. If player A enters the trigger, and player B enters the trigger 10 seconds later, they will not hear the exact same thing. It could be possible to play around with `playSound3D`, which is executed on the server, however then you'll need to start making a script that loops by itself. For the simple purpose of something like radio chatter, the method explained above works fine.
 
-### Paths & Classnames
-Radio Chatter - Chinese (Classname: `tacr_amb_radiochatter_chi`)  
+### Classnames & Paths
+- Radio Chatter - Chinese  
+`tacr_amb_radiochatter_chi`  
 `x\tacr\addons\sounds\ambience\radiochatter_chi.ogg`
 
-Radio Chatter - English (Classname: `tacr_amb_radiochatter_eng`)  
+- Radio Chatter - English  
+`tacr_amb_radiochatter_eng`  
 `x\tacr\addons\sounds\ambience\radiochatter_eng.ogg`
 
-Radio Chatter - Russian (Classname: `tacr_amb_radiochatter_rus`)  
+- Radio Chatter - Russian  
+`tacr_amb_radiochatter_rus`  
 `x\tacr\addons\sounds\ambience\radiochatter_rus.ogg`
 
 ## Effects
 Effects can be used in similar ways as ambient sounds, as in you can set up a trigger to play the sound.  
 It may also be ideal to use commands (such as [playSound](https://community.bistudio.com/wiki/playSound) or [playSound3D](https://community.bistudio.com/wiki/playSound3D)) to play a sound however, as it can give more control.  
 
-### Paths & Classnames
-Banzai Attack (Classname: `tacr_sfx_banzai.ogg`)  
+### Classnames & Paths
+- Banzai Attack  
+`tacr_sfx_banzai`  
 `x\tacr\addons\sounds\effects\banzai.ogg`
 
-Punji Trap (Classname: `tacr_sfx_punjitrap.ogg`)  
+Punji Trap  
+- `tacr_sfx_punjitrap`  
 `x\tacr\addons\sounds\effects\punjitrap.ogg`
