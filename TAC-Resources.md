@@ -22,7 +22,7 @@ Note: If you use custom images located in the mission directory (As in _not_ par
 These images are intended to be used on the whiteboard object, and may not show up correctly if used on other objects.
 <details><summary>Bukovina</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_bukovina.paa`
 
 ![](https://i.imgur.com/Z2TuYW1.png)
@@ -30,7 +30,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Bystrica</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_bystrica.paa`
 
 ![](https://i.imgur.com/O152TXG.png)
@@ -38,7 +38,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Chernarus</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_chernarus.paa`
 
 ![](https://i.imgur.com/aBTrMWB.png)
@@ -46,7 +46,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Dingor</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_dingor.paa`
 
 ![](https://i.imgur.com/WlTIT1I.png)
@@ -54,7 +54,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Isla Abramia</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_abramia.paa`
 
 ![](https://i.imgur.com/Eo27sCh.png)
@@ -62,7 +62,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Isla Duala</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_duala.paa`
 
 ![](https://i.imgur.com/4ppHJjf.png)
@@ -70,7 +70,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Lingor</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_lingor.paa`
 
 ![](https://i.imgur.com/Zu0ip6x.png)
@@ -78,7 +78,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Lythium</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_lythium.paa`
 
 ![](https://i.imgur.com/EWpG8Hm.png)
@@ -86,7 +86,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Panthera</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_panthera.paa`
 
 ![](https://i.imgur.com/0oyqNWk.png)
@@ -94,7 +94,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Panthera (Winter)</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_pantherawinter.paa`
 
 ![](https://i.imgur.com/9eYw62u.png)
@@ -102,7 +102,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Proving Grounds</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_provinggrounds.paa`
 
 ![](https://i.imgur.com/eJI8Syi.png)
@@ -110,7 +110,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Shapur</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_shapur.paa`
 
 ![](https://i.imgur.com/XT35s4c.png)
@@ -118,7 +118,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Takistan</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_takistan.paa`
 
 ![](https://i.imgur.com/MpQpUre.png)
@@ -126,7 +126,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Takistan Mountains</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_takistanmountains.paa`
 
 ![](https://i.imgur.com/MURnqDv.png)
@@ -134,7 +134,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Zargabad</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\maps\wb_zargabad.paa`
 
 ![](https://i.imgur.com/42zSTFQ.png)
@@ -143,7 +143,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 ## Signs
 <details><summary>Armory</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\signs\armory.paa`
 
 ![](https://i.imgur.com/ydDQwGe.png)
@@ -151,7 +151,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Armory & Briefing</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\signs\armorybriefing.paa`
 
 ![](https://i.imgur.com/D1b0Anv.png)
@@ -159,7 +159,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 
 <details><summary>Briefing</summary>
 
-**Path:**
+**Path:**  
 `x\tacr\addons\images\signs\briefing.paa`
 
 ![](https://i.imgur.com/bpkZmM2.png)
