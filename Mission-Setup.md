@@ -28,7 +28,7 @@ You can now start making your mission. Think of an objective, plop down some ene
 
 
 
-## Importing & editing the required files from the template
+## Importing and editing the required files from the template
 Theseus missions will need the required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
 Make sure you've saved your mission first, as otherwise there won't be a mission folder for you to copy these files into.  
 Go to wherever you've saved the Mission Template, and select everything except for the `mission.sqm` file:  
