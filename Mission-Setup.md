@@ -63,5 +63,5 @@ These are gimmicky gamemodes, and can be anything from racing to wild west shoot
 Instead of loading the mission template and copy-pasting every time you want to make a new mission, you can instead save the template as a custom composition. To do this, start by selecting everything (don't forget the Respawn marker!).  
 With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(2)_ and then `Save New Composition` _(3)_. Once saved, you can now go to your custom compositions, select the saved template, and then put it in your mission.  
 ![Save Custom Composition](https://i.imgur.com/7TgwTZ8.png)  
-Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.
+Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.  
 Additionally, the composition doesn't save the files such as `description.ext`, `initPlayerLocal.sqf` etc., so they will still need to be manually copied into your missions.
