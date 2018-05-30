@@ -183,7 +183,7 @@ Finally go to the bottom, under `Trigger: Effects` and under SFX choose the soun
 ![Example](https://i.imgur.com/BAYeWUW.png)
 
 Now, when a player enters the trigger area, the sound will start playing. It will automatically loop when finished, and if the player leaves the trigger the sound will stop. Setting the trigger to repeatable means that if the player enters the area again, the sound will continue.  
-Note that the sound is local. If player A enters the trigger, and player B enters the trigger 10 seconds later, they will not hear the exact same thing. It could be possible to play around with `playSound3D`, which is executed on the server, however then you'll need to start making a script that loops by itself. For the simple purpose of something like radio chatter, the method explained above works fine.
+Note that the sound is local. If player A enters the trigger, and player B enters the trigger 10 seconds later, they will not hear the exact same thing. It could be possible to play around with something like [playSound3D](https://community.bistudio.com/wiki/playSound3D), which is executed on the server, however then you'll need to start making a script that loops by itself. For the simple purpose of something like radio chatter, the method explained above works fine.
 
 ### Classnames & Paths
 - Radio Chatter - Chinese  
