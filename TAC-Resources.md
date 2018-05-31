@@ -200,7 +200,7 @@ Note that the sound is local. If player A enters the trigger, and player B enter
 `x\tacr\addons\sounds\ambience\radiochatter_rus.ogg`
 
 ## Effects
-Effects can be used in similar ways as ambient sounds, as in you can set up a trigger to play the sound.  
+Effects can be used in similar ways as ambient sounds, as in you can set up a trigger to play the sound (Effect sounds will be under the `Sound` category, not the `SFX` category).  
 That said, it may be more ideal to use commands (such as [playSound](https://community.bistudio.com/wiki/playSound) or [playSound3D](https://community.bistudio.com/wiki/playSound3D)) to play a sound instead, as it can give more control.  
 
 ### Classnames & Paths
