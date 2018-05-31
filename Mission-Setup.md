@@ -5,11 +5,12 @@
 - [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention)
 - [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
 - [Disabling Apollo / Persistence](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#disabling-apollo--persistence)
+- [Mission Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#mission-autotest)
 
 
 ## Initial Setup
 To set up your mission, first download the latest version of the Mission Template:  
-https://github.com/Theseus-Aegis/MissionTemplate/releases  
+https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
 Once downloaded, extract the files from the zip. You should have a folder named `TAC_Mission_Template_vXXX.VR` (XXX being the version number). Put this folder into your Arma 3 mission directory:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\`  
 (You can also choose `mpmissions` folder instead. Additionally, I usually put the template inside it's own folder named `_Templates` in order to seperate it from the rest of the missions saved here)
@@ -77,3 +78,14 @@ However, for some mission types (Non-Contracts & Gimmicks) you'll want to disabl
 To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
 Change `force tac_apollo_enabled = true;` from `true` to `false`.  
 Do remember that you'll now need to assign gear to units yourself.
+
+
+
+## Mission Autotest
+The Mission Autotest can be used to check if there's any immediate issues with your mission.  
+To use, go to your top menu bar, under `TAC` select `Autotest`, and a window will pop up.  
+
+![Autotest Example](https://i.imgur.com/U81SLrX.png)  
+
+The autotest tool is not a way to fully "test" your mission, but rather a way to help find any immediate issues with your `description.ext` settings, as well as minor init warnings.  
+Some warnings, especially init field ones, are also only potential issues, and may not actually cause harm. It can help find mistakes you might've missed, but if you know what you are doing, you can also ignore some of the warnings, depending on what the issue is. The same goes for something like Apollo. If you're making a Non-Contract or Gimmick mission, then Apollo doesn't need to be enabled.
