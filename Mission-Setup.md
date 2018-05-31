@@ -85,7 +85,7 @@ Do remember that you'll now need to assign gear to units yourself.
 The Mission Autotest can be used to check if there's any immediate issues with your mission.  
 To use, go to your top menu bar, under `TAC` select `Autotest`, and a window will pop up.  
 
-![Autotest Example](https://i.imgur.com/U81SLrX.png)  
+![Autotest Example](https://i.imgur.com/U81SLrX.png)
 
 The autotest tool is not a way to fully "test" your mission, but rather a way to help find any immediate issues with your `description.ext` settings, as well as minor init warnings.  
 Some warnings, especially init field ones, are also only potential issues, and may not actually cause harm. It can help find mistakes you might've missed, but if you know what you are doing, you can also ignore some of the warnings, depending on what the issue is. The same goes for something like Apollo. If you're making a Non-Contract or Gimmick mission, then Apollo doesn't need to be enabled.
