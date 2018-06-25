@@ -10,6 +10,7 @@ This wiki page will have previews of the different files the mod adds, as well a
 * [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
   * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
+  * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
 ---
 # Images
 To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the object's attributes, and then at the bottom insert the image path.
@@ -211,3 +212,15 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 - Punji Trap  
 `tacr_sfx_punjitrap`  
 `x\tacr\addons\sounds\effects\punjitrap.ogg`
+
+## Fun
+"Fun" is essentially a category for sounds intended for gimmicky stuff. They are used in the same ways as "[Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)" sounds are.   
+
+### Classnames & Paths
+- High Noon   
+`tacr_fun_highnoon`   
+`x\tacr\addons\sounds\fun\highnoon.ogg`   
+
+- Wild West Theme   
+`tacr_fun_wildwest`   
+`x\tacr\addons\sounds\fun\wildwest.ogg`   
