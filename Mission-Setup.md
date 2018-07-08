@@ -3,8 +3,8 @@
 - [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
 - [Importing and editing the required files from the template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template)
 - [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention)
-- [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
 - [Disabling Apollo / Persistence](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#disabling-apollo--persistence)
+- [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
 - [Mission Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#mission-autotest)
 
 
@@ -26,8 +26,6 @@ Open your map (default key `M`), then click and drag to select everything. You n
 From here, you can copy everything (`CTRL+C`).  
 Once you've copied everything, you can then start a new mission on the map you want. Once loaded, paste (`CTRL+V`) the template in. Confirm that you got everything (Units, Headless Client modules, Zeus/Game Master module, Spectator Screen & the Respawn Marker)
 
-You can now start making your mission. Think of an objective, plop down some enemies and off you go!
-
 
 
 ## Importing and editing the required files from the template
@@ -47,7 +45,7 @@ Finally, edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission. This is especially true for Non-Contracts / Backup missions where there may not be a briefing page on the website.
 
-Once you've edited `description.ext` and `fn_briefing.sqf`, you're good to go.
+
 
 ## Naming Convention
 When saving a mission, try and follow this naming convention, as it makes it easier for server admins to sort through and figure out which mission is which:  
@@ -62,6 +60,15 @@ These are gimmicky gamemodes, and can be anything from racing to wild west shoot
 
 
 
+## Disabling Apollo / Persistence
+Apollo is the persistence system we use. It allows us to save your current position as well as loadout across missions. It even allows us to save vehicles, and their contents!  
+However, for some mission types (Non-Contracts & Gimmicks) you'll want to disable Apollo.  
+To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
+Change `force tac_apollo_enabled = true;` from `true` to `false`.  
+Do remember that you'll now need to assign gear to units yourself.
+
+
+
 ## Saving the template as a custom composition
 Instead of loading the mission template and copy-pasting every time you want to make a new mission, you can instead save the template as a custom composition. To do this, start by selecting everything (don't forget the Respawn marker!).  
 With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(2)_ and then `Save New Composition` _(3)_. Once saved, you can now go to your custom compositions, select the saved template, and then put it in your mission.  
@@ -69,15 +76,6 @@ With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(
 ![Save Custom Composition](https://i.imgur.com/7TgwTZ8.png)  
 Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.  
 Additionally, the composition doesn't save the files such as `description.ext`, `initPlayerLocal.sqf` etc., so they will still need to be manually copied into your missions.
-
-
-
-## Disabling Apollo / Persistence
-Apollo is the persistence system we use. It allows us to save your current position as well as loadout across missions. It even allows us to save vehicles, and their contents!  
-However, for some mission types (Non-Contracts & Gimmicks) you'll want to disable Apollo.  
-To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
-Change `force tac_apollo_enabled = true;` from `true` to `false`.  
-Do remember that you'll now need to assign gear to units yourself.
 
 
 
