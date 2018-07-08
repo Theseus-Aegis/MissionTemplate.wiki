@@ -3,6 +3,6 @@ Here you will find guides on how to set up your mission for Theseus use, general
 
 ### Contents
 * [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup)  
-Set up your mission for Theseus using the template
+Set up your mission for Theseus using the template.
 * [TAC Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)  
-Browse the content available in TAC Resources, with previews and paths to easily use it in missions
+Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
