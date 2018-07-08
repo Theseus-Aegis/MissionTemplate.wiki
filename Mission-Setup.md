@@ -15,7 +15,7 @@ To set up your mission, first download the latest version of the Mission Templat
 https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
 Once downloaded, extract the files from the zip. You should have a folder named `TAC_Mission_Template_vXXX.VR` (XXX being the version number). Put this folder into your Arma 3 mission directory:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\`  
-(You can also choose `mpmissions` folder instead. Additionally, I usually put the template inside it's own folder named `_Templates` in order to seperate it from the rest of the missions saved here)
+(You can also choose `mpmissions` folder instead. Additionally, you can create new folders within the `missions` folders if you want to organize your missions in a specific way.)
 
 
 
