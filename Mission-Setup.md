@@ -1,3 +1,5 @@
+This page covers the basics of setting up Theseus missions. At this moment, there's no guides here on how to actually use the EDEN editor to make your mission (such as setting up triggers, objectives etc.), however the internet is full of guides, so you can search around. Additionally, you can also ask in the `#dev` channel on Slack.
+
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
 - [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
