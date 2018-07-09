@@ -51,8 +51,8 @@ Edit BLUFOR briefing (and/or any other relevant sides) to contain all required i
 
 ## Naming Convention
 When saving a mission, try and follow this naming convention, as it makes it easier for server admins to sort through and figure out which mission is which:  
-- **Campaign missions:** `tac_ca_CampaignName01_MissionName`  
-Replace CampaginName with the name of your campaign. 01 indicates which number the mission is in the campaign (1st, 2nd, 3rd mission etc.). MissionName is the name of the mission itself.
+- **Campaign missions:** `tac_ca_CampaignNameXX_MissionName`  
+Replace CampaginName with the name of your campaign. XX indicates which number the mission is in the campaign (1st mission would be 01, 2nd is 02, and so on). MissionName is the name of the mission itself.
 - **Contract missions:** `tac_co_MissionName`  
 Contracts are normal one-off missions that still uses Apollo, the persistence system we use.
 - **Non-Contract missions:** `tac_ncoXX_MissionName`  
