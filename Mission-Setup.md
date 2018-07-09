@@ -55,10 +55,14 @@ When saving a mission, try and follow this naming convention, as it makes it eas
 Replace CampaginName with the name of your campaign. 01 indicates which number the mission is in the campaign (1st, 2nd, 3rd mission etc.). MissionName is the name of the mission itself.
 - **Contract missions:** `tac_co_MissionName`  
 Contracts are normal one-off missions that still uses Apollo, the persistence system we use.
-- **Non-Contract missions:** `tac_nco_MissionName`  
-Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
-- **Gimmicks:** `tac_gim_MissionName`  
-These are gimmicky gamemodes, and can be anything from racing to wild west shooting.
+- **Non-Contract missions:** `tac_ncoXX_MissionName`  
+Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.  
+- **Gimmicks:** `tac_gimXX_MissionName`  
+These are gimmicky gamemodes, and can be anything from racing to wild west shooting.  
+
+For both Non-Contracts and Gimmicks, you'll need to replace XX with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`.  
+This helps admins instantly know how many slots the mission supports.  
+It is not required to do this for regular contract missions, as they would be using our normal spawn template which has a set amount of units already.
 
 
 
