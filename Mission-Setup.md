@@ -60,7 +60,7 @@ Non-Contracts are missions that do not use Apollo, and as such aren't persistent
 - **Gimmicks:** `tac_gimXX_MissionName`  
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting.  
 
-For both Non-Contracts and Gimmicks, you'll need to replace XX with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`.  
+For both Non-Contracts and Gimmicks, you'll need to replace XX with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that Headless Clients are not included here, but they should be included when setting the max player counter in the `description.ext`).  
 This helps admins instantly know how many slots the mission supports.  
 It is not required to do this for regular contract missions, as they would be using our normal spawn template which has a set amount of units already.
 
