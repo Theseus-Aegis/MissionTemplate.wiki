@@ -2,11 +2,9 @@ This page covers the basics of setting up Theseus missions. At this moment, ther
 
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
-- [Copying and pasting the template into your mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#copying-and-pasting-the-template-into-your-mission)
 - [Importing and editing the required files from the template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template)
 - [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention)
 - [Disabling Apollo / Persistence](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#disabling-apollo--persistence)
-- [Saving the template as a custom composition](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#saving-the-template-as-a-custom-composition)
 - [Mission Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#mission-autotest)
 
 
@@ -16,39 +14,39 @@ https://github.com/Theseus-Aegis/MissionTemplate/releases/latest
 Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 3 more folders: `compositions`, `Contract Template` and `Non-Contract Template`.
 Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20Non-Contract%20Template`) to your Arma 3 compositions folder. The default path should be:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
-Now ingame, you can open your custom composition menu:  
+Now ingame, you can open your custom composition menu, where you'll see two template entries:  
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png?)
+![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png?)  
+`TAC Contract Template` is used for regular persistent contract missions. It contains all the units for the spawning, a respawn marker, Spectator screen etc.  
+NOTE: The respawn marker is required for respawning to work correctly. This marker is only visible in the map screen of the editor. Make sure this marker is there, and that it is placed wherever you want players to respawn if they die.  
 
+`TAC Non-Contract Template` is for non-persistent missions. This only contains the 3 headless clients, as well as a Game Master module set up for Zeus.  
 
-
-## Copying and pasting the template into your mission
-Hop in game and open the Eden Editor, then load the downloaded template.  
-You should now have a mission that looks somewhat like this:  
-
-![Mission Template](https://i.imgur.com/5ovWcxb.png)  
-Open your map (default key `M`), then click and drag to select everything. You need to do this from the map, as markers are not visible in the 3D editor, and you need to make sure the Respawn marker is selected.  
-From here, you can copy everything (`CTRL+C`).  
-Once you've copied everything, you can then start a new mission on the map you want. Once loaded, paste (`CTRL+V`) the template in. Confirm that you got everything (Units, Headless Client modules, Zeus/Game Master module, Spectator Screen & the Respawn Marker)
+You can now start working on your mission.
 
 
 
 ## Importing and editing the required files from the template
-Theseus missions will need the required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
-Make sure you've saved your mission first, as otherwise there won't be a mission folder for you to copy these files into.  
-Go to wherever you've saved the Mission Template, and select everything except for the `mission.sqm` file:  
+Theseus missions will need some required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
+These files are found inside the `Contract Template` or `Non-Contract Template` folders, mentioned earlier:  
 
-![Selection of files](https://i.imgur.com/lvrSpEz.png)  
-Copy these files and then paste them into your new mission you are making. (Remember, you need to save your mission before it has a folder. The folder will be in your Arma 3 mission directory, as explained in the [initial setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)).
+![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example02.png)  
+You'll first need to save your mission before you can move these files into your mission directory (make sure you follow the [naming convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) when saving your mission).  
+When your mission is saved, copy the files from either the Contract or Non-Contract template, depending on what type of mission you're making.  
+Then, paste the files into your mission directory where you saved the mission. The default directory is:
+`C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\` (or `mpmissions`, if you saved there instead).  
 
 Once the files have been copied over, you'll need to edit some of them.  
 First you'll want to open `description.ext`.  
 Edit the `OnLoadName` to have the name of your mission.  
 Edit the `OnLoadMission` to have a small summary. This is the text under the loading image. Keep it short, make a pun or whatever.  
-Finally, edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`
+Now edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`  
+Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `XX` with the number of playable slots _including_ headless clients. So if your mission has 10 playable slots, then with the headless clients the maxPlayers should be set to 13.
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
-Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission. This is especially true for Non-Contracts / Backup missions where there may not be a briefing page on the website.
+Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission. This is especially true for Non-Contracts / Backup missions where there may not be a briefing page on the website.  
+
+The Non-Contract template has an additional entry in the briefing file, `Execution`. Due to the nature of these missions, this field is where you as the mission maker can give some rough guidelines / rules for the mission.
 
 
 
@@ -74,17 +72,8 @@ Apollo is the persistence system we use. It allows us to save your current posit
 However, for some mission types (Non-Contracts & Gimmicks) you'll want to disable Apollo.  
 To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
 Change `force tac_apollo_enabled = true;` from `true` to `false`.  
-Do remember that you'll now need to assign gear to units yourself.
-
-
-
-## Saving the template as a custom composition
-Instead of loading the mission template and copy-pasting every time you want to make a new mission, you can instead save the template as a custom composition. To do this, start by selecting everything (don't forget the Respawn marker!).  
-With everything selected, go to `Compositions` _(1)_ -> `Custom Compositions` _(2)_ and then `Save New Composition` _(3)_. Once saved, you can now go to your custom compositions, select the saved template, and then put it in your mission.  
-
-![Save Custom Composition](https://i.imgur.com/7TgwTZ8.png)  
-Note: If you do it this way, then you may need to update the saved composition when a new version of the mission template is uploaded.  
-Additionally, the composition doesn't save the files such as `description.ext`, `initPlayerLocal.sqf` etc., so they will still need to be manually copied into your missions.
+Do remember that you'll now need to assign gear to units yourself.  
+NOTE: By default, the `Contract` and `Non-Contract` files from the template already has Apollo enabled/disabled properly.
 
 
 
