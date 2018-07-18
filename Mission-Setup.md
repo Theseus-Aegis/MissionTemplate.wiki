@@ -11,11 +11,14 @@ This page covers the basics of setting up Theseus missions. At this moment, ther
 
 
 ## Initial Setup
-To set up your mission, first download the latest version of the Mission Template:  
+To start, first download the latest version of the Mission Template:  
 https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
-Once downloaded, extract the files from the zip. You should have a folder named `TAC_Mission_Template_vXXX.VR` (XXX being the version number). Put this folder into your Arma 3 mission directory:  
-`C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\`  
-(You can also choose `mpmissions` folder instead. Additionally, you can create new folders within the `missions` folders if you want to organize your missions in a specific way.)
+Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 3 more folders: `compositions`, `Contract Template` and `Non-Contract Template`.
+Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20Non-Contract%20Template`) to your Arma 3 compositions folder. The default path should be:  
+`C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
+Now ingame, you can open your custom composition menu:  
+
+![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png)
 
 
 
