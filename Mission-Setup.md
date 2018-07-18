@@ -18,7 +18,7 @@ Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and 
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
 Now ingame, you can open your custom composition menu:  
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png)
+![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png?)
 
 
 
