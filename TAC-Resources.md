@@ -15,8 +15,7 @@ This wiki page will have previews of the different files the mod adds, as well a
 # Images
 To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the object's attributes, and then at the bottom insert the image path.
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/tacr_Example01.png)
-
+[[/Images/TACResources/tacr_Example01.png]]  
 Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668)).
 ## Maps
 ### Whiteboard maps
@@ -26,7 +25,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_bukovina.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_bukovina.png)
+[[/Images/TACResources/previews/maps/wb_bukovina.png]]
 </details>
 
 <details><summary>Bystrica</summary>
@@ -34,7 +33,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_bystrica.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_bystrica.png)
+[[/Images/TACResources/previews/maps/wb_bystrica.png]]
 </details>
 
 <details><summary>Chernarus</summary>
@@ -42,7 +41,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_chernarus.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_chernarus.png)
+[[/Images/TACResources/previews/maps/wb_chernarus.png]]
 </details>
 
 <details><summary>Dingor</summary>
@@ -50,7 +49,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_dingor.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_dingor.png)
+[[/Images/TACResources/previews/maps/wb_dingor.png]]
 </details>
 
 <details><summary>Isla Abramia</summary>
@@ -58,7 +57,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_abramia.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_abramia.png)
+[[/Images/TACResources/previews/maps/wb_abramia.png]]
 </details>
 
 <details><summary>Isla Duala</summary>
@@ -66,7 +65,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_duala.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_duala.png)
+[[/Images/TACResources/previews/maps/wb_duala.png]]
 </details>
 
 <details><summary>Lingor</summary>
@@ -74,7 +73,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_lingor.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_lingor.png)
+[[/Images/TACResources/previews/maps/wb_lingor.png]]
 </details>
 
 <details><summary>Lythium</summary>
@@ -82,7 +81,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_lythium.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_lythium.png)
+[[/Images/TACResources/previews/maps/wb_lythium.png]]
 </details>
 
 <details><summary>Panthera</summary>
@@ -90,7 +89,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_panthera.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_panthera.png)
+[[/Images/TACResources/previews/maps/wb_panthera.png]]
 </details>
 
 <details><summary>Panthera (Winter)</summary>
@@ -98,7 +97,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_pantherawinter.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_pantherawinter.png)
+[[/Images/TACResources/previews/maps/wb_pantherawinter.png]]
 </details>
 
 <details><summary>Proving Grounds</summary>
@@ -106,7 +105,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_provinggrounds.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_provinggrounds.png)
+[[/Images/TACResources/previews/maps/wb_provinggrounds.png]]
 </details>
 
 <details><summary>Shapur</summary>
@@ -114,7 +113,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_shapur.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_shapur.png)
+[[/Images/TACResources/previews/maps/wb_shapur.png]]
 </details>
 
 <details><summary>Takistan</summary>
@@ -122,7 +121,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_takistan.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_takistan.png)
+[[/Images/TACResources/previews/maps/wb_takistan.png]]
 </details>
 
 <details><summary>Takistan Mountains</summary>
@@ -130,7 +129,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_takistanmountains.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_takistanmountains.png)
+[[/Images/TACResources/previews/maps/wb_takistanmountains.png]]
 </details>
 
 <details><summary>Zargabad</summary>
@@ -138,7 +137,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\maps\wb_zargabad.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/maps/wb_zargabad.png)
+[[/Images/TACResources/previews/maps/wb_zargabad.png]]
 </details>
 
 ## Signs
@@ -147,7 +146,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\signs\armory.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/signs/armory.png)
+[[/Images/TACResources/previews/signs/armory.png]]
 </details>
 
 <details><summary>Armory & Briefing</summary>
@@ -155,7 +154,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\signs\armorybriefing.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/signs/armorybriefing.png)
+[[/Images/TACResources/previews/signs/armorybriefing.png]]
 </details>
 
 <details><summary>Briefing</summary>
@@ -163,7 +162,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 **Path:**  
 `x\tacr\addons\images\signs\briefing.paa`
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/previews/signs/briefing.png)
+[[/Images/TACResources/previews/signs/briefing.png]]
 </details>
 
 ---
@@ -176,13 +175,13 @@ An example on how to use the radio chatter sound:
 Place your "source" object emitting the sound (eg a radio), and a trigger with a radius of 25m inside the radio.  
 The radius can be changed, and you may consider doing it depending on where your object is. The sound doesn't care much about buildings, so if your radio is inside a house, you may want a smaller radius instead for example.
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/tacr_Example02.png)
+[[/Images/TACResources/tacr_Example02.png]]  
 
 Next, open the trigger settings.  
 Set the activation to `Any Player`, make it repeatable, and then in the condition put in `player in thisList`  
 Finally go to the bottom, under `Trigger: Effects` and under SFX choose the sound you want to be played.
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/tacr_Example03.png)
+[[/Images/TACResources/tacr_Example03.png]]  
 
 Now, when a player enters the trigger area, the sound will start playing. It will automatically loop when finished, and if the player leaves the trigger the sound will stop. Setting the trigger to repeatable means that if the player enters the area again, the sound will continue.  
 Note that the sound is local. If player A enters the trigger, and player B enters the trigger 10 seconds later, they will not hear the exact same thing. It could be possible to play around with something like [playSound3D](https://community.bistudio.com/wiki/playSound3D), which is executed on the server, however then you'll need to start making a script that loops by itself. For the simple purpose of something like radio chatter, the method explained above works fine.
