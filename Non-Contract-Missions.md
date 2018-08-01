@@ -58,11 +58,11 @@ Our spawn is now set and ready to go.
 As Non-Contract missions does not (usually) have a briefing on the contract page on the Theseus Website, these missions will need to use the `fn_briefing.sqf`.  
 In your mission folder, go to `functions` and then edit `fn_briefing.sqf`. If players play as another side (OPFOR or Independent), then you need to move all three `_player createDiaryRecord ...` entries to the correct side.  
 Edit each section so they have the necessary information:
-- Situation  
+- **Situation**  
 Describe the basic situation here, and include details on friendly and enemy forces.
-- Objectives  
+- **Objectives**  
 Give a short rundown of the objectives here, and then under the `PRIMARY` and `SECONDARY` objectives, list them. Primary objectives are required for mission completion, while secondary objectives are optional extra objectives that should be completed if possible, but not a requirement.  
 Include marker links when describing an objective, so that players know where they need to go.
-- Execution  
+- **Execution**  
 Since Non-Contract missions can sometimes be played impromptu with little preparation, players need to be able to play through the mission without needing to ask the mission maker questions.  
 Under Execution, you'll want to include basic details which whoever is planning the mission needs to keep in mind. An example could be if there is a minefield that you need to avoid, or a specific route to take when driving/flying.
