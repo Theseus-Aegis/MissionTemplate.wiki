@@ -1,4 +1,4 @@
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/TACResources/tacr_Icon.png)
+[[/Images/TACResources/tacr_icon.png]]  
 ---
 **TAC Resources** is a collection of resources, such as images and sound files, that mission makers can use for their missions without having to increase the size of the mission itself.
 
