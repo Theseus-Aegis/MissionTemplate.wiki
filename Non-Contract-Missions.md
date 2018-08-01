@@ -3,9 +3,10 @@ First, make sure you've read and understood the [Mission Setup Wiki Page](https:
 If you have any questions, feel free to ask in the `#dev-missions` channel on Slack.  
 
 #### Contents
-- []()
-- []()
-- []()
+- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#initial-setup)
+- [Lobby Summary](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#lobby-summary)
+- [Making A Spawn](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-a-spawn)
+- [Making The Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-the-briefing)
 
 
 ## Initial Setup
@@ -29,7 +30,7 @@ An example on how a summary could look:
 
 
 
-## Making a spawn
+## Making A spawn
 Since Non-Contract missions can vary greatly, there's no set unit template available. It is up to you to decide what gear players get, how many units you have etc.  
 That said, there are some rough guidelines you should follow.  
 
@@ -53,7 +54,7 @@ Our spawn is now set and ready to go.
 
 
 
-## Making the Briefing
+## Making The Briefing
 As Non-Contract missions does not (usually) have a briefing on the contract page on the Theseus Website, these missions will need to use the `fn_briefing.sqf`.  
 In your mission folder, go to `functions` and then edit `fn_briefing.sqf`. If players play as another side (OPFOR or Independent), then you need to move all three `_player createDiaryRecord ...` entries to the correct side.  
 Edit each section so they have the necessary information:
