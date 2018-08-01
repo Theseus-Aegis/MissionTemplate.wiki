@@ -16,7 +16,7 @@ Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and 
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
 Now ingame, you can open your custom composition menu, where you'll see two template entries:  
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example01.png?)  
+[[/Images/MissionSetup/setup_example01.png]]  
 `TAC Contract Template` is used for regular persistent contract missions. It contains all the units for the spawning, a respawn marker, Spectator screen etc.  
 NOTE: The respawn marker is required for respawning to work correctly. This marker is only visible in the map screen of the editor. Make sure this marker is there, and that it is placed wherever you want players to respawn if they die.  
 
@@ -30,7 +30,7 @@ You can now start working on your mission.
 Theseus missions will need some required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
 These files are found inside the `Contract Template` or `Non-Contract Template` folders, mentioned earlier:  
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example02.png)  
+[[/Images/MissionSetup/setup_example02.png]]  
 You'll first need to save your mission before you can move these files into your mission directory (make sure you follow the [naming convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) when saving your mission).  
 When your mission is saved, copy the files from either the Contract or Non-Contract template, depending on what type of mission you're making.  
 Then, paste the files into your mission directory where you saved the mission. The default directory is:
@@ -81,7 +81,6 @@ NOTE: By default, the `Contract` and `Non-Contract` files from the template alre
 The Mission Autotest can be used to check if there's any immediate issues with your mission.  
 To use, go to your top menu bar, under `TAC` select `Autotest`, and a window will pop up.  
 
-![](https://box.saurusrex.net/public/TAC/TAC_Wiki_Imgs/MissionSetup/setup_example03.png)
-
+[[/Images/MissionSetup/setup_example03.png]]  
 The autotest tool is not a way to fully "test" your mission, but rather a way to help find any immediate issues with your `description.ext` settings, as well as minor init warnings.  
 Some warnings, especially init field ones, are also only potential issues, and may not actually cause harm. It can help find mistakes you might've missed, but if you know what you are doing, you can also ignore some of the warnings, depending on what the issue is. Another example would be the Apollo warning. If you're making a Non-Contract or Gimmick mode, which doesn't use Apollo, then you can of course safely ignore the warning for Apollo.
