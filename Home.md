@@ -4,5 +4,9 @@ Here you will find guides on how to set up your mission for Theseus use, general
 ### Contents
 * [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup)  
 Set up your mission for Theseus using the template.
+* [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract)  
+Details and guidelines on how to make a Contract mission.
+* [Non-Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)  
+Details and guidelines on how to make a Non-Contract mission.
 * [TAC Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)  
 Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
