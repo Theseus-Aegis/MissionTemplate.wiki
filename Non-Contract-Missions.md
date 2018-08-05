@@ -25,7 +25,7 @@ Non-Contract missions need a lobby summary, as they help explain if the mission 
 To set the lobby summary, go to your `Attributes` menu at the top toolbar, then `Multiplayer`, and then under the second tab (`Lobby`) you have `Summary`.  
 Include the version number of your mission (helps let us know we're actually using the latest version), and specific slotting details. For example, if your mission requires en engineer to blow up something, or a pilot for transport, include that here. If something is just extra firepower, but not required for mission completion, don't include it.  
 Additionally, while you should try and stick with helicopters that support AFM (`Advanced Flight Model`), _if_ your mission really needs something that doesn't support it, then you'll need to state in the summary which helicopter(s) doesn't support AFM.  
-Refer to the [AFM Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/AFM-Helicopters) wiki page to see which helicopters are AFM compatible.
+Refer to the [AFM Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/AFM-Helicopters) wiki page to see which helicopters are AFM compatible.  
 An example on how a summary could look:  
 `v2 | Slot transport pilot and engineers | UH-1D doesn't support AFM`
 
