@@ -15,7 +15,7 @@ From your `Custom Compositions`, put down the Non-Contract Template. This should
 Next, save the mission to generate a folder for the mission files you'll need.  
 When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
 So, for Non-Contract missions your mission name will be: `tac_ncoXX_MyMissionName` with _"XX"_ being the number of playable slots you have, and _"MyMissionName"_ being the name of the mission itself.  
-Finally, you'll need to copy the mission files over to your newly saved mission, as described [here in the Mission Setup wiki page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template)  
+Finally, you'll need to copy the mission files over to your newly saved mission, as described [here in the Mission Setup wiki page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template).  
 Don't forget to make sure you edit the `description.ext` file.
 
 
