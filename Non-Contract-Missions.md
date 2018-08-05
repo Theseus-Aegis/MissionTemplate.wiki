@@ -1,5 +1,5 @@
 This page goes into details on how to make a Non-Contract mission for Theseus.  
-First, make sure you've read and understood the [Mission Setup Wiki Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup) before continuing.  
+First, make sure you've read and understood the [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup) wiki page before continuing.  
 If you have any questions, feel free to ask in the `#dev-missions` channel on Slack.  
 
 #### Contents
