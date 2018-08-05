@@ -27,7 +27,7 @@ Include the version number of your mission (helps let us know we're actually usi
 Additionally, while you should try and stick with helicopters that support AFM (`Advanced Flight Model`), _if_ your mission really needs something that doesn't support it, then you'll need to state in the summary which helicopter(s) doesn't support AFM.  
 Refer to the [AFM Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/AFM-Helicopters) wiki page to see which helicopters are AFM compatible.  
 An example on how a summary could look:  
-`v2 | Slot transport pilot and engineers | UH-1D doesn't support AFM`
+`v2 | Slot transport pilot and engineers | UH-1D AFM incompatible`
 
 
 
