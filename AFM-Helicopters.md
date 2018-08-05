@@ -1,6 +1,7 @@
 A list of helicopters which currently support the **Advanced Flight Model**, as well as how well they support it and other things such as fast roping compatibility etc.  
 This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.  
-It is noted how well they support AFM (perfect, or simply compatible), as well as their support for fast-roping (number of ropes, FRIES system required).
+It is noted how well they support AFM (perfect, or simply compatible), as well as their support for fast-roping (number of ropes, FRIES system required).  
+If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `Jonpas` directly on Slack.
   
 
 #### Vanilla Helicopters (All AFM perfect, all realistic fast-roping):
