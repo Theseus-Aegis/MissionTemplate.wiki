@@ -34,7 +34,7 @@ An example on how a summary could look:
 Since Non-Contract missions can vary greatly, there's no set unit template available. It is up to you to decide what gear players get, how many units you have etc.  
 That said, there are some rough guidelines you should follow.  
 
-- When making units you need to keep the order in which you place them down. This order matters, as the first unit/group is placed at the top of the lobby/role selection screen, with second unit/group as underneath and so on.  
+- When making units you need to keep in mind the order in which you place them down. This order matters, as the first unit/group is placed at the top of the lobby/role selection screen, with second unit/group as underneath and so on.  
 - Unit names need to be changed. You can do this by right clicking a unit, selecting `Attributes` and then under `Role Description` you can set a custom name for the unit. You can also add `@Group` to the end of a unit, to rename the lobby/role selection groups from `Alpha 1-1` etc. to a custom name such as `Ares Actual`, `Ares 1` and so on.  
 Additionally vehicle crews need extra information. Vehicle crewmen will need the name of the vehicle they have added to the end of their name. If the vehicle is a transport vehicle, then include the number of slots the vehicle fits _including_ all crewmen (so the total amount of slots). For example, if you have a MH-6M littlebird helo in your mission, you'll need a Pilot and Co-Pilot unit with the following names: `Pilot (MH-6M - 8 slots)@Helios` and `Co-Pilot (MH-6M - 8 slots)@Helios`.  
 _Note: It is in general not required to have dedicated vehicle crews for light transport vehicles such as transport trucks, technicals etc._
