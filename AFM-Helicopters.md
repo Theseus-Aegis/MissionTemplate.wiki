@@ -26,8 +26,11 @@ _Last updated: 2018-08-06_
 ***
 
 **AFM Compatibility Legend:**
-- Perfect (P) - All features work, handling perfect (VRS, rotor breakage and RPM limits), auto-hover stable, animations correct
-- Feature-Complete+ (FC+) - All features work, handling good (VRS, rotor breakage or RPM limits)
-- Feature-Complete (FC) - All features work, handling bad (no VRS, rotor breakage or RPM limits)
-- Incompatible (INOP) - One of the features does not work (analog throttle, gauges)
-- Explodey (:boom:) - Explodes upon get-in if player has AFM enabled
+
+Designation | Short | Features (Analog Throttle, Gauges) | Handling (VRS, Rotor Breakage, RPM Limits) | Misc (Auto-Hover Stable, Animations Correct)
+----------- | :---: | :------: | :-------: | :-----------------------------------:
+**Perfect** | **P** | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:
+**Feature-Complete+** | **FC+** | :heavy_check_mark: | :wheelchair: | :x:
+**Feature-Complete** | **FC** | :heavy_check_mark: | :x: | :x:
+**Incompatible** | **INOP** | SFM without :boom: | :x: | :x:
+**Explodey** | :boom: | Explodes upon get-in if AFM enabled | :x: | :x:
