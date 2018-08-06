@@ -23,9 +23,7 @@ UH-1Y Venom | FC+ | 0 ropes | AFM bump on get-in
 
 _Last updated: 2018-08-06_
 
-***
-
-**AFM Compatibility Legend:**
+## AFM Compatibility Legend
 
 Designation | Short | Features (Analog Throttle, Gauges) | Handling (VRS, Rotor Breakage, RPM Limits) | Misc (Auto-Hover Stable, Animations Correct)
 ----------- | :---: | :------: | :-------: | :-----------------------------------:
