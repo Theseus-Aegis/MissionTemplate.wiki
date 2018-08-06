@@ -1,8 +1,8 @@
 A list of helicopters which currently support the **Advanced Flight Model**, as well as how well they support it and other things such as fast-roping compatibility.  
 
 - This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.  
-- It is noted how well they support AFM (perfect, or simply compatible), as well as their support for fast-roping (number of ropes, FRIES system required).  
-- If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `jonpas` directly on Slack.
+- It is noted how well they support AFM (refer to [compatibility legend below](#compatibility-legend)), as well as their support for fast-roping.  
+- If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `jonpas` directly on Slack - note the helicopter in question and it will be tested and updated or added.
 
 Mod & Name | AFM | Fast-Roping | Notes
 ---- | :-: | :---------: | -----
@@ -23,7 +23,7 @@ UH-1Y Venom | FC+ | 0 ropes | AFM bump on get-in
 
 _Last updated: 2018-08-06_
 
-## AFM Compatibility Legend
+## Compatibility Legend
 
 Designation | Short | Features (Analog Throttle, Gauges) | Handling (VRS, Rotor Breakage, RPM Limits) | Misc (Auto-Hover Stable, Animations Correct)
 ----------- | :---: | :------: | :-------: | :-----------------------------------:
