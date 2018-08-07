@@ -16,10 +16,10 @@ Mi-290 Taru / CH-54 Skycrane (Bench) | P | 4 ropes
 Mi-290 Taru / CH-54 Skycrane (Transport) | P | 2 ropes
 **CUP** | **Mixed** | **Realistic**
 Mi-24/Mi-35 | P | 0 ropes
--> ! Mi-24 Superhind | INOP | | no AFM features
+-> Mi-24 Superhind | INOP |
 MH-60(S/L) / UH-60(M/L) | P | 1 or 2 rope(s), FRIES
-UH-1Y Venom | FC+ | 0 ropes | AFM bump on entry
--> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | AFM bump on entry
+UH-1Y Venom | FC+ | 0 ropes | bump on entry
+-> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
 
 _Last updated: 2018-08-06_
 
