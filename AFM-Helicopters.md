@@ -18,17 +18,23 @@ Mi-290 Taru / CH-54 Skycrane (Transport) | P | 2 ropes
 Mi-24/Mi-35 | P | 0 ropes
 -> ! Mi-24 Superhind | INOP | | no AFM features
 MH-60(S/L) / UH-60(M/L) | P | 1 or 2 rope(s), FRIES
-UH-1Y Venom | FC+ | 0 ropes | AFM bump on get-in
--> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | AFM bump on get-in
+UH-1Y Venom | FC+ | 0 ropes | AFM bump on entry
+-> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | AFM bump on entry
 
 _Last updated: 2018-08-06_
 
 ## Compatibility Legend
 
-Designation | Short | Features (Analog Throttle, Gauges) | Handling (VRS, Rotor Breakage, RPM Limits) | Misc (Auto-Hover Stable, Animations Correct)
------------ | :---: | :------: | :-------: | :-----------------------------------:
+Designation | Short | Features | Handling | Misc
+----------- | :---: | :------: | :------: | :--:
 **Perfect** | **P** | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:
-**Feature-Complete+** | **FC+** | :heavy_check_mark: | :wheelchair: | :x:
+**Feature-Complete+** | **FC+** | :heavy_check_mark: | :heavy_minus_sign: | :x:
 **Feature-Complete** | **FC** | :heavy_check_mark: | :x: | :x:
-**Incompatible** | **INOP** | SFM without :boom: | :x: | :x:
-**Explodey** | :boom: | Explodes upon get-in if AFM enabled | :x: | :x:
+**Incompatible** | **INOP** | :x: | :x: | :x:
+**Explodey** | :boom: | :boom: | :boom: | :boom:
+
+- **Perfect (P):** All features work, all advanced handling features present (VRS, rotor damage/loss and RPM limits), auto-hover stable, pilot animations correct.
+- **Feature-Complete+ (FC+):** All features work, some advanced handling elements present (VRS, rotor damage/loss or RPM limits).
+- **Feature-Complete (FC):** All features work, no advanced handling elements present (no VRS, rotor damage/loss or RPM limits).
+- **Incompatible (INOP):** One or more AFM features (analog throttle, gauges) does not work or is missing.
+- **Explodey (:boom:):** Helicopter explodes on entry if player/client has AFM enabled.
