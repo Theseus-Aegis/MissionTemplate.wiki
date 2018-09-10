@@ -1,7 +1,8 @@
 A list of helicopters which currently support the **Advanced Flight Model**, as well as how well they support it and other things such as fast-roping compatibility.  
 
-- This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.  
-- It is noted how well they support AFM (refer to [compatibility legend below](#compatibility-legend)), as well as their support for fast-roping.  
+- This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.
+- It is noted how well they support AFM (refer to [compatibility legend below](#compatibility-legend)), as well as their support for fast-roping.
+- It is noted in what types of missions each category may be used in the [mission category legend below](#mission-category-status).
 - If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `jonpas` directly on Slack - note the helicopter in question and it will be tested and updated or added.
 
 Mod & Name | AFM | Fast-Roping | Notes
@@ -22,6 +23,26 @@ UH-1Y Venom | FC+ | 0 ropes | bump on entry
 -> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
 
 _Last updated: 2018-08-06_
+
+## Mission Category Status
+
+Designation | Short | Campaigns | Contracts | Non-Contracts
+----------- | :---: | :-------: | :-------: | :-----------:
+**Perfect** | **P** | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+**Feature-Complete+** | **FC+** | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+**Feature-Complete** | **FC** | :heavy_minus_sign: | :heavy_check_mark: | :heavy_check_mark:
+**Incompatible** | **INOP** | :x: | :x: | :heavy_minus_sign:
+**Explodey** | :boom: | :x: | :x: | :x:
+
+- **All:**
+  - **Explodey (:boom:)** is BANNED, exploding helicopters are useless, switching to SFM is easily forgotten.
+- **Campaigns:**
+  - **Feature-Complete+ (FC+)** or higher.
+- **Contracts:**
+  - **Feature-Complete (FC)** or higher.
+  - Not ideal for campaigns if possible to avoid.
+- **Non-Contracts:**
+  - **Incompatible (INOP)** or higher. Avoid if possible. Allowed because it does not require the pilot to manually switch the setting to SFM (it is automatically used)
 
 ## Compatibility Legend
 
