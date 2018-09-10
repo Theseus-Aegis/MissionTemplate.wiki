@@ -40,7 +40,7 @@ Designation | Short | Campaigns | Contracts | Non-Contracts
   - **Feature-Complete+ (FC+)** or higher.
 - **Contracts:**
   - **Feature-Complete (FC)** or higher.
-  - Not ideal for campaigns if possible to avoid.
+  - Not ideal for campaigns, avoid if possible.
 - **Non-Contracts:**
   - **Incompatible (INOP)** or higher. Avoid if possible. Allowed because it does not require the pilot to manually switch the setting to SFM (it is automatically used)
 
