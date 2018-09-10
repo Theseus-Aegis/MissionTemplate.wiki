@@ -2,7 +2,7 @@ A list of helicopters which currently support the **Advanced Flight Model**, as 
 
 - This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.
 - It is noted how well they support AFM (refer to [compatibility legend below](#compatibility-legend)), as well as their support for fast-roping.
-- It is noted in what types of missions each category may be used in the [mission category legend below](#mission-category-status).
+- It is noted in what types of missions each category may be used in the [mission category preference below](#mission-category-preference).
 - If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `jonpas` directly on Slack - note the helicopter in question and it will be tested and updated or added.
 
 Mod & Name | AFM | Fast-Roping | Notes
@@ -24,7 +24,9 @@ UH-1Y Venom | FC+ | 0 ropes | bump on entry
 
 _Last updated: 2018-08-06_
 
-## Mission Category Status
+## Mission Category Preference
+
+_The following are preferences, they may not be followed exactly to the word, this shows ideal situation (except Explodey category, which is banned in all cases)._
 
 Designation | Short | Campaigns | Contracts | Non-Contracts
 ----------- | :---: | :-------: | :-------: | :-----------:
