@@ -58,11 +58,14 @@ Replace CampaginName with the name of your campaign. XX indicates which number t
 Contracts are normal one-off missions that still uses Apollo, the persistence system we use.
 - **Non-Contract missions:** `tac_ncoXX_MissionName`  
 Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.  
-These missions should be playable without the mission maker being available, and as such doesn't utilize Zeus.
+These missions should be playable without the mission maker being available, and as such doesn't utilize Zeus.  
+Replace XX with the number of max player slots in the mission (not including Headless Clients).
 - **Zeus missions:** `tac_zcoXX_MissionName`  
-Very similar to Non-Contract missions, except these missions do utilize Zeus.
+Very similar to Non-Contract missions, except these missions do utilize Zeus.  
+As with Non-Contracts, replace XX with the number of max player slots.
 - **Gimmicks:** `tac_gimXX_MissionName`  
-These are gimmicky gamemodes, and can be anything from racing to wild west shooting.  
+These are gimmicky gamemodes, and can be anything from racing to wild west shooting.    
+As with Non-Contracts, replace XX with the number of max player slots.
 
 For both Non-Contracts and Gimmicks, you'll need to replace XX with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that Headless Clients are not included here, but they should be included when setting the max player counter in the `description.ext`).  
 This helps admins instantly know how many slots the mission supports.  
