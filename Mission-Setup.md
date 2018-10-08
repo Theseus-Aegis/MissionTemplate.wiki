@@ -59,7 +59,7 @@ Contracts are normal one-off missions that still uses Apollo, the persistence sy
 - **Non-Contract missions:** `tac_ncoXX_MissionName`  
 Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.  
 These missions should be playable without the mission maker being available, and as such doesn't utilize Zeus.
-- **Zeus missions:** ``tac_zcoXX_MissionName`  
+- **Zeus missions:** `tac_zcoXX_MissionName`  
 Very similar to Non-Contract missions, except these missions do utilize Zeus.
 - **Gimmicks:** `tac_gimXX_MissionName`  
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting.  
