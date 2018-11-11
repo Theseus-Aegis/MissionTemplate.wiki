@@ -216,6 +216,10 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 "Fun" is essentially a category for sounds intended for gimmicky stuff. They are used in the same ways as "[Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)" sounds are.   
 
 ### Classnames & Paths
+- Duck Hunt Theme    
+`tacr_fun_duckhunt`    
+`x\tacr\addons\sounds\fun\duckhunt.ogg`    
+
 - High Noon   
 `tacr_fun_highnoon`   
 `x\tacr\addons\sounds\fun\highnoon.ogg`   
