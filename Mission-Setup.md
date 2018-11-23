@@ -44,7 +44,8 @@ Now edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`
 Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `XX` with the number of playable slots _including_ headless clients. So if your mission has 10 playable slots, then with the headless clients the maxPlayers should be set to 13.
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
-Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission. This is especially true for Non-Contracts / Backup missions where there may not be a briefing page on the website.  
+Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
+This is however required for Non-Contract missions, as the details would rarely be available on the website.  
 
 The Non-Contract template has an additional entry in the briefing file, `Execution`. Due to the nature of these missions, this field is where you as the mission maker can give some rough guidelines / rules for the mission.
 
