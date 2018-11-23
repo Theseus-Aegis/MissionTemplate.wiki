@@ -50,7 +50,7 @@ Next, we'll make a fireteam. We'll add a Team Leader, Autorifleman, Assistant Au
 `Fireteam Leader@Ares 1`, `Autorifleman@Ares 1`, `Asst. Autorifleman@Ares 1` and `Rifleman (AT)@Ares 1`.  
 We'll copy and paste this fireteam twice, and name the second and third group `Ares 2` and `Ares 3` respectively.  
 For our mission, we also want a UH-60 transport helicopter. The helicopter has 2 pilots, 2 gunner seats and 12 passenger seats, so we'll add 2 pilots and 2 crewmen and group them together, then name them:  
-`Pilot (UH-60 (16))@Helios`, `Co-Pilot@Helios` and the two crewmen `Gunner@Helios`.  
+`Pilot@Helios (UH-60 [16])`, `Co-Pilot@Helios (UH-60 [16])` and the two crewmen `Gunner@Helios (UH-60 [16])`.  
 
 Our spawn is now set and ready to go.
 
