@@ -45,7 +45,7 @@ Additionally, if you're making a Non-Contract mission you will need to edit the 
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
-This is however required for Non-Contract missions, as the details would rarely be available on the website.  
+It is however required to fill out the briefing.sqf for Non-Contract missions, as the details would rarely be available on the website.  
 
 The Non-Contract template has an additional entry in the briefing file, `Execution`. Due to the nature of these missions, this field is where you as the mission maker can give some rough guidelines / rules for the mission.
 
