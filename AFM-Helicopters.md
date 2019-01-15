@@ -8,6 +8,7 @@ A list of helicopters which currently support the **Advanced Flight Model**, as 
 Mod & Name | AFM | Fast-Roping | Notes
 ---- | :-: | :---------: | -----
 **Vanilla** | **P** | **Realistic**
+MH-6 / AH-6 Little Bird | P | 0 ropes
 Ka-60 Kasatka | P | 2 ropes
 UH-80 Ghost Hawk | P | 2 ropes, FRIES
 AW101 Merlin | P | 2 ropes
@@ -21,6 +22,10 @@ Mi-24/Mi-35 | P | 0 ropes
 MH-60(S/L) / UH-60(M/L) | P | 1 or 2 rope(s), FRIES
 UH-1Y Venom | FC+ | 0 ropes | bump on entry
 -> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
+**MELB** | **P** | **Realistic**
+AH-6M |  P | 0 ropes
+MH-6M | P | 2 ropes
+H-6M | P | 0 ropes
 
 _Last updated: 2018-08-06_
 
