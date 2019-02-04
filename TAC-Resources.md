@@ -44,12 +44,44 @@ These images are intended to be used on the whiteboard object, and may not show 
 [[/Images/TACResources/previews/maps/wb_chernarus.png]]
 </details>
 
+<details><summary>Chernarus Winter</summary>
+
+**Path:**  
+`x\tacr\addons\images\maps\wb_chernaruswinter.paa`
+
+[[/Images/TACResources/previews/maps/wb_chernaruswinter.png]]
+</details>
+
 <details><summary>Dingor</summary>
 
 **Path:**  
 `x\tacr\addons\images\maps\wb_dingor.paa`
 
 [[/Images/TACResources/previews/maps/wb_dingor.png]]
+</details>
+
+<details><summary>Hellanmaa</summary>
+
+**Path:**  
+`x\tacr\addons\images\maps\wb_hellanmaa.paa`
+
+[[/Images/TACResources/previews/maps/wb_hellanmaa.png]]
+</details>
+
+<details><summary>Ihantala</summary>
+
+**Path:**  
+`x\tacr\addons\images\maps\wb_ihantala.paa`
+
+[[/Images/TACResources/previews/maps/wb_ihantala.png]]
+</details>
+
+<details><summary>Ihantala Winter</summary>
+
+**Path:**  
+`x\tacr\addons\images\maps\wb_ihantalawinter.paa`
+
+[[/Images/TACResources/previews/maps/wb_ihantalawinter.png]]
 </details>
 
 <details><summary>Isla Abramia</summary>
@@ -106,6 +138,14 @@ These images are intended to be used on the whiteboard object, and may not show 
 `x\tacr\addons\images\maps\wb_provinggrounds.paa`
 
 [[/Images/TACResources/previews/maps/wb_provinggrounds.png]]
+</details>
+
+<details><summary>Ruha</summary>
+
+**Path:**  
+`x\tacr\addons\images\maps\wb_ruha.paa`
+
+[[/Images/TACResources/previews/maps/wb_ruha.png]]
 </details>
 
 <details><summary>Shapur</summary>
