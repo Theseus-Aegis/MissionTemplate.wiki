@@ -17,7 +17,7 @@ Put all these at a place where you want the player base to be for when we spawn 
 _NOTE:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
 In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area.
 
-Next, save the mission to generator a folder for the mission files that will be needed.  
+Next, save the mission to generate a folder for the mission files that will be needed.  
 When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
 So, for Contract missions your mission name will be: `tac_co_MissionName`, with _"MissionName"_ being the name of your mission (One word, with the first letter of every word in capital).  
 Example: Mission name is `A Mission On Altis`, so the saved mission name will be: `tac_co_AMissionOnAltis`.
@@ -27,7 +27,7 @@ Don't forget to make sure you edit the `description.ext` file with all the prope
   
 
 You've now set up the inital part of your mission.  
-From here on, crate your objectives, place down enemies and everything else that is needed in your mission.  
+From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
 As always, if you need assistance with anything ranging from scripting, general missiong make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
 
 
@@ -78,4 +78,4 @@ The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby
 - **Persistence**  
 Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.  
 When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.  
-_Important:_ Objects saved to Chronos will not in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
+_Important:_ Objects saved to Chronos will not be in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
