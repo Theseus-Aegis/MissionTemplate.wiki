@@ -264,6 +264,10 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 `tacr_fun_highnoon`   
 `x\tacr\addons\sounds\fun\highnoon.ogg`   
 
+- Tetris 99   
+`tacr_fun_tetris99`   
+`x\tacr\addons\sounds\fun\tetris99.ogg`   
+
 - Wild West Theme   
 `tacr_fun_wildwest`   
 `x\tacr\addons\sounds\fun\wildwest.ogg`   
