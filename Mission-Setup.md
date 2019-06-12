@@ -11,10 +11,10 @@ This page covers the basics of setting up Theseus missions. At this moment, ther
 ## Initial Setup
 To start, first download the latest version of the Mission Template:  
 https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
-Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 3 more folders: `compositions`, `Contract Template` and `Non-Contract Template`.
-Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20Non-Contract%20Template`) to your Arma 3 compositions folder. The default path should be:  
+Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 4 more folders: `compositions`, `Contract Template` and `Non-Contract Template` and `Zeus Template`.
+Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20Non-Contract%20Template` etc.) to your Arma 3 compositions folder. The default path should be:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
-Now ingame, you can open your custom composition menu, where you'll see two template entries:  
+Now ingame, you can open your custom composition menu, where you'll see some template entries:  
 
 [[/Images/MissionSetup/setup_example01.png]]  
 `TAC Contract Template` is used for regular persistent contract missions. It contains all the units for the spawning, a respawn marker, Spectator screen etc.  

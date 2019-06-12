@@ -1,1 +1,81 @@
-_Under construction_
+This page goes into details on how to make a Non-Contract mission for Theseus.  
+First, make sure you've read and understood the [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup) wiki page before continuing.  
+If you have any questions, feel free to ask in the `#dev-missions` channel on Slack.  
+
+#### Contents
+- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#initial-setup)
+- [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-the-briefing)
+- [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#map-markers)
+- [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#zeusing)
+- [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#campaigns)
+
+
+## Initial Setup
+Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
+From your `Custom Compositions`, put down the `TAC - Contract Template` composition. This will put down a couple of objects, among them being the player spawn itself, 3 headless clients, a game master modules and a few more objects.  
+Put all these at a place where you want the player base to be for when we spawn in. The players should be in a somewhat open space area, and should _not_ be on a road where vehicles may drive be driving. The spectator screen should be in a place that is easy to find. The armory crates should also be in some easy to locate and access area. Note, it is a good idea to make some copies of the armory crates, to ensure there's enough and that players do not have to wait in turns in order to access a crate.  
+_NOTE:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
+In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area.
+
+Next, save the mission to generator a folder for the mission files that will be needed.  
+When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
+So, for Contract missions your mission name will be: `tac_co_MissionName`, with _"MissionName"_ being the name of your mission (One word, with the first letter of every word in capital).  
+Example: Mission name is `A Mission On Altis`, so the saved mission name will be: `tac_co_AMissionOnAltis`.
+
+Finally after saving the mission, you'll need to copy the template files over to the newly saved mission, as described [here in the Mission Setup wiki page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template).  
+Don't forget to make sure you edit the `description.ext` file with all the proper information.  
+  
+
+You've now set up the inital part of your mission.  
+From here on, crate your objectives, place down enemies and everything else that is needed in your mission.  
+As always, if you need assistance with anything ranging from scripting, general missiong make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
+
+
+## Making the Briefing
+While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `fn_briefing.sqf` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
+The `fn_briefing.sqf` file is located under the `functions` folder in the root directory of your mission.  
+Edit this file with a text editor of your choice, for example Notepad++. Inside the file, edit each section with the proper information.  
+- **Situation**  
+Describe the overall situation of the mission, and include details of friendly and enemy forces.  
+- **Equipment**  
+Give information on the available equipment, which cars and helicopters players have access to. Any other/special assets that do not fit under "Ground" or "Air" goes under "Special". This could, for example, be drones.  
+If there's no access to certain assets, then leave the assets at `N/A`.
+- **Objectives**  
+Give a short rundown of the objectives Theseus has been tasked with, and fill out the primary and secondary objectives in short bullet form. `Primary Objectives` are for any objectives that are deemed as a requirement for mission completion, while `Secondary Objectives` are for additional tasks that, while not crucial for mission completion, should still be completed if the opportunity presents itself.  
+
+At the top of the `fn_briefing.sqf` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.  
+
+
+## Map Markers
+It is a good idea to keep the map clear of as many preset markers as possible, so that the map is "cleaned" up for the players to put their own markers.  
+Generally things like the base marker for where Theseus spawns is fine, however for objective markers, try and use marker links instead.  
+In the editor, under `System` you can place an `Empty` marker. These markers are not visible ingame. Give this marker a variable name, for example `task_01`. Then in the `fn_briefing.sqf` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then ingame, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.  
+In general for markers, it can be summarised that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
+
+
+## Zeusing
+Generally it is allowed to utilize Zeus in contract missions, however there is some ground rules.  
+First, it is important to note that when zeusing, you are _not_ building a mission, but _controlling_ it. That is to say, you're not putting down bases, filling locations with enemies etc. All of this should already have been done when making the mission. Instead, when Zeusing you'll mainly be responsibly for ensuring the players have fun through smaller interactions with zeus controlled units, as well as making sure that the AI doesn't pull any shenanigans that can result in odd behavior.  
+And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using Actionbuilder instead of spawning units with Zeus.  
+Of course, the occasional spawning in is fine, if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves. In this case, it is okay to spawn in a replacement AI).  
+
+Additionally, it is also advised that you ensure your mission is fully playable _without_ an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.  
+Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. 
+
+
+## Campaigns
+Theseus Campaigns is a series of contract missions telling a shorter collected story. They are usually all on the same map, but not necessarily always.  
+As campaigns are made up of contract missions, most of what has been mentioned already is the same, however there's some slight changes to a few points.  
+
+- **Naming**  
+The names of campaign missions differ slightly, as explained in the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention).
+For campaigns, you'll name your mission the following: `tac_ca_CampaignNameXX_MissionName` where _"CampaignName"_ is the name of your campaign, _XX_ is the number for the mission, and _"MissionName"_ is the name of the mission.  
+For example, you're running a campaign called `Operation Mars`, and you're making the third mission in the campaign called `Martians`. The name of your mission will then be: `tac_ca_OperationMars03_Martians`  
+- **Lobby**  
+It is a good idea to have a "lobby" mission that can be switched to in-between campaign missions. This lobby mission will have no AI placed, and very minimal objects placed (generally only objects within the Theseus FOB should be placed).  
+This gives a small mission that is quick to load, so players can quickly log in mid-week and change gear, without worrying about potential AI running about etc.  
+The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby` where _"CampaignName"_ once again is the name of the campaign.  
+- **Persistence**  
+Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.  
+When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.  
+_Important:_ Objects saved to Chronos will not in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
