@@ -3,11 +3,11 @@ First, make sure you've read and understood the [Mission Setup](https://github.c
 If you have any questions, feel free to ask in the `#dev-missions` channel on Slack.  
 
 #### Contents
-- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#initial-setup)
-- [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-the-briefing)
-- [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#map-markers)
-- [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#zeusing)
-- [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#campaigns)
+- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
+- [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
+- [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
+- [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
+- [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
 
 
 ## Initial Setup
