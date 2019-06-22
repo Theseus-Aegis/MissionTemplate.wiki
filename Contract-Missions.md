@@ -26,9 +26,9 @@ Finally after saving the mission, you'll need to copy the template files over to
 Don't forget to make sure you edit the `description.ext` file with all the proper information.  
   
 
-You've now set up the inital part of your mission.  
+You've now set up the initial part of your mission.  
 From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
-As always, if you need assistance with anything ranging from scripting, general missiong make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
+As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
 
 
 ## Making the Briefing
@@ -48,9 +48,13 @@ At the top of the `fn_briefing.sqf` file you'll also see a comment section which
 
 ## Map Markers
 It is a good idea to keep the map clear of as many preset markers as possible, so that the map is "cleaned" up for the players to put their own markers.  
-Generally things like the base marker for where Theseus spawns is fine, however for objective markers, try and use marker links instead.  
-In the editor, under `System` you can place an `Empty` marker. These markers are not visible ingame. Give this marker a variable name, for example `task_01`. Then in the `fn_briefing.sqf` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then ingame, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.  
-In general for markers, it can be summarised that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
+Generally things like the base marker for where Theseus spawns is fine, however for objective markers, try and either use grid references, or use marker links instead.
+
+Grid references should be self explanatory, simply write down the 6-digit grid of a location, eg. an objective. If you need something to be more exact, then use an 8-digit grid instead.
+
+For marker links, in the editor, under `System` you can place an `Empty` marker. These markers are not visible in-game. Give this marker a variable name, for example `task_01`. Then in the `fn_briefing.sqf` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then in-game, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.
+
+In general for markers, it can be summarized that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
 
 
 ## Zeusing
