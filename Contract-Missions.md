@@ -6,6 +6,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
 - [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
 - [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
+- [Mission Start Time](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#mission-start-time)
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
 - [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
 
@@ -55,6 +56,12 @@ Grid references should be self explanatory, simply write down the 6-digit grid o
 For marker links, in the editor, under `System` you can place an `Empty` marker. These markers are not visible in-game. Give this marker a variable name, for example `task_01`. Then in the `fn_briefing.sqf` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then in-game, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.
 
 In general for markers, it can be summarized that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
+
+
+## Mission Start Time
+In most cases, the Arma server is restarted approximately 30 minutes before the start of the mission, and the mission will then be up. This gives people time to join the server and equip their gear.  
+This means you'll have to take this into account when setting the time for the mission, and set the time to be 30 minutes earlier in-game.  
+For example, if you wish the mission to start at 19:45, then in the editor you need to set the mission to start at 19:15. This way, after about 30 minutes when the contract "officially" starts, the time of the mission will be 19:45.
 
 
 ## Zeusing
