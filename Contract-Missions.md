@@ -59,7 +59,7 @@ In general for markers, it can be summarized that anything inside the AO that co
 
 
 ## Mission Start Time
-In most cases, the Arma server is restarted approximately 30 minutes before the start of the mission, and the mission will then be up. This gives people time to join the server and equip their gear.  
+In most cases, the Arma server is restarted approximately 30 minutes before the start of the contract, and the mission will then be up. This gives people time to join the server and equip their gear.  
 This means you'll have to take this into account when setting the time for the mission, and set the time to be 30 minutes earlier in-game.  
 For example, if you wish the mission to start at 19:45, then in the editor you need to set the mission to start at 19:15. This way, after about 30 minutes when the contract "officially" starts, the time of the mission will be 19:45.
 
