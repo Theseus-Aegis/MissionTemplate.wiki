@@ -17,6 +17,6 @@ Look for the most recent date/time for the file ending in .RPT, open it with a t
 
 #### Unit Spawning
 
-As stated in the mission wiki, Spawning mid-mission should be kept to a minimum. This refers to ActionBuilder & Zeus as they are designed to expand upon your mission and not build it. Minimalistic spawning should be used and your mission should be thoroughly planned out to accomodate this.
+As stated in the mission wiki, Spawning mid-mission should be kept to a minimum. This refers to Action Builder & Zeus as they are designed to expand upon your mission and not build it. Minimalistic spawning should be used and your mission should be thoroughly planned out to accomodate this.
 
 When spawning units with Zeus/ActionBuilder try to keep it slow and minimalistic, Naturally when spawning units it causes Desync which every player can and more than likely will notice.
