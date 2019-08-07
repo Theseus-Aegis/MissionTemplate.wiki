@@ -12,3 +12,5 @@ Details and guidelines on how to make a Non-Contract mission.
 List of helicopters which supports the Advanced Flight Model.
 * [TAC Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)  
 Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
+* [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Theseus-Quality-Checklist)  
+Your mission should pass this quality control before you submit it for playing.
