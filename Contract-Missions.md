@@ -67,9 +67,9 @@ For example, if you wish the mission to start at 19:45, then in the editor you n
 
 ## Vehicles
 For Contract missions, we have a few standard vehicles that we utilize. 
-For regular day-to-day operations, we use the Polaris DAGOR. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
-For high-danger situations, we have the Eagle IV's, which provide great protection, however only fits 4 people. Again, these can be found under the `Theseus Inc.` faction.  
-For more covert operations, we often use the CUP SUV, which can be found for a couple of different factions, for example the `ION PMC` faction on the INDEPENDENT side.  
+For regular day-to-day operations, we use the **Polaris DAGOR**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
+For high-danger situations, we have the **Eagle IV**'s, which provide great protection, however only fits 4 people. Again, these can be found under the `Theseus Inc.` faction.  
+For more covert operations, we often use the CUP **SUV**, which can be found for a couple of different factions, for example the `ION PMC` faction on the INDEPENDENT side.  
 Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
 So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
 
