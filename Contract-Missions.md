@@ -73,7 +73,7 @@ For more covert operations, we often use the CUP **SUV**, which can be found for
 Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
 So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
 
-For helicopters, we usually have the MELB Little Birds as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.  
+For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M variants from MELB mod) as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.  
 For larger transports, we usually prefer the UH-60M Blackhawks, which can be found under the `United States Army` faction for BLUFOR.  
 However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types.  
 That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/AFM-Helicopters  
