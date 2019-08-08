@@ -7,6 +7,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 - [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
 - [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
 - [Mission Start Time](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#mission-start-time)
+- [Vehicles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#vehicles)
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
 - [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
 
@@ -62,6 +63,25 @@ In general for markers, it can be summarized that anything inside the AO that co
 In most cases, the Arma server is restarted approximately 30 minutes before the start of the contract, and the mission will then be up. This gives people time to join the server and equip their gear.  
 This means you'll have to take this into account when setting the time for the mission, and set the time to be 30 minutes earlier in-game.  
 For example, if you wish the mission to start at 19:45, then in the editor you need to set the mission to start at 19:15. This way, after about 30 minutes when the contract "officially" starts, the time of the mission will be 19:45.
+
+
+## Vehicles
+For Contract missions, we have a few standard vehicles that we utilize. 
+For regular day-to-day operations, we use the Polaris DAGOR. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
+For high-danger situations, we have the Eagle IV's, which provide great protection, however only fits 4 people. Again, these can be found under the `Theseus Inc.` faction.  
+For more covert operations, we often use the CUP SUV, which can be found for a couple of different factions, for example the `ION PMC` faction on the INDEPENDENT side.  
+Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
+So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
+
+For helicopters, we usually have the little birds as our standard helo. All Little Bird variants can be found on the `Theseus Inc.` faction.  
+For larger transports, we usually prefer the UH-60M Blackhawks, which can be found under the `United States Army` faction for BLUFOR.  
+However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types.  
+That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/AFM-Helicopters  
+Note that AFM support is only important for player used vehicles. What the AI uses does not matter.
+
+A final note on all vehicles that we use is that you need to clear the equipment storage.  
+Either double-click a vehicle, or right click and hit `Attributes` to open the attribute window. From there, expand the `Object: Equipment Storage` section, and press the `CLEAR` button.  
+You do not have to clear the inventory of AI vehicles, this is only for the player used ones to ensure they're not filled with things we shouldn't have.
 
 
 ## Zeusing
