@@ -11,7 +11,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 
 ## Initial Setup
 Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
-From your `Custom Compositions`, put down the Non-Contract Template. This should put down 3 Headless Clients (named `headlessclient1`, `headlessclient2` and `headlessclient3`, as well as a Game Master (Zeus) module.  
+From your `Custom Compositions`, put down the Contract Template. Units can be removed and replaced with ones of your own choosing.
 Next, save the mission to generate a folder for the mission files you'll need.  
 When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
 So, for Non-Contract missions your mission name will be: `tac_ncoXX_MyMissionName` with _"XX"_ being the number of playable slots you have, and _"MyMissionName"_ being the name of the mission itself.  
