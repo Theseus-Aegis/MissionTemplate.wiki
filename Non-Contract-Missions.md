@@ -32,7 +32,7 @@ An example on how a summary could look:
 
 
 ## Making a Spawn
-Since Non-Contract missions can vary greatly, there's no set unit template available. It is up to you to decide what gear players get, how many units you have etc.  
+Since Non-Contract missions can vary greatly, It is up to you to decide what gear players get, how many units you have etc.  
 That said, there are some rough guidelines you should follow.  
 
 - When making units you need to keep in mind the order in which you place them down. This order matters, as the first unit/group is placed at the top of the lobby/role selection screen, with second unit/group as underneath and so on.  
