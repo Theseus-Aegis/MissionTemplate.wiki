@@ -1,4 +1,4 @@
-This page covers the basics of setting up Theseus missions. At this moment, there's no guides here on how to actually use the EDEN editor to make your mission (such as setting up triggers, objectives etc.), however the internet is full of guides, so you can search around. Additionally, you can also ask in the `#dev-missions` channel on Slack.
+This page covers the basics of setting up Theseus missions. A mission file based guide has been added which covers a lot of the basics and some more advanced techniques, you can also ask in the `#dev-missions` channel on Slack.
 
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#initial-setup)
@@ -11,16 +11,14 @@ This page covers the basics of setting up Theseus missions. At this moment, ther
 ## Initial Setup
 To start, first download the latest version of the Mission Template:  
 https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
-Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 4 more folders: `compositions`, `Contract Template` and `Non-Contract Template` and `Zeus Template`.
-Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20Non-Contract%20Template` etc.) to your Arma 3 compositions folder. The default path should be:  
+Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 4 more folders: `compositions`, `Contract Template` and `Scripts` and `Theseus Mission Making Guide`.
+Copy the contents of the `compositions` folder (`TAC%20Contract%20Template` and `TAC%20-%20General%20Crates`) to your Arma 3 compositions folder. The default path should be:  
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\compositions\`  
 Now ingame, you can open your custom composition menu, where you'll see some template entries:  
 
 [[/Images/MissionSetup/setup_example01.png]]  
-`TAC Contract Template` is used for regular persistent contract missions. It contains all the units for the spawning, a respawn marker, Spectator screen etc.  
+`TAC Contract Template` is used for regular persistent contract missions and Non-Contract missions. It contains all the units for the spawning, a respawn marker, Spectator screen etc.  
 NOTE: The respawn marker is required for respawning to work correctly. This marker is only visible in the map screen of the editor. Make sure this marker is there, and that it is placed wherever you want players to respawn if they die.  
-
-`TAC Non-Contract Template` is for non-persistent missions. This only contains the 3 headless clients, as well as a Game Master module set up for Zeus.  
 
 You can now start working on your mission.
 
@@ -28,7 +26,7 @@ You can now start working on your mission.
 
 ## Importing and editing the required files from the template
 Theseus missions will need some required files found in the template, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.  
-These files are found inside the `Contract Template` or `Non-Contract Template` folders, mentioned earlier:  
+These files are found inside the `Contract Template` folder, mentioned earlier:  
 
 [[/Images/MissionSetup/setup_example02.png]]  
 You'll first need to save your mission before you can move these files into your mission directory (make sure you follow the [naming convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) when saving your mission).  
@@ -40,14 +38,12 @@ Once the files have been copied over, you'll need to edit some of them.
 First you'll want to open `description.ext`.  
 Edit the `OnLoadName` to have the name of your mission.  
 Edit the `OnLoadMission` to have a small summary. This is the text under the loading image. Keep it short, make a pun or whatever.  
-Now edit the `author` line to have your name, eg. `K.Kresky, Theseus Inc.`  
-Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `XX` with the number of playable slots _including_ headless clients. So if your mission has 10 playable slots, then with the headless clients the maxPlayers should be set to 13.
+Now edit the `author` line to have your name, eg. `Krestoffer Kresky, Theseus Inc.`  
+Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `32` with the number of playable slots _including_ headless clients. So if your mission has 10 playable slots, then with the headless clients the maxPlayers should be set to 13.
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
 It is however required to fill out the briefing.sqf for Non-Contract missions, as the details would rarely be available on the website.  
-
-The Non-Contract template has an additional entry in the briefing file, `Execution`. Due to the nature of these missions, this field is where you as the mission maker can give some rough guidelines / rules for the mission.
 
 
 
@@ -68,7 +64,7 @@ As with Non-Contracts, replace XX with the number of max player slots.
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting.    
 As with Non-Contracts, replace XX with the number of max player slots.
 
-For both Non-Contracts and Gimmicks, you'll need to replace XX with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that Headless Clients are not included here, but they should be included when setting the max player counter in the `description.ext`).  
+For both Non-Contracts and Gimmicks, you'll need to replace `32` with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that Headless Clients are not included here, but they should be included when setting the max player counter in the `description.ext`).  
 This helps admins instantly know how many slots the mission supports.  
 It is not required to do this for regular contract missions, as they would be using our normal spawn template which has a set amount of units already.    
 If you wish, you can also include the version after the mission name, like so:    
@@ -83,7 +79,7 @@ However, for some mission types (Non-Contracts & Gimmicks) you'll want to disabl
 To do this, open your mission directory, then find and edit `cba_settings.sqf`.  
 Change `force tac_apollo_enabled = true;` from `true` to `false`.  
 Do remember that you'll now need to assign gear to units yourself.  
-NOTE: By default, the `Contract` and `Non-Contract` files from the template already has Apollo enabled/disabled properly.
+NOTE: By default, the `Contract` file from the template already has Apollo enabled.
 
 
 
