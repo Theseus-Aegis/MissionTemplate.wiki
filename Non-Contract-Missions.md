@@ -23,7 +23,7 @@ Finally, edit the `cba_settings.sqf` file and change `force tac_apollo_enabled =
 
 
 ## Lobby Summary
-Non-Contract missions need a lobby summary, as they help explain if the mission requires anything specific.  
+While not explicitly required, it's recommended for Non-Contract missions to have a lobby summary, as they help explain if the mission requires anything specific.  
 To set the lobby summary, go to your `Attributes` menu at the top toolbar, then `Multiplayer`, and then under the second tab (`Lobby`) you have `Summary`.  
 You can here include a very brief description of the mission, however most importantly you want to include specific slotting details. For example, if your mission requires en engineer to blow up something, or a pilot for transport, include that here. If something is just extra firepower, but not required for mission completion, don't include it.  
 Additionally, while you should try and stick with helicopters that support AFM (`Advanced Flight Model`), _if_ your mission really needs something that doesn't support it, then you'll need to state in the summary which helicopter(s) doesn't support AFM.  
