@@ -18,6 +18,8 @@ So, for Non-Contract missions your mission name will be: `tac_ncoXX_MyMissionNam
 Finally, you'll need to copy the mission files over to your newly saved mission, as described [here in the Mission Setup wiki page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template).  
 Don't forget to make sure you edit the `description.ext` file.
 
+Finally, edit the `cba_settings.sqf` file and change `force tac_apollo_enabled = true;` from `true` to `false`. This will disable Apollo, allowing you to set the load-outs for the players.
+
 
 
 ## Lobby Summary
