@@ -20,6 +20,7 @@ Mi-290 Taru / CH-54 Skycrane (Transport) | P | 2 ropes
 Mi-24/Mi-35 | P | 0 ropes
 -> Mi-24 Superhind | INOP |
 MH-60(S/L) / UH-60(M/L) | P | 1 or 2 rope(s), FRIES
+MH-47E | INOP | 0 rope(s) (2 in >1.12.0) | no sounds (FC otherwise)
 SA-330 Puma HC(1/2) | INOP | 2 ropes
 UH-1Y Venom | FC+ | 0 ropes | bump on entry
 -> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
