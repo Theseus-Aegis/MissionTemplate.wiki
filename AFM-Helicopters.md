@@ -29,7 +29,7 @@ AH-6M |  P | 0 ropes
 MH-6M | P | 2 ropes
 H-6M | P | 0 ropes
 
-_Last updated: 2018-08-06_
+_Last updated: 2020-07-06_
 
 ## Mission Category Preference
 
