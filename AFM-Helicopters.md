@@ -8,15 +8,16 @@ A list of helicopters which currently support the **Advanced Flight Model**, as 
 Mod & Name | AFM | Fast-Roping | Notes
 ---- | :-: | :---------: | -----
 **Vanilla** | **P** | **Realistic**
-MH-6 / AH-6 Little Bird | P | 0 ropes
-Ka-60 Kasatka | P | 2 ropes
-UH-80 Ghost Hawk | P | 2 ropes, FRIES
 AW101 Merlin | P | 2 ropes
-CH47I Huron | P | 2 ropes
 AW159 Wildcat | P | 2 ropes, FRIES
+CH47I Huron | P | 2 ropes
+Ka-60 Kasatka | P | 2 ropes
+MH-6 / AH-6 Little Bird | P | 0 ropes
 Mi-290 Taru / CH-54 Skycrane (Bench) | P | 4 ropes
 Mi-290 Taru / CH-54 Skycrane (Transport) | P | 2 ropes
+UH-80 Ghost Hawk | P | 2 ropes, FRIES
 **CUP** | **Mixed** | **Realistic**
+AW159 Wildcat | INOP | 2 ropes, FRIES
 Mi-24/Mi-35 | P | 0 ropes
 -> Mi-24 Superhind | INOP |
 MH-60(S/L) / UH-60(M/L) | P | 1 or 2 rope(s), FRIES
@@ -26,10 +27,10 @@ UH-1Y Venom | FC+ | 0 ropes | bump on entry
 -> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
 **MELB** | **P** | **Realistic**
 AH-6M |  P | 0 ropes
-MH-6M | P | 2 ropes
 H-6M | P | 0 ropes
+MH-6M | P | 2 ropes
 
-_Last updated: 2020-07-06_
+_Last updated: 2020-08-05_
 
 ## Mission Category Preference
 
