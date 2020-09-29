@@ -60,7 +60,7 @@ Our spawn is now set and ready to go.
 
 
 ## Making the Briefing
-As Non-Contract missions does not (usually) have a briefing on the contract page on the Theseus Website, these missions will need to use the `fn_briefing.sqf`.  
+As Non-Contract missions may not have a briefing on the contract page on the Theseus Website, these missions will need to use the `fn_briefing.sqf`.  
 In your mission folder, go to `functions` and then edit `fn_briefing.sqf`. If players play as another side (OPFOR or Independent), then you need to move all three `_player createDiaryRecord ...` entries to the correct side.  
 Edit each section so they have the necessary information:
 - **Situation**  
