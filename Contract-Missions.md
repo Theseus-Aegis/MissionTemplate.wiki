@@ -67,9 +67,9 @@ For example, if you wish the mission to start at 19:45, then in the editor you n
 
 ## Vehicles
 For Contract missions, we have a few standard vehicles that we utilize. 
-For regular day-to-day operations, we use the **Polaris DAGOR**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
-For high-danger situations, we have the **Eagle IV**'s, which provide great protection, however only fits 4 people. Again, these can be found under the `Theseus Inc.` faction.  
-For more covert operations, we often use the CUP **SUV**, which can be found for a couple of different factions, for example the `ION PMC` faction on the INDEPENDENT side.  
+For regular day-to-day operations, we use the **Arcadian GT**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
+For high-danger situations, we have the **M-ATV**'s, which provide great protection, however only fits 4 people. These can be found under the `NATO` faction.  
+For more offroad based operations, we often use the **Polaris DAGOR**, These can be found under the `NATO` faction.  
 Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
 So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
 
@@ -85,7 +85,7 @@ You do not have to clear the inventory of AI vehicles, this is only for the play
 
 
 ## Zeusing
-Generally it is allowed to utilize Zeus in contract missions, however there is some ground rules.  
+Generally it is allowed to utilize Zeus in contract missions, however there are some ground rules.  
 First, it is important to note that when zeusing, you are _not_ building a mission, but _controlling_ it. That is to say, you're not putting down bases, filling locations with enemies etc. All of this should already have been done when making the mission. Instead, when Zeusing you'll mainly be responsible for ensuring the players have fun through smaller interactions with zeus controlled units, as well as making sure that the AI doesn't pull any shenanigans that can result in odd behavior.  
 And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using Actionbuilder instead of spawning units with Zeus.  
 Of course, the occasional spawning in is fine, such as if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves. In this case, it is okay to spawn in a replacement AI).  
