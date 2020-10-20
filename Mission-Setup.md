@@ -29,7 +29,7 @@ Theseus missions will need all files and folders INSIDE the `Contract Template` 
 
 [[/Images/MissionSetup/setup_example02.png]]  
 You'll first need to save your mission before you can move these files into your mission directory (make sure you follow the [naming convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) when saving your mission).  
-When your mission is saved, copy the files from either the Contract or Non-Contract template, depending on what type of mission you're making.  
+When your mission is saved, copy the files from the Contract Template.  
 Then, paste the files into your mission directory where you saved the mission. The default directory is:
 `C:\Users\*USERNAME*\Documents\Arma 3 - Other Profiles\*A3 PROFILE*\missions\` (or `mpmissions`, if you saved there instead).  
 
@@ -38,7 +38,7 @@ First you'll want to open `description.ext`.
 Edit the `OnLoadName` to have the name of your mission.  
 Edit the `OnLoadMission` to have a small summary. This is the text under the loading image. Keep it short, make a pun or whatever.  
 Now edit the `author` line to have your name, eg. `Krestoffer Kresky, Theseus Inc.`  
-Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `37` with the number of playable slots _including_ headless clients. So if your mission has 10 playable slots, then with the headless clients the maxPlayers should be set to 13.
+Additionally, if you're making a Non-Contract mission you will need to edit the `maxPlayers` line. Replace `37` with the number of playable slots _including_ the headless client. So if your mission has 10 playable slots, then with the headless client the maxPlayers should be set to 11.
 
 Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
@@ -63,7 +63,7 @@ As with Non-Contracts, replace XX with the number of max player slots.
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting.    
 As with Non-Contracts, replace XX with the number of max player slots.
 
-For both Non-Contracts and Gimmicks, you'll need to replace `37` with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that Headless Clients are not included here, but they should be included when setting the max player counter in the `description.ext`).  
+For both Non-Contracts and Gimmicks, you'll need to replace `37` with the number of slots your mission supports (eg, if your mission has 20 playable slots, then the mission name would be `tac_nco20_MissionName`. Remember that the Headless Client is not included here, but it should be included when setting the max player counter in the `description.ext`).  
 This helps admins instantly know how many slots the mission supports.  
 It is not required to do this for regular contract missions, as they would be using our normal spawn template which has a set amount of units already.    
 If you wish, you can also include the version after the mission name, like so:    
