@@ -25,7 +25,7 @@ You can now start working on your mission.
 
 
 ## Importing and editing the required files from the template
-Theseus missions will need all files and folders INSIDE the `Contract Template` folder, such as `description.ext`, `initPlayerLocal.sqf` etc., before they are complete.    
+Theseus missions will need all files and folders INSIDE the `Contract Template` folder, such as `description.ext` or `initPlayerLocal.sqf` before they are complete.    
 
 [[/Images/MissionSetup/setup_example02.png]]  
 You'll first need to save your mission before you can move these files into your mission directory (make sure you follow the [naming convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) when saving your mission).  
