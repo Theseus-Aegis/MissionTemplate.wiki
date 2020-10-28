@@ -9,6 +9,14 @@ This page covers the basics of setting up Theseus missions. A mission file based
 
 
 ## Initial Setup
+All newly made missions should have Binarisation of the scenario file disabled along with `Automatic composition layering` which can be done via the preferences menu (Ctrl+K) or it can be done by editing `Your%20Name.3den.Arma3Profile` and adding the following:
+```
+class EngineAttributes
+{
+	saveBinarized=0;
+	placeCompositionInLayer=0;
+};
+```
 To start, first download the latest version of the Mission Template:  
 https://github.com/Theseus-Aegis/MissionTemplate/releases/latest  
 Once downloaded, extract the files from the zip. You should have a folder named `TAC-Mission-Template`. Within this folder, you'll see 4 more folders: `compositions`, `Contract Template` and `Scripts` and `Theseus Mission Making Guide`.
