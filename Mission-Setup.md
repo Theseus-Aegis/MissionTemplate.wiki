@@ -7,6 +7,7 @@ This page covers the basics of setting up Theseus missions. A mission file based
 - [Disabling Apollo / Persistence](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#disabling-apollo--persistence)
 - [Mission Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#mission-autotest)
 
+---
 
 ## Initial Setup
 All newly made missions should have Binarisation of the scenario file disabled along with `Automatic composition layering` which can be done via the preferences menu (Ctrl+K) or it can be done by editing `Your%20Name.3den.Arma3Profile` and adding the following:
@@ -30,7 +31,7 @@ NOTE: The respawn marker is required for respawning to work correctly. This mark
 
 You can now start working on your mission.
 
-
+---
 
 ## Importing and editing the required files from the template
 Theseus missions will need all files and folders INSIDE the `Contract Template` folder, such as `description.ext` or `initPlayerLocal.sqf` before they are complete.    
@@ -52,7 +53,7 @@ Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
 It is however required to fill out the briefing.sqf for Non-Contract missions, as the details would rarely be available on the website.  
 
-
+---
 
 ## Naming Convention
 When saving a mission, follow this naming convention, as it makes it easier for server admins to sort through and figure out which mission is which:  
@@ -78,7 +79,7 @@ If you wish, you can also include the version after the mission name, like so:
 `tac_nco12_SomeName_v2`    
 This can help to let us know if we're using the latest version of a mission or not (in case you decide to make some updates to your mission).
 
-
+---
 
 ## Disabling Apollo / Persistence
 Apollo is the persistence system we use. It allows us to save your current position as well as loadout across missions. It even allows us to save vehicles, and their contents!  
@@ -88,7 +89,7 @@ Change `force tac_apollo_enabled = true;` from `true` to `false`.
 Do remember that you'll now need to assign gear to units yourself.  
 NOTE: By default, the `Contract` file from the template already has Apollo enabled.
 
-
+---
 
 ## Mission Autotest
 The Mission Autotest can be used to check if there's any immediate issues with your mission.  
