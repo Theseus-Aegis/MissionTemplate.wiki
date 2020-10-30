@@ -11,7 +11,9 @@ This wiki page will have previews of the different files the mod adds, as well a
   * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
   * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
+
 ---
+
 # Images
 To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the object's attributes, and then at the bottom insert the image path.
 
@@ -180,6 +182,8 @@ These images are intended to be used on the whiteboard object, and may not show 
 [[/Images/TACResources/previews/maps/wb_zargabad.png]]
 </details>
 
+---
+
 ## Signs
 <details><summary>Armory</summary>
 
@@ -206,6 +210,7 @@ These images are intended to be used on the whiteboard object, and may not show 
 </details>
 
 ---
+
 # Sounds
 _Note: Currently no previews available for sounds, so will just have to try them out ingame._
 
