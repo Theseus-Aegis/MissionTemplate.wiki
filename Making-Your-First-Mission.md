@@ -1,6 +1,6 @@
 This page will guide you on making your very first mission for Theseus.
 
-#### Guidelines
+### Guidelines
 New mission makers as a general rule do not immediately start making Saturday Contracts, instead the first will be a non-contract mission to ensure quality and to gain feedback from members.
 
 If you are brand new to mission making you will want to start with a basic idea to work with, keep in mind that NCO missions do not require us to be playing as Theseus using our own gear. Going for more intermediate/advanced plans is never a good idea, while you do have support from the mission making team it is generally a good idea to learn this for yourself and not rely on others to do it for you.
@@ -9,7 +9,7 @@ Before the mission is submitted for review you should ensure that the Autotest h
 
 ---
 
-#### Good Practice
+### Good Practice
 Some key points to ensure that your mission maintains the Theseus standard.
 
 **Ambient Objects** - Objects placed in the mission take performance away, The performance hit can be negated by disabling simulation or setting it as a simple object. Things that do not ever need to be interacted with or moved should have disabled simulation or marked as a simple object.
@@ -26,7 +26,7 @@ Some key points to ensure that your mission maintains the Theseus standard.
 
 ---
 
-#### Avoidances
+### Avoidances
 For the very first mission it is generally good practice to avoid the following:
 
 **Civilians** - Civilians are great assets, but adding 30+ Civilians to your mission does count towards your total AI count. Only place what you need and nothing more.
@@ -43,5 +43,5 @@ For the very first mission it is generally good practice to avoid the following:
 
 ---
 
-#### Submitting for review
+### Submitting for review
 As stated previously, everything written out in the Wiki must be completed and in a final state. Do not submit the mission until that point and listen to any feedback provided. If a mission fails review it will not pass until you have implemented the changes requested.
