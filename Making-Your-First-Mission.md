@@ -37,11 +37,11 @@ For the very first mission it is generally good practice to avoid the following:
 
 **Too many moving parts** - Immersion is great, but performance is greater. Fancy little additions are nice immersive factors in small doses. This can be overdone and with the limitation of Arma itself may just become a hindrance.
 
-**Random scripts found online** - These for the most part are not written with performance in mind and are generally very old, nothing prevents you from asking mission makers if they have something like this around or know how to do it in a simpler method. Just avoid throwing them in for the sake of it as it will more than likely fail the review.
+**Random scripts found online** - These for the most part are not written with performance in mind and are generally very old, nothing prevents you from asking mission makers if they have something like this around or know how to do it with a simpler method. Just avoid throwing them in for the sake of it as it will more than likely fail the review.
 
 **Water based missions** - Arma does have the ability to provide on and under water missions, But the AI is severely bad at this and it often turns out to be a less than fun experience for most.
 
-**Zeus reliance** - Thesesus does not for the most part utilise Zeus, for your first mission you should avoid requiring it at all as it is a curation tool, not a building tool.
+**Zeus reliance** - Theseus does not for the most part utilise Zeus, for your first mission you should avoid requiring it at all as it is a curation tool, not a building tool.
 
 ---
 
