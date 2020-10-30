@@ -8,6 +8,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 - [Making a Spawn](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-a-spawn)
 - [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-the-briefing)
 
+---
 
 ## Initial Setup
 Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
@@ -20,7 +21,7 @@ Don't forget to make sure you edit the `description.ext` file.
 
 Finally, edit the `cba_settings.sqf` file and change `force tac_apollo_enabled = true;` from `true` to `false`. This will disable Apollo, allowing you to set the load-outs for the players.
 
-
+---
 
 ## Lobby Summary
 While not explicitly required, it's recommended for Non-Contract missions to have a lobby summary, as they help explain if the mission requires anything specific.  
@@ -31,7 +32,7 @@ Refer to the [AFM Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/
 An example on how a summary could look:  
 `NATO soldiers go blow stuff up | Slot transport pilot and engineers | UH-1D AFM incompatible`
 
-
+---
 
 ## Making a Spawn
 Since Non-Contract missions can vary greatly, It is up to you to decide what gear players get, how many units you have etc.  
@@ -57,7 +58,7 @@ For our mission, we also want a UH-60 transport helicopter. The helicopter has 2
 
 Our spawn is now set and ready to go.
 
-
+---
 
 ## Making the Briefing
 As Non-Contract missions may not have a briefing on the contract page on the Theseus Website, these missions will need to use the `fn_briefing.sqf`.  
