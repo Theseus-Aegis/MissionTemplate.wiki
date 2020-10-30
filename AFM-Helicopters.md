@@ -56,6 +56,8 @@ Designation | Short | Campaigns | Contracts | Non-Contracts
 - **Non-Contracts:**
   - **Incompatible (INOP)** or higher. Avoid if possible. Allowed because it does not require the pilot to manually switch the setting to SFM (it is automatically used).
 
+---
+
 ## Compatibility Legend
 
 Designation | Short | Features | Handling | Misc
