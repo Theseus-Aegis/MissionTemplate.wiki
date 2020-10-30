@@ -53,6 +53,8 @@ Next, go to your `functions` folder and open `fn_briefing.sqf`.
 Edit BLUFOR briefing (and/or any other relevant sides) to contain all required information. While technically it's not required to edit this file, it is still a good idea to have your briefing here, as it means you won't have to minimize the game to check certain details for the mission.    
 It is however required to fill out the briefing.sqf for Non-Contract missions, as the details would rarely be available on the website.  
 
+**Note:** Anything inside the "Admin" folder should not be edited unless you're editing the `maxPlayers` line in the `description.ext` there. Which should only ever be done for Non-Contract missions.
+
 ---
 
 ## Naming Convention
