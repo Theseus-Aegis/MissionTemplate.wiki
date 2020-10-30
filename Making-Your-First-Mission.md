@@ -7,6 +7,8 @@ If you are brand new to mission making you will want to start with a basic idea 
 
 Before the mission is submitted for review you should ensure that the Autotest has no errors, the mission template is correct and the briefing is complete. If any of these are not completed it will be returned back to you so you can complete it.
 
+---
+
 #### Good Practice
 Some key points to ensure that your mission maintains the Theseus standard.
 
@@ -22,6 +24,8 @@ Some key points to ensure that your mission maintains the Theseus standard.
 
 **Triggers** - If you have a 50x50m trigger with the Z axis at -1 this means that the trigger is constantly checking for it's condition in a 50x50 area infinitely upwards. If the trigger is designed for a person to activate, it does not need to be more than 3m high, vehicles 7m and aircraft 200-300m.
 
+---
+
 #### Avoidances
 For the very first mission it is generally good practice to avoid the following:
 
@@ -36,3 +40,8 @@ For the very first mission it is generally good practice to avoid the following:
 **Random scripts found online** - These for the most part are not written with performance in mind and are generally very old, nothing prevents you from asking mission makers if they have something like this around or know how to do it in a simpler method. Just avoid throwing them in for the sake of it as it will more than likely fail the review.
 
 **Water based missions** - Arma does have the ability to provide on and under water missions, But the AI is severely bad at this and it often turns out to be a less than fun experience for most.
+
+---
+
+#### Submitting for review
+As stated previously, everything written out in the Wiki must be completed and in a final state. Do not submit the mission until that point and listen to any feedback provided. If a mission fails review it will not pass until you have implemented the changes requested.
