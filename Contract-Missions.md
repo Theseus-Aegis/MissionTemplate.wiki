@@ -11,6 +11,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
 - [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
 
+---
 
 ## Initial Setup
 Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
@@ -32,6 +33,7 @@ You've now set up the initial part of your mission.
 From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
 As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
 
+---
 
 ## Making the Briefing
 While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `fn_briefing.sqf` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
@@ -47,6 +49,7 @@ Give a short rundown of the objectives Theseus has been tasked with, and fill ou
 
 At the top of the `fn_briefing.sqf` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.  
 
+---
 
 ## Map Markers
 It is a good idea to keep the map clear of as many preset markers as possible, so that the map is "cleaned" up for the players to put their own markers.  
@@ -58,12 +61,14 @@ For marker links, in the editor, under `System` you can place an `Empty` marker.
 
 In general for markers, it can be summarized that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
 
+---
 
 ## Mission Start Time
 In most cases, the Arma server is restarted approximately 1 hour before the start of the contract, and the mission will then be up. This gives people time to join the server and equip their gear, as well as allowing the team leads to discuss plans before the start.  
 This means you'll have to take this into account when setting the time for the mission, and set the time to be 1 hour earlier in-game.  
 For example, if you wish the mission to start at 19:45, then in the editor you need to set the mission to start at 18:45. This way, after about 1 hour, when the contract "officially" starts, the time of the mission will be 19:45.
 
+---
 
 ## Vehicles
 For Contract missions, we have a few standard vehicles that we utilize. 
@@ -83,6 +88,7 @@ A final note on all vehicles that we use is that you need to clear the equipment
 Either double-click a vehicle, or right click and hit `Attributes` to open the attribute window. From there, expand the `Object: Equipment Storage` section, and press the `CLEAR` button.  
 You do not have to clear the inventory of AI vehicles, this is only for the player used ones to ensure they're not filled with things we shouldn't have.
 
+---
 
 ## Zeusing
 Generally it is allowed to utilize Zeus in contract missions, however there are some ground rules.  
@@ -93,6 +99,7 @@ Of course, the occasional spawning in is fine, such as if it's to correct someth
 Additionally, it is also advised that you ensure your mission is fully playable _without_ an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.  
 Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. Someone being in Zeus means one less player on the field. 
 
+---
 
 ## Campaigns
 Theseus Campaigns is a series of contract missions telling a shorter collected story. They are usually all on the same map, but not necessarily always.  
