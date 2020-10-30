@@ -32,6 +32,8 @@ MH-6M | P | 2 ropes
 
 _Last updated: 2020-08-05_
 
+---
+
 ## Mission Category Preference
 
 _The following are preferences, they may not be followed exactly to the word, this shows ideal situation (except Explodey category, which is banned in all cases)._
