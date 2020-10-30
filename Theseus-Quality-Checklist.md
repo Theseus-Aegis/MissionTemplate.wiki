@@ -12,6 +12,8 @@ Long RPT config errors will slow down the game and other errors might break the 
 
 Look for the most recent date/time for the file ending in `.rpt`, open it with a text editor and scroll through, a very small config error in an RPT not caused directly by you is passable but ideally keep them to the bare minimum. Only look for an error AFTER the mod/DLC list has passed. An example of a script error would be `"Error: invalid expression"` or anything that has an "Error" or "Warning" in front of it.
 
+---
+
 ## Curation
 
 #### Unit Spawning
