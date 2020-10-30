@@ -16,9 +16,10 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 ## Initial Setup
 Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
 From your `Custom Compositions`, put down the `TAC - Contract Template` composition. This will put down a couple of objects, among them being the player spawn itself, a headless client, a game master module and a few more objects.  
-Put all these at a place where you want the player base to be for when we spawn in. The players should be in a somewhat open space area, and should _not_ be on a road where vehicles may drive be driving. The spectator screen should be in a place that is easy to find. The armory crates should also be in some easy to locate and access area. Note, it is a good idea to make some copies of the armory crates, to ensure there's enough and that players do not have to wait in turns in order to access a crate.  
+Put all these at a place where you want the player base to be for when we spawn in. The players should be in a somewhat open space area, and should _not_ be on a road where vehicles may drive be driving. The spectator screen should be in a place that is easy to find. The armory crates should also be in some easy to locate and access area.
+
 _NOTE:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
-In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area.
+In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area and ensure additional armory crates are present at the location.
 
 Next, save the mission to generate a folder for the mission files that will be needed.  
 When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
