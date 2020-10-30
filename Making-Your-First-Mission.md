@@ -3,7 +3,7 @@ This page will guide you on making your very first mission for Theseus.
 ### Guidelines
 New mission makers as a general rule do not immediately start making Saturday Contracts, instead the first will be a non-contract mission to ensure quality and to gain feedback from members.
 
-If you are brand new to mission making you will want to start with a basic idea to work with, keep in mind that NCO missions do not require us to be playing as Theseus using our own gear. Going for more intermediate/advanced plans is never a good idea, while you do have support from the mission making team it is generally a good idea to learn this for yourself and not rely on others to do it for you.
+If you are brand new to mission making you will want to start with a basic idea to work with, keep in mind that NCO missions do not require us to be playing as Theseus or using our own gear. Going for more intermediate/advanced plans is never a good idea, while you do have support from the mission making team it is generally a good idea to learn this for yourself and not rely on others to do it for you.
 
 Before the mission is submitted for review you should ensure that the Autotest has no errors, the mission template is correct and the briefing is complete. If any of these are not completed it will be returned back to you so you can complete it.
 
