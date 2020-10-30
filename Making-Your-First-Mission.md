@@ -41,6 +41,8 @@ For the very first mission it is generally good practice to avoid the following:
 
 **Water based missions** - Arma does have the ability to provide on and under water missions, But the AI is severely bad at this and it often turns out to be a less than fun experience for most.
 
+**Zeus reliance** - Thesesus does not for the most part utilise Zeus, for your first mission you should avoid requiring it at all as it is a curation tool, not a building tool.
+
 ---
 
 ### Submitting for review
