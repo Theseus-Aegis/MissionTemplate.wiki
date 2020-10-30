@@ -4,6 +4,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
+- [Making Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Making-Your-First-Mission)
 - [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
 - [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
 - [Mission Start Time](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#mission-start-time)
