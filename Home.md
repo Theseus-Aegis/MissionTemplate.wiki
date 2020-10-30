@@ -5,6 +5,7 @@ Here you will find guides on how to set up your mission for Theseus use, general
 * [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup)  
 Set up your mission for Theseus using the template.
 * [Making Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Making-Your-First-Mission)
+General pointers and tips for making your first mission.
 * [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)  
 Details and guidelines on how to make a Contract mission.
 * [Non-Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)  
