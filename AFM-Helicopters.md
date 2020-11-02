@@ -1,7 +1,7 @@
 A list of helicopters which currently support the **Advanced Flight Model**, as well as how well they support it and other things such as fast-roping compatibility.  
 
 - This list is only important for the helicopters we, the players, will use. What the AI uses does not matter.
-- Standard helicopters are marked with a :star:, they should be used primarily as per the SOP.
+- Standard helicopters are marked with a :helicopter:, they should be used primarily as per the SOP.
 - It is noted how well they support AFM (refer to [compatibility legend below](#compatibility-legend)), as well as their support for fast-roping.
 - It is noted in what types of missions each category may be used in the [mission category preference below](#mission-category-preference).
 - If you believe this list is outdated, then you can bring it up in the `#dev-missions` channel or contact `jonpas` directly on Slack - note the helicopter in question and it will be tested and updated or added.
@@ -13,25 +13,25 @@ AW101 Merlin | P | 2 ropes
 AW159 Wildcat | P | 2 ropes, FRIES
 CH47I Huron | P | 2 ropes
 Ka-60 Kasatka | P | 2 ropes
-MH-6 / AH-6 Little Bird | P | 0 ropes
+MH-6 / AH-6 Little Bird <sub>_(use MELB)_</sub> | P | 0 ropes
 Mi-290 Taru / CH-54 Skycrane (Bench) | P | 4 ropes
 Mi-290 Taru / CH-54 Skycrane (Transport) | P | 2 ropes
-UH-80 Ghost Hawk | P | 2 ropes, FRIES
+UH-80 Ghost Hawk <sub>_(use CUP MH-60/UH-60)_</sub> | P | 2 ropes, FRIES
 **CUP** | **Mixed** | **Realistic**
 AW159 Wildcat | INOP | 2 ropes, FRIES
 Mi-24/Mi-35 | P | 0 ropes
 -> Mi-24 Superhind | INOP |
-MH-60(S/L) / UH-60(M/L) :star: | P | 1 or 2 rope(s), FRIES
-MH-47E | INOP | 0 rope(s) (2 in >1.12.0) | no sounds (FC otherwise)
+MH-60(S/L) / UH-60(M/L) :helicopter: | P | 1 or 2 rope(s), FRIES
+MH-47E | INOP | 0 rope(s) (2 in >1.12.0) | no sounds
 SA-330 Puma HC(1/2) | INOP | 2 ropes
 UH-1Y Venom | FC+ | 0 ropes | bump on entry
 -> UH-1Y Venom Transport | FC+ | 2 ropes, FRIES | bump on entry
 **MELB** | **P** | **Realistic**
-AH-6M :star: |  P | 0 ropes
-H-6M :star: | P | 0 ropes
-MH-6M :star: | P | 2 ropes
+AH-6M :helicopter: <sub>_(Theseus variant)_</sub> |  P | 0 ropes
+H-6M :helicopter: <sub>_(Theseus variant)_</sub> | P | 0 ropes
+MH-6M :helicopter: <sub>_(Theseus variant)_</sub> | P | 2 ropes
 
-_Last updated: 2020-08-05_
+_Last updated: 2020-11-02_
 
 ---
 
