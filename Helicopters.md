@@ -38,8 +38,8 @@ SA-330 Puma HC(1/2) | :heavy_minus_sign: | 2
 UH-1Y Venom | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
 **MELB** | **###** | **###** | **###**
 [AH-6M](a "*MELB*AH6M*") :helicopter: | :heavy_check_mark: | 0 | _:registered: Theseus variant_
-[H-6M](a "*MELB*MH6M*") :helicopter: | :heavy_check_mark: | 0 | _:registered: Theseus variant_
-[MH-6M](a "*MELB*H6M*") :helicopter: | :heavy_check_mark: | 2 | _:registered: Theseus variant_
+[H-6M](a "*MELB*H6M*") :helicopter: | :heavy_check_mark: | 0 | _:registered: Theseus variant_
+[MH-6M](a "*MELB*MH6M*") :helicopter: | :heavy_check_mark: | 2 | _:registered: Theseus variant_
 
 - _Last updated: 2020-11-02_
 - _`*` indicates any character or nothing._
