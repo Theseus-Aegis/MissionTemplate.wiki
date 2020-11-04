@@ -2,7 +2,6 @@ This page will guide you on making your first mission with Theseus.
 
 ### **The Template**
 Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
-[[/Images/MissionSetup/Template.png]]    
 
 Once it has been downloaded keep it somewhere easily accessible until a new release. Unzip the file and inside you will see the following:    
 [[/Images/MissionSetup/TemplateFolder.png]]    
