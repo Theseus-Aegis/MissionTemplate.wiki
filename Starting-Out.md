@@ -27,7 +27,7 @@ Paste the files into here.
 To actually utilise the template you first need to have saved a mission, simply open the Editor on the map you wish to make your mission for then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
 
 The next step is to Navigate again to your profile folder in your documents.    
-`My Documents` > `Arma 3 - Other Profiles` > `Tyrone%20Woods` > `MPMissions` > `YourMissionName.MapName`
+`My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `MPMissions` > `YourMissionName.MapName`
 
 And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
 
