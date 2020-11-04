@@ -48,6 +48,8 @@ For those who are more familiar with the editor and scripting, each file has an 
 
 This tells you which file to call it from and the parameters it requires. If you get lost you can always ask on Slack or message a mission maker.
 
+Additional Information for scripts can be found [here.](https://github.com/Theseus-Aegis/MissionTemplate/blob/master/README.md)
+
 ---
 
 #### **Mission Making Guide**
