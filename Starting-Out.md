@@ -2,17 +2,17 @@ This page will guide you on making your first mission with Theseus.
 
 ### **The Template**
 Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
-[[/Images/MissionTemplate/Template.png]]    
+[[/Images/MissionSetup/Template.png]]    
 
 Once it has been downloaded keep it somewhere easily accessible until a new release. Unzip the file and inside you will see the following:    
-[[/Images/MissionTemplate/TemplateFolder.png]]    
+[[/Images/MissionSetup/TemplateFolder.png]]    
 
 ---
 
 #### **Compositions**
 The first folder inside the template is "Compositions" these make placing Theseus based assets easy to achieve.
 
-[[/Images/MissionTemplate/CompositionsFolder.png]]    
+[[/Images/MissionSetup/CompositionsFolder.png]]    
 
 _Note: Over time the amount of compositions may change, but the steps will not._    
 
