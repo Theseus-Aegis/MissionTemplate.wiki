@@ -131,7 +131,7 @@ Any triggers utilised in the mission will be checked to ensure that they will fu
 
 ## **Scripts**
 
-If you have included any scripts you found online but did not ask if its acceptable to utilise it do not be surprised if you're told to remove it. Performance in Theseus missions is key.
+If you have included any scripts you found online, but did not ask if its acceptable to utilise it, do not be surprised if you're told to remove it. Performance in Theseus missions is key.
 
 ---
 
