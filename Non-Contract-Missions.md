@@ -9,6 +9,7 @@ If you have any questions feel free to ask in the `#dev-missions` channel on Sla
 
 For Non-Contract missions, the setting is not required to be Theseus related whatsoever. If you have an understanding of how to setup team compositions then feel free to do it how you please. If you don't, simply placing the Contract Template is a good start as you can edit the names and loadouts of these units.
 
+**Example:**
 We'll start by putting down a Squad Leader and a Medic and then grouping them together. Then we'll customize these two units, making sure they have all the necessary gear.
 
 Now we'll rename the units. The Squad Leaders `Role Description` will be set to `Squad Leader@Ares Actual`, and the Medic will be set to `Squad Medic@Ares Actual`.
