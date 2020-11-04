@@ -21,15 +21,6 @@ Put all these at a place where you want the player base to be for when we spawn 
 _NOTE:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
 In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area and ensure additional armory crates are present at the location.
 
-Next, save the mission to generate a folder for the mission files that will be needed.  
-When saving the mission, make sure you follow the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#naming-convention) explained in the initial Mission Setup wiki page.  
-So, for Contract missions your mission name will be: `tac_co_MissionName`, with _"MissionName"_ being the name of your mission (One word, with the first letter of every word in capital).  
-Example: Mission name is `A Mission On Altis`, so the saved mission name will be: `tac_co_AMissionOnAltis`.
-
-Finally after saving the mission, you'll need to copy the template files over to the newly saved mission, as described [here in the Mission Setup wiki page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup#importing-and-editing-the-required-files-from-the-template).  
-Don't forget to make sure you edit the `description.ext` file with all the proper information.  
-  
-
 You've now set up the initial part of your mission.  
 From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
 As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
