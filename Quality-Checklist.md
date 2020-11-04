@@ -109,11 +109,11 @@ The **only** sections allowed to be removed are stated as such in the briefing f
 
 The mission autotest will help detect any issues in your current mission, ideally this should all read with green checkmarks within reason.
 
-[[/Images/MissionTemplate/AutotestPass.png]]    
+[[/Images/MissionSetup/AutotestPass.png]]    
 
 This states that there are no outstanding issues.
 
-[[/Images/MissionTemplate/AutotestWarn.png]]    
+[[/Images/MissionSetup/AutotestWarn.png]]    
 
 This states in the findings that there is a warning, this may be ignored or the mission master may explain how you can correct this.
 
