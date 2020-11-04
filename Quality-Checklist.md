@@ -16,6 +16,8 @@ You should move through this list yourself and ensure it is fully ready by the t
 ## **Naming Convention**
 Every mission submitted should follow the naming convention with no exceptions.
 
+**Note:** When editing your mission folder to utilise the naming convention do **NOT** delete the `.MapName` part at the end. This tells the game what map the mission is for.
+
 - **Campaign Missions:**   
 `tac_ca_CampaignNameXX_MissionName`
 
