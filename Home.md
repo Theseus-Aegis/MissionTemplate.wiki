@@ -13,7 +13,7 @@ Details and guidelines on making contract missions.
 * [Non-Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)  
 Details and guidelines on making non-contract missions.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
-List of helicopters which supports the Advanced Flight Model.
+List of helicopters and their allowed use in Theseus operations and how well they support Advanced Flight Model.
 * [TAC-Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)    
 Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
 * [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist)    
