@@ -16,7 +16,7 @@ The first folder inside the template is "Compositions" these make placing Theseu
 _Note: Over time the amount of compositions may change, but the steps will not._    
 
 To be able to access these compositions in-game, Copy everything inside the `Compositions` folder and navigate to    
-`My Documents` > `Arma 3 - Other Profiles` > `Tyrone%20Woods` > `Compositions`    
+`My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `Compositions`    
 
 Paste the files into here.
 
