@@ -45,7 +45,7 @@ At the top of the `fn_briefing.sqf` file you'll also see a comment section which
 
 ## Map Markers
 It is a good idea to keep the map clear of as many preset markers as possible, so that the map is "cleaned" up for the players to put their own markers.  
-Generally things like the base marker for where Theseus spawns is fine, however for objective markers, try and either use grid references, or use marker links instead.
+Generally things like the base marker for where Theseus spawns is fine, however for objective markers, try to use either grid references or marker links instead.
 
 Grid references should be self explanatory, simply write down the 6-digit grid of a location, eg. an objective. If you need something to be more exact, then use an 8-digit grid instead.
 
