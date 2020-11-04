@@ -40,7 +40,7 @@ Ideally Non-Contracts should have 32 player slots.
 
 Very similar to Non-Contract missions, except these missions do utilize Zeus. As with Non-Contracts, replace XX with the number of max player slots.
 
-- **Gimmick Missions**
+- **Gimmick Missions**    
 `tac_gimXX_MissionName`
 
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting. As with Non-Contracts, replace XX with the number of max player slots.
