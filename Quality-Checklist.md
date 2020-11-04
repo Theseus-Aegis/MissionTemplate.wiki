@@ -1,0 +1,142 @@
+This page will detail what goes into the "Quality Checklist"
+
+You should move through this list yourself and ensure it is fully ready by the time it is submitted.
+
+---
+
+#### **Contents**
+  * [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#Naming-Convention)
+  * [Description](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
+  * [Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
+  * [Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
+  * [Triggers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
+
+---
+
+## **Naming Convention**
+Every mission submitted should follow the naming convention with no exceptions.
+
+- **Campaign Missions:**   
+`tac_ca_CampaignNameXX_MissionName`
+
+Replace `CampaignName` with the name of your campaign, the XX indicates which number the mission is in the campaign starting from 01.
+
+`MissionName` is the mission name itself.
+
+- **Contract Missions**    
+`tac_co_MissionName`
+
+Contracts are normal one-off missions that utilises Apollo, the persistence system we use.
+
+- **Non-Contract Missions**    
+`tac_ncoXX_missionName`
+
+Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
+
+Ideally Non-Contracts should have 32 player slots.
+
+- **Zeus Missions**    
+`tac_zcoXX_MissionName`
+
+Very similar to Non-Contract missions, except these missions do utilize Zeus. As with Non-Contracts, replace XX with the number of max player slots.
+
+- **Gimmick Missions**
+`tac_gimXX_MissionName`
+
+These are gimmicky gamemodes, and can be anything from racing to wild west shooting. As with Non-Contracts, replace XX with the number of max player slots.
+
+---
+
+## **Description**
+Once your mission is completed, navigate to your mission folder and open the `Description.ext` file.
+
+In here you will find 3 lines in particular that need to be edited.
+
+```
+OnLoadName = "MISSION NAME";
+OnLoadMission = "MISSION SUMMARY";
+author = "YOUR NAME, Theseus Inc.";
+```
+
+- The "MISSION NAME" is whatever you decided to call your mission.
+- The "MISSION SUMMARY" is a short tagline that appears under the map when loading in.
+- The "YOUR NAME, Theseus Inc." Should be your full name i.e "Tyrone Woods, Theseus Inc."
+
+You should not remove lines, or edit any other part of this file.
+
+### **Limited-Slot Non-Contracts**
+
+If your mission is designed based around a small team and the current mission master has allowed it, you must navigate to `admin\Description.ext`
+
+In here you will find the following lines
+```
+class Header {
+    gameType = "COOP";
+    minPlayers = 1;
+    maxPlayers = 36;
+};
+```
+
+- `minPlayers` should never be changed, the minimum player is always 1.
+- `maxPlayers` should be changed to accomodate however many slots you are allowing in the mission, i.e 15 player missions + 1 headless client means the `maxPlayers` would be 16.
+
+---
+
+## **Briefing**
+
+The briefing must be filled out fully before the mission is submitted. To do this navigate into `functions\fn_briefing.sqf`
+
+Here you will find the `Intelligence`, `Equipment`, `Objectives` & `Situation` sections.
+
+Each section needs to have complete information as this will be what is posted to the details on the website.
+
+Under Equipment, if you have 6 Arcadian GTs and 1 MH-60 you should have the following:
+```
+<br/><font color='#0ECE68'>GROUND ASSETS:</font color>
+<br/>- 6x Arcadian GT
+<br/>
+<br/><font color='#0ECE68'>AIR ASSETS:</font color>
+<br/>- 1x MH-60
+```
+
+If the mission has a lot of equipment adding a newline with `<br/>` is a line break.
+
+The **only** sections allowed to be removed are stated as such in the briefing file itself.
+
+---
+
+## **Autotest**
+
+The mission autotest will help detect any issues in your current mission, ideally this should all read with green checkmarks within reason.
+
+[[/Images/MissionTemplate/AutotestPass.png]]    
+
+This states that there are no outstanding issues.
+
+[[/Images/MissionTemplate/AutotestWarn.png]]    
+
+This states in the findings that there is a warning, this may be ignored or the mission master may explain how you can correct this.
+
+If any of the boxes have failed this must be corrected before the mission is submitted for review.
+
+---
+
+## **Triggers**
+
+Any triggers utilised in the mission will be checked to ensure that they will function when the time comes. However, triggers should not be enormously big if it is not necessary as stated in the [Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) page.
+
+---
+
+## **Scripts**
+
+If you have included any scripts you found online but did not ask if its acceptable to utilise it do not be surprised if you're told to remove it. Performance in Theseus missions is key.
+
+---
+
+## **Final Note**
+
+Once your mission is submitted, it is submitted. If you submit another version it will be re-checked. If something is placed back into the mission file after you were told to remove it, the mission will not be played.
+
+The review on your mission is not negotiable, if you are told something will not work or is not acceptable then it is final.
+
+Causing multiple issues or frequently submitting incomplete missions will simply end with your missions being extremely low priority or you will be prevented from making any. Reviewing them takes time and it is unfair on the current mission master to expect them to constantly tell you it's not ready.

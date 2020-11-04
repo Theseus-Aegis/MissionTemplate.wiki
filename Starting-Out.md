@@ -1,0 +1,58 @@
+This page will guide you on making your first mission with Theseus.
+
+### **The Template**
+Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
+[[/Images/MissionTemplate/Template.png]]    
+
+Once it has been downloaded keep it somewhere easily accessible until a new release. Unzip the file and inside you will see the following:    
+[[/Images/MissionTemplate/TemplateFolder.png]]    
+
+---
+
+#### **Compositions**
+The first folder inside the template is "Compositions" these make placing Theseus based assets easy to achieve.
+[[/Images/MissionTemplate/CompositionsFolder.png]]    
+_Note: Over time the amount of compositions may change, but the steps will not._    
+
+To be able to access these compositions in-game, Copy everything inside the `Compositions` folder and navigate to    
+`My Documents` > `Arma 3 - Other Profiles` > `Tyrone%20Woods` > `Compositions`    
+
+Paste the files into here.
+
+---
+
+#### **Template**
+
+To actually utilise the template you first need to have saved a mission, simply open the Editor on the map you wish to make your mission for then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
+
+The next step is to Navigate again to your profile folder in your documents.    
+`My Documents` > `Arma 3 - Other Profiles` > `Tyrone%20Woods` > `MPMissions` > `YourMissionName.MapName`
+
+And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
+
+[[/Images/MissionTemplate/ContractTemplate.png]]    
+_Note: The file layout may change but the method will remain the same._
+
+Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `Mission.sqm` before you paste the template, **Do NOT** delete the `Mission.sqm` file.
+
+---
+
+#### **Scripts**
+
+If you are brand new to making missions, this folder can be largely ignored for now as it is more "advanced".
+
+For those who are more familiar with the editor and scripting, each file has an example of how it's utilised at the top of each file.
+
+[[/Images/MissionTemplate/ScriptExample.png]]
+
+This tells you which file to call it from and the parameters it requires. If you get lost you can always ask on Slack or message a mission maker.
+
+---
+
+#### **Mission Making Guide**
+
+This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
+
+
+After following these steps you are now ready to make your [first mission](URLHERE) for Theseus.
+
