@@ -55,5 +55,5 @@ This tells you which file to call it from and the parameters it requires. If you
 This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
 
 
-After following these steps you are now ready to make your [first mission](URLHERE) for Theseus.
+After following these steps you are now ready to make your [first mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) for Theseus.
 
