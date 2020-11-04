@@ -31,7 +31,7 @@ The next step is to Navigate again to your profile folder in your documents.
 
 And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
 
-[[/Images/MissionTemplate/ContractTemplate.png]]    
+[[/Images/MissionSetup/ContractTemplate.png]]    
 _Note: The file layout may change but the method will remain the same._
 
 Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `Mission.sqm` before you paste the template, **Do NOT** delete the `Mission.sqm` file.
@@ -44,7 +44,7 @@ If you are brand new to making missions, this folder can be largely ignored for 
 
 For those who are more familiar with the editor and scripting, each file has an example of how it's utilised at the top of each file.
 
-[[/Images/MissionTemplate/ScriptExample.png]]
+[[/Images/MissionSetup/ScriptExample.png]]
 
 This tells you which file to call it from and the parameters it requires. If you get lost you can always ask on Slack or message a mission maker.
 
