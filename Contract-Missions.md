@@ -18,7 +18,7 @@ Start by choosing the terrain you want to make a mission on, and load it through
 From your `Custom Compositions`, put down the `TAC - Contract Template` composition. This will put down a couple of objects, among them being the player spawn itself, a headless client, a game master module and a few more objects.  
 Put all these at a place where you want the player base to be for when we spawn in. The players should be in a somewhat open space area, and should _not_ be on a road where vehicles may drive be driving. The spectator screen should be in a place that is easy to find. The armory crates should also be in some easy to locate and access area.
 
-_NOTE:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
+_Note:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
 In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area and ensure additional armory crates are present at the location.
 
 You've now set up the initial part of your mission.  
