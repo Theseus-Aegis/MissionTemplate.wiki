@@ -1,13 +1,15 @@
-[[/Images/TACResources/tacr_Icon.png]]  
+[[/Images/TACResources/tacr_Icon.png]]
+
 ---
 **TAC Resources** is a collection of resources, such as images and sound files, that mission makers can use for their missions without having to increase the size of the mission itself.
 
-This wiki page will have previews of the different files the mod adds, as well as the paths and classnames so they are easy to copy-paste into your missions.  
+This wiki page will have previews of the different files the mod adds, as well as the paths and classnames so they are easy to copy-paste into your missions.
+
 #### Contents
-* [Images](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#images)
+  * [Images](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#images)
   * [Maps](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#maps)
   * [Signs](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#signs)
-* [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
+  * [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
   * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
   * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
@@ -17,8 +19,12 @@ This wiki page will have previews of the different files the mod adds, as well a
 # Images
 To add an image to an object, such as a sign or a whiteboard, the easiest way is to open the object's attributes, and then at the bottom insert the image path.
 
-[[/Images/TACResources/tacr_Example01.png]]  
+[[/Images/TACResources/tacr_Example01.png]]
+
 Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668)).
+
+---
+
 ## Maps
 ### Whiteboard maps
 These images are intended to be used on the whiteboard object, and may not show up correctly if used on other objects.
