@@ -57,23 +57,30 @@ In general for markers, it can be summarized that anything inside the AO that co
 ---
 
 ## Mission Start Time
-In most cases, the Arma server is restarted approximately 1 hour before the start of the contract, and the mission will then be up. This gives people time to join the server and equip their gear, as well as allowing the team leads to discuss plans before the start.  
-This means you'll have to take this into account when setting the time for the mission, and set the time to be 1 hour earlier in-game.  
+In most cases, the Arma server is restarted approximately 1 hour before the start of the contract, and the mission will then be up. This gives people time to join the server and equip their gear, as well as allowing the team leads to discuss plans before the start.
+
+This means you'll have to take this into account when setting the time for the mission, and set the time to be 1 hour earlier in-game.
+
 For example, if you wish the mission to start at 19:45, then in the editor you need to set the mission to start at 18:45. This way, after about 1 hour, when the contract "officially" starts, the time of the mission will be 19:45.
 
 ---
 
 ## Vehicles
 For Contract missions, we have a few standard vehicles that we utilize. 
-For regular day-to-day operations, we use the **Arcadian GT**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.  
+For regular day-to-day operations, we use the **Arcadian GT**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.
+
 For high-danger situations, we have the **M-ATV**'s, which provide great protection, however only fits 4 people. These can be found under the `NATO` faction.  
-For more offroad based operations, we often use the **Polaris DAGOR**, These can be found under the `NATO` faction.  
+For more offroad based operations, we often use the **Polaris DAGOR**, These can be found under the `NATO` faction.
+
 Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
 So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
 
-For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M variants from MELB mod) as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.  
-For larger transports, we usually prefer the UH-60M Blackhawks, which can be found under the `United States Army` faction for BLUFOR.  
-However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types, but also do not mix different versions (eg. CUP UH-60 and Vanilla UH-80) as their flight models and quality are different!  
+For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M variants from MELB mod) as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.
+
+For larger transports, we usually prefer the UH-60M Blackhawks, which can be found under the `United States Army` faction for BLUFOR.
+
+However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types, but also do not mix different versions (eg. CUP UH-60 and Vanilla UH-80) as their flight models and quality are different!
+
 That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters  
 Note that AFM support is only important for player used vehicles. What the AI uses does not matter.
 
