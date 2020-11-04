@@ -24,7 +24,7 @@ Paste the files into here.
 
 #### **Template**
 
-To actually utilise the template you first need to have saved a mission, simply open the Editor on the map you wish to make your mission for then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
+To actually utilise the template you first need to have saved a mission. Then open the Editor on the map you wish to make your mission on, then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
 
 The next step is to Navigate again to your profile folder in your documents.    
 `My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `MPMissions` > `YourMissionName.MapName`
