@@ -114,8 +114,10 @@ For example, you're running a campaign called `Operation Mars`, and you're makin
 - **Lobby**  
 It is a good idea to have a "lobby" mission that can be switched to in-between campaign missions. This lobby mission will have no AI placed, and very minimal objects placed (generally only objects within the Theseus FOB should be placed).  
 This gives a small mission that is quick to load, so players can quickly log in mid-week and change gear, without worrying about potential AI running about etc.  
-The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby` where _"CampaignName"_ once again is the name of the campaign.  
+The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby` where _"CampaignName"_ once again is the name of the campaign.    
 - **Persistence**  
 Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.  
 When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.  
 _Important:_ Objects saved to Chronos will not be in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
+
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)_
