@@ -144,4 +144,4 @@ The review on your mission is not negotiable, if you are told something will not
 Causing multiple issues or frequently submitting incomplete missions will simply end with your missions being extremely low priority or you will be prevented from making any. Reviewing them takes time and it is unfair on the current mission master to expect them to constantly tell you it's not ready.
 
 
-[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)_ | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)
+[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)
