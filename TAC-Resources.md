@@ -10,6 +10,7 @@ This wiki page will have previews of the different files the mod adds, as well a
   * [Maps](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#maps)
   * [Signs](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#signs)
   * [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
+  * [Sound Previews](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sound-previews)
   * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
   * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
@@ -229,6 +230,8 @@ These images are intended to be used on the whiteboard object, and may not show 
 ---
 
 # Sounds
+
+## Sound Previews
 [Sound Previews](https://www.youtube.com/watch?v=3_WQVP1r0V0)
 
 _Note: May not contain all sounds, But does contain the more popular ones as of 06-11-2020_
