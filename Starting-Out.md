@@ -59,3 +59,4 @@ This itself is an actual mission you can open in-editor. It has comments, good p
 
 After following these steps you are now ready to make your [first mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) for Theseus.
 
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)_
