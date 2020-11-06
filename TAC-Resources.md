@@ -303,6 +303,12 @@ To clear this alarm you can simply use
 
 **NOTE:** When utilising `createSoundSource` you must remember to only execute the sound on the server, otherwise it will play for every player.
 
+```
+if (isServer) then {
+    `tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];`
+};
+```
+
 List of Vanilla sounds:
 - "Sound_Alarm"
 - "Sound_Alarm2"
