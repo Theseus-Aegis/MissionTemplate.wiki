@@ -44,6 +44,8 @@ For the very first mission it is generally good practice to avoid the following:
 ---
 
 ### Submitting for review
-As stated previously, everything written out in the Wiki must be completed and in a final state. Do not submit the mission until that point and listen to any feedback provided. If a mission fails review it will not pass until you have implemented the changes requested.
+Everything written out in the Wiki must be completed and in a final state. Do not submit the mission until that point and listen to any feedback provided. If a mission fails review it will not pass until you have implemented the changes requested.
+
+Ensure you follow the [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) before submitting.
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out)_
