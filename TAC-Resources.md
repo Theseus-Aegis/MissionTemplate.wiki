@@ -216,6 +216,16 @@ These images are intended to be used on the whiteboard object, and may not show 
 [[/Images/TACResources/previews/signs/briefing.png]]
 </details>
 
+<details><summary>Reminder</summary>
+
+**Path:**
+`x\tacr\addons\images\signs\reminder.paa`
+
+**Note:** This image is for a whiteboard.
+
+[[/Images/TACResources/previews/signs/reminder.png]]
+</details>
+
 ---
 
 # Sounds
