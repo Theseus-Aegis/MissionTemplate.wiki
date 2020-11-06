@@ -282,3 +282,6 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 - Wild West Theme   
 `tacr_fun_wildwest`   
 `x\tacr\addons\sounds\fun\wildwest.ogg`   
+
+
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
