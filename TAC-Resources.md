@@ -290,10 +290,12 @@ A different way of utilising sounds so they emit from an actual object is to uti
 This can be activated so it will continuously play the sound on a loop emitting from an object of your choosing, and later deleted with the `deleteVehicle` command. 
 
 `_soundSource = createSoundSource ["LittleDog", position player, [], 0]`
+
 The example from the wiki uses `"LittleDog"` as the reference to the sound.
 You can also replace "player" with any objects variable name to have it emit from that location.
 
 An implementation from one of our previous missions:
+
 `tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];`
 
 To clear this alarm you can simply use
