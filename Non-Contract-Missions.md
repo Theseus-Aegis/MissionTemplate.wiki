@@ -43,3 +43,6 @@ Ensure as much detail as you can is placed into this briefing as this mission ma
 Ensure that you read and understand whats written in [Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)
 
 While it is designed for beginners, it still applies as general guidelines for both Contracts and Non-Contracts.
+
+
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)_
