@@ -324,7 +324,7 @@ if (isServer) then {
 };
 ```
 
-List of Vanilla sounds:
+**List of Vanilla sounds:**
 - "Sound_Alarm"
 - "Sound_Alarm2"
 - "Sound_BattlefieldExplosions"
@@ -335,7 +335,7 @@ List of Vanilla sounds:
 - "Sound_SparklesWreck2"
 - "Sound_Stream"
 
-List of TAC Resources sounds:
+**List of TAC Resources sounds:**
 - "tacr_v_amb_radiochatter_chi" (Radio Chatter Chinese)
 - "tacr_v_amb_radiochatter_eng" (Radio Chatter English)
 - "tacr_v_amb_radiochatter_rus" (Radio Chatter Russian)
