@@ -22,7 +22,7 @@ Mod & Name | AFM | Ropes | Notes
 ---------- | :-: | :---: | -----
 **Vanilla** | **###** | **###** | **###**
 AW101 Merlin | :heavy_check_mark: | 2
-AW159 Wildcat | :heavy_check_mark: | 2 (FRIES)
+[AW159 Wildcat](a "I_Heli_light_03*F") | :heavy_check_mark: | 2 (FRIES)
 CH47I Huron | :heavy_check_mark: | 2
 Ka-60 Kasatka | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird | :heavy_check_mark: | 0 | _:link: **Use MELB**_
@@ -32,7 +32,7 @@ UH-80 Ghost Hawk | :heavy_check_mark: | 2 (FRIES) | _:link: **Use CUP MH-60/UH-6
 [AW159 Wildcat](a "CUP*AW159*") | :heavy_minus_sign: | 2 (FRIES) | _:link: **USE Vanilla**_
 Mi-24 / Mi-35 | :heavy_check_mark: | 0
 _Mi-24 Superhind_ | :heavy_minus_sign: |
-[MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "*CUP*UH60*") :helicopter: | :heavy_check_mark: | 1/2 (FRIES)
+[MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "CUP*UH60*") :helicopter: | :heavy_check_mark: | 1/2 (FRIES)
 MH-47E | :heavy_minus_sign: | 2 | No sounds
 SA-330 Puma HC(1/2) | :heavy_minus_sign: | 2
 UH-1Y Venom | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
