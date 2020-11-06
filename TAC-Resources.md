@@ -301,7 +301,7 @@ An implementation from one of our previous missions:
 To clear this alarm you can simply use
 `deleteVehicle tac_SoundAlarm;`
 
-**NOTE:** When utilising `createSoundSource` you must remember to only execute the sound on the server, otherwise it will play for every player.
+**NOTE:** When utilising `createSoundSource` you must remember to only execute the sound on the server, otherwise it will execute for every player and duplicate the sound.
 
 ```
 if (isServer) then {
