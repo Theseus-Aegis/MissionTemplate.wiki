@@ -285,7 +285,45 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 `x\tacr\addons\sounds\fun\wildwest.ogg`   
 
 ## Alternative Sound Method
-A different way of utilising sounds so they emit from an actual object is to utilise the command [`createSoundSource`](https://community.bistudio.com/wiki/createSoundSource)
+A different way of utilising sounds so they emit from an actual object is to utilise the command [createSoundSource](https://community.bistudio.com/wiki/createSoundSource)
+
+This can be activated so it will continuously play the sound on a loop emitting from an object of your choosing, and later deleted with the `deleteVehicle` command. 
+
+`_soundSource = createSoundSource ["LittleDog", position player, [], 0]`
+The example from the wiki uses `"LittleDog"` as the reference to the sound.
+You can also replace "player" with any objects variable name to have it emit from that location.
+
+An implementation from one of our previous missions:
+`tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];`
+
+To clear this alarm you can simply use
+`deleteVehicle tac_SoundAlarm;`
+
+**NOTE:** When utilising `createSoundSource` you must remember to only execute the sound on the server, otherwise it will play for every player.
+
+List of Vanilla sounds:
+- "Sound_Alarm"
+- "Sound_Alarm2"
+- "Sound_BattlefieldExplosions"
+- "Sound_BattlefieldFirefight"
+- "Sound_Fire"
+- "Sound_SmokeWreck1"
+- "Sound_SparklesWreck1"
+- "Sound_SparklesWreck2"
+- "Sound_Stream"
+
+List of TAC Resources sounds:
+- "tacr_v_amb_radiochatter_chi" (Radio Chatter Chinese)
+- "tacr_v_amb_radiochatter_eng" (Radio Chatter English)
+- "tacr_v_amb_radiochatter_rus" (Radio Chatter Russian)
+- "tacr_v_amb_generator" (Generator)
+- "tacr_v_amb_jeering_crowd" (Jeering Crowd)
+- "tacr_v_amb_stormwind_01" (Stormy Winds 01)
+- "tacr_v_amb_stormwind_02" (Storm Winds 02)
+- "tacr_v_amb_stormwind_03" (Storm Winds 03)
+- "tacr_v_sfx_geigerhigh" (Geiger Counter - High)
+- "tacr_v_sfx_geigernormal" (Geiger Counter - Normal)
+- "tacr_v_sfx_geigerlow" (Geiger Counter - Low)
 
 
 
