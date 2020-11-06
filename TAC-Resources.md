@@ -299,6 +299,8 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 `tacr_fun_wildwest`   
 `x\tacr\addons\sounds\fun\wildwest.ogg`   
 
+---
+
 ## Alternative Sound Method
 A different way of utilising sounds so they emit from an actual object is to utilise the command [createSoundSource](https://community.bistudio.com/wiki/createSoundSource)
 
