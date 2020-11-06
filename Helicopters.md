@@ -41,7 +41,7 @@ UH-1Y Venom | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
 [H-6M](a "*MELB*H6M*") :helicopter: | :heavy_check_mark: | 0 | _:registered: Theseus variant_
 [MH-6M](a "*MELB*MH6M*") :helicopter: | :heavy_check_mark: | 2 | _:registered: Theseus variant_
 
-- _Last updated: 2020-11-02_
+- _Last updated: 2020-11-06_
 - _`*` indicates any character or nothing._
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)_
