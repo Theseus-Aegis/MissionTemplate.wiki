@@ -43,3 +43,5 @@ UH-1Y Venom | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
 
 - _Last updated: 2020-11-02_
 - _`*` indicates any character or nothing._
+
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)_
