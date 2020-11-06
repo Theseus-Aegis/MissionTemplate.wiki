@@ -13,6 +13,7 @@ This wiki page will have previews of the different files the mod adds, as well a
   * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
   * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
   * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
+  * [Alternative Sound Method](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#alternative-sound-method)
 
 ---
 
@@ -282,6 +283,10 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 - Wild West Theme   
 `tacr_fun_wildwest`   
 `x\tacr\addons\sounds\fun\wildwest.ogg`   
+
+## Alternative Sound Method
+A different way of utilising sounds so they emit from an actual object is to utilise the command [`createSoundSource`](https://community.bistudio.com/wiki/createSoundSource)
+
 
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
