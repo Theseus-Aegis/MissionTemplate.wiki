@@ -305,7 +305,7 @@ To clear this alarm you can simply use
 
 ```
 if (isServer) then {
-    `tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];`
+    tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];
 };
 ```
 
