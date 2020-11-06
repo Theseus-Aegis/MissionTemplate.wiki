@@ -8,7 +8,7 @@ A list of helicopters and their allowed use in Theseus operations, how well they
 
 ---
 
-- :heavy_check_mark: All features work, all advanced handling features present _(VRS, rotor damage/loss, RPM limits)_, is stable and has pilot animations.
+- :heavy_check_mark: All features work, all advanced handling elements _(VRS, rotor damage/loss, RPM limits)_, stability and animations are present.
   - **Ideal** choice everywhere.
 - :heavy_plus_sign: All features work, but advanced handling elements, stability or animations are not present.
   - **Good** choice everywhere.
