@@ -20,7 +20,7 @@ Some key points to ensure that your mission maintains the Theseus standard.
 
 **Objective** - The objective should be exactly where you say it is, either by a clickable marker (explained in `fn_briefing.sqf`) or a map marker which is available via the AO image on the website. These should be removed before the mission is played with the exception of the Theseus HQ.
 
-**Triggers** - If you have a 50x50m trigger with the Z axis at -1 this means that the trigger is constantly checking for it's condition in a 50x50 area infinitely upwards. If the trigger is designed for a person to activate, it does not need to be more than 3m high, vehicles 7m and aircraft 200-300m.
+**Triggers** - With the Z axis (Height) If the trigger is designed for a person to activate, it does not need to be more than 3m high, vehicles 7m and aircraft 200-300m.
 
 ---
 
