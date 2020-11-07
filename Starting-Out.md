@@ -1,5 +1,21 @@
 This page will guide you on making your first mission with Theseus.
 
+#### **Mission File**
+
+To actually utilise the template you first need to have saved a mission. Then open the Editor on the map you wish to make your mission on, then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
+
+The next step is to Navigate again to your profile folder in your documents.    
+`My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `MPMissions` > `YourMissionName.MapName`
+
+And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
+
+[[/Images/MissionSetup/ContractTemplate.png]]    
+_Note: The file layout may change but the method will remain the same._
+
+Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `Mission.sqm` before you paste the template, **Do NOT** delete the `Mission.sqm` file.
+
+---
+
 ### **The Template**
 Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
 
@@ -19,22 +35,6 @@ To be able to access these compositions in-game, Copy everything inside the `Com
 `My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `Compositions`    
 
 Paste the files into here.
-
----
-
-#### **Template**
-
-To actually utilise the template you first need to have saved a mission. Then open the Editor on the map you wish to make your mission on, then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
-
-The next step is to Navigate again to your profile folder in your documents.    
-`My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `MPMissions` > `YourMissionName.MapName`
-
-And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
-
-[[/Images/MissionSetup/ContractTemplate.png]]    
-_Note: The file layout may change but the method will remain the same._
-
-Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `Mission.sqm` before you paste the template, **Do NOT** delete the `Mission.sqm` file.
 
 ---
 
