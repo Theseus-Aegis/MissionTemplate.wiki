@@ -30,7 +30,7 @@ After saving your mission and adding the template files to it, head into `cba_se
 
 ## **Making the Briefing**
 
-Previously Non-Contract details did not require a briefing on the website, this is no longer the case as every mission now requires it along with filling out the `fn_briefing.sqf` file.
+Every mission now requires a briefing along for the website along with filling out the `fn_briefing.sqf` file.
 
 This includes the `Situation`, `Objectives` and any `Intelligence` required.
 
