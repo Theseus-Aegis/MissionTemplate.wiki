@@ -1,6 +1,15 @@
 This page will guide you on making your first mission with Theseus.
 
-### **The Template**
+
+#### Contents
+- [The Template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#the-template)
+- [Mission File](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-file)
+- [Compositions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#compositions)
+- [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#scripts)
+- [Mission Making Guide](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-making-guide)
+- [Binarizing and Layering](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#binarizing-and-layering)
+
+## **The Template**
 Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
 
 Once it has been downloaded keep it somewhere easily accessible until a new release. Unzip the file and inside you will see the following:    
@@ -8,7 +17,7 @@ Once it has been downloaded keep it somewhere easily accessible until a new rele
 
 ---
 
-#### **Mission File**
+## **Mission File**
 
 To actually utilise the template you first need to have saved a mission. Then open the Editor on the map you wish to make your mission on, then `CTRL+S` and make sure you save it to `MPMissions` not just `Missions` to avoid confusion in the Wiki.
 
@@ -24,7 +33,7 @@ Copy every file and folder from inside here into your `MPMissions` > `YourMissio
 
 ---
 
-#### **Compositions**
+## **Compositions**
 The first folder inside the template is "Compositions" these make placing Theseus based assets easy to achieve.
 
 [[/Images/MissionSetup/CompositionsFolder.png]]    
@@ -38,7 +47,7 @@ Paste the files into here.
 
 ---
 
-#### **Scripts**
+## **Scripts**
 
 If you are brand new to making missions, this folder can be largely ignored for now as it is more "advanced".
 
@@ -52,13 +61,13 @@ Additional Information for scripts can be found [here.](https://github.com/These
 
 ---
 
-#### **Mission Making Guide**
+## **Mission Making Guide**
 
 This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
 
 ---
 
-#### **Binarizing and Layering**
+## **Binarizing and Layering**
 
 The game automatically binarizes the `mission.sqm` file upon saving. It is a better practice to not follow this as removing mods from the modpack could result in you being unable to load your mission without redownloading and enabling the removed mods.
 
