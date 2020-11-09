@@ -2,6 +2,7 @@
 - [Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission#guidelines)
 - [Good Practice](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission#good-practice)
 - [Avoidances](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission#avoidances)
+- [Submitting for Review](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission#submitting-for-review)
 
 ---
 
