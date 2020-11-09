@@ -1,3 +1,10 @@
+#### Contents
+- [Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#guidelines)
+- [Good Practice](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#good-practice)
+- [Avoidances](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#avoidances)
+
+---
+
 ### Guidelines
 Regardless of experience everybodys first mission for Theseus is always a [Non-Contract Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) with no exceptions. This allows you to gain useful feedback from members and other mission makers.
 
