@@ -9,6 +9,8 @@ This page will guide you on making your first mission with Theseus.
 - [Mission Making Guide](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-making-guide)
 - [Binarizing and Layering](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#binarizing-and-layering)
 
+---
+
 ## **The Template**
 Navigate to the [Template release](https://github.com/Theseus-Aegis/MissionTemplate/releases/latest) and download the Zip file.    
 
