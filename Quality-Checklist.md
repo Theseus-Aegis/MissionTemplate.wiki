@@ -7,9 +7,11 @@ You should move through this list yourself and ensure it is fully ready by the t
 #### **Contents**
   * [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#Naming-Convention)
   * [Description](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
-  * [Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
-  * [Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
-  * [Triggers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
+  * [Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#briefing)
+  * [Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#autotest)
+  * [Triggers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#triggers)
+  * [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#scripts)
+  * [Slot Order](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#slot-order)
 
 ---
 
@@ -135,6 +137,19 @@ If you have included any scripts you found online, but did not ask if its accept
 
 ---
 
+## **Slot Order**
+
+When previewing your mission in multiplayer the role selection screen should immediately select Blufor and list the playable slots. These should be in order.
+
+- Ares 1
+- Ares 2
+- Ares 3
+- Actual
+- Helios
+
+If role select is blank and it hasn't "pre-selected" blufor, go back to the editor and copy (CTRL+C) the headless client module that came with the template. Delete them, then paste (CTRL+V) them back in. This will make blufor the primary role select instead of the headless client.
+
+---
 ## **Final Note**
 
 Once your mission is submitted, it is submitted. If you submit another version it will be re-checked. If something is placed back into the mission file after you were told to remove it, the mission will not be played.
