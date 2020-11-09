@@ -56,6 +56,35 @@ Additional Information for scripts can be found [here.](https://github.com/These
 
 This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
 
+---
+
+#### **Binarizing and Layering**
+
+The game automatically binarizes the `mission.sqm` file upon saving. It is a better practice to not follow this as removing mods from the modpack could result in you being unable to load your mission without redownloading and enabling the removed mods.
+
+Update 2.0 for Arma also added another setting named "Automatic Composition Layering" when placing the template this always messes up the role select by having some of the playable units in a layer and leaving the others out of it.
+
+There are 2 methods of turning both settings off.
+
+**Editor Method:**
+When in the editor, navigate to the top bar > Settings > Preferences (Or CTRL+K) and uncheck "Binarize New Scenario Files" (_Note: this will not unbinarize any currently saved missions._) and "Automatic Composition Layering"
+
+_To unbinarize a currently made mission file navigate to the top bar > Attributes > General > Uncheck "Binarize the Scenario File" then save the mission again._
+
+**Profile Method:**
+Navigate to your profile
+`My Documents > Arma 3 - Other Profiles > Your%20Name >`
+If you have been working with the editor before you will have a file named: `Your%20Name.3den.Arma3Profile`
+
+Open this with a text editor, inside if you already have a `class EngineAttributes` line you can overwrite it with the code snippet below.
+```
+class EngineAttributes
+{
+	saveBinarized=0;
+	placeCompositionInLayer=0;
+};
+```
+---
 
 After following these steps you are now ready to make your [first mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) for Theseus.
 
