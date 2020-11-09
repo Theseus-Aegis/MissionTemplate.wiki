@@ -35,7 +35,7 @@ After saving your mission and adding the template files to it, head into `cba_se
 
 ## **Making the Briefing**
 
-Every mission now requires a briefing along for the website along with filling out the `fn_briefing.sqf` file.
+Every mission requires a briefing along for the website along with filling out the `fn_briefing.sqf` file.
 
 This includes the `Situation`, `Objectives` and any `Intelligence` required.
 
