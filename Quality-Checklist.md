@@ -70,7 +70,7 @@ You should not remove lines, or edit any other part of this file.
 
 ### **Limited-Slot Non-Contracts**
 
-If your mission is designed based around a small team and the current mission master has allowed it, you must navigate to `admin\Description.ext`
+If your mission is designed based around a small team and **the current mission master has allowed it**, you must navigate to `admin\Description.ext`
 
 In here you will find the following lines
 ```
