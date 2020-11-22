@@ -1,1 +1,52 @@
-**In Progress**
+This page is a general guideline as to how to balance difficulty in a mission. Mission makers should take care to create a challenging but not impossible mission, the idea is to make the players feel accomplished by finishing it and not to ensure you kill everybody.
+
+
+#### Contents
+- [The Template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#the-template)
+
+---
+
+## **Vehicles**
+
+APCS & IFVs are significant force multipliers which if used correctly can change the balance of the mission in seconds. Using these should be done with care and not "spammed" as realistically players can only deal with so many before rockets run out or everybody is killed.
+
+MRAPS should follow the same limit as APCS & IFVs. They're armored with HMG/GMG variants with the gunner being extremely well protected.
+
+Technicals can be used more liberally as both the HMG/GMG variants have a very vulnerable gunner which any rifleman can take out.
+
+---
+
+## **Mines**
+
+Minefields are fine to be used to deny an area, It adds nothing to a mission to force players to conga line through a minefield and this should be avoided.
+
+Using IEDs, UXOs and Tripwires are fine provided the mission states EOD is required. And these can present challenges if used intelligently and sparingly.
+
+---
+
+## **Enemy Compositions**
+
+Simple "Rebel" styled enemies present minimal challenge to players, while heavily equipped factions will. In an ideal world you would use a mixture of the two to create your mission as to keep it in balance with difficulty.
+
+Always remember that placement of the AI can and always will be more effective than using overwhelming numbers. Catching players by surprise is often more intense than simply throwing wave after wave at them.
+
+---
+
+## **Obstacles**
+
+Utilising Obstacles in missions to slow players down or provide an entirely new approach is perfectly reasonable. The game offers multiple things for this such as:
+- Locked Doors
+- Razor Wire
+- Traps
+
+(_Note: Don't overdo locking doors as Breachers only carry so many breaching charges._)
+
+---
+
+## **Scaling Enemies to Player Count**
+
+This is probably not necessary but in the template there is a composition which has a trigger which is only activated at 20 players or more. This can be synced to ActionBuilder to raise the AI count to match player count. This can be used for Vehicles or even QRF.
+
+## **Helicopters**
+
+Ideally, most missions should be able to incorporate helicopter usage should Actual feel we require one. If the mission has AA emplacements but the briefing has no prior warning for this, a helicopter with countermeasures must be placed. Check the [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) page for information on which ones to use.
