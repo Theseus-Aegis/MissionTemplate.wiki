@@ -66,3 +66,7 @@ Technicals can be used more liberally as both the HMG/GMG variants have a very v
 ## **Zeusing**
 
 Utilising Zeus for immersive suppression is allowed, using it to outright kill players is not. Nor is it allowed to spawn an enemy behind players for either of these purposes and will result in you being banned from using Zeus again.
+
+---
+
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)_
