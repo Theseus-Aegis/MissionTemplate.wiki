@@ -12,6 +12,8 @@ What is expected of you and your first mission.
 Details and guidelines on making contract missions.
 * [Non-Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)  
 Details and guidelines on making non-contract missions.
+* [Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)  
+Details and guidelines on how to set difficulty in your mission.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
 List of helicopters and their allowed use in Theseus operations and how well they support Advanced Flight Model.
 * [TAC-Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)    
