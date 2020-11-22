@@ -12,7 +12,7 @@ A list of helicopters and their allowed use in Theseus operations, how well they
   - **Ideal** choice everywhere.
 - :heavy_plus_sign: All features work, but advanced handling elements, stability or animations are not present.
   - **Good** choice everywhere.
-- :heavy_minus_sign: One or more AFM features (analog throttle, gauges) does not work or is missing.
+- :heavy_minus_sign: One or more features (analog throttle, gauges, sounds) does not work or is missing.
   - **Non-Contracts only!** Avoid if possible _(allowed as switch to SFM is automatic)_.
   - **Must be noted in the mission briefing if used!**
 - :boom: Helicopter explodes on entry if player/client has AFM enabled.
@@ -23,13 +23,15 @@ Mod & Name | AFM | Ropes | Notes
 **Vanilla** | **###** | **###** | **###**
 AW101 Merlin | :heavy_check_mark: | 2
 [AW159 Wildcat](a "I_Heli_light_03*F") | :heavy_check_mark: | 2 (FRIES)
-CH47I Huron | :heavy_check_mark: | 2
+CH-47I Chinook | :heavy_check_mark: | 2
 Ka-60 Kasatka | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird | :heavy_check_mark: | 0 | _:link: **Use MELB**_
 Mi-290 / CH-54 Skycrane | :heavy_check_mark: | 2/4
 UH-80 Ghost Hawk | :heavy_check_mark: | 2 (FRIES) | _:link: **Use CUP MH-60/UH-60**_
 **CUP** | **###** | **###** | **###**
-[AW159 Wildcat](a "CUP*AW159*") | :heavy_minus_sign: | 2 (FRIES) | _:link: **USE Vanilla**_
+[AW159 Wildcat](a "CUP*AW159*") | :heavy_minus_sign: | 2 (FRIES) | _:link: **Use Vanilla**_
+CH-47F | :heavy_minus_sign: | 3
+CH-53E | :boom: | 2
 Mi-24 / Mi-35 | :heavy_check_mark: | 0
 _Mi-24 Superhind_ | :heavy_minus_sign: |
 [MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "CUP*UH60*") :helicopter: | :heavy_check_mark: | 1/2 (FRIES)
