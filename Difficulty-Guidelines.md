@@ -47,6 +47,8 @@ Utilising Obstacles in missions to slow players down or provide an entirely new 
 
 This is probably not necessary but in the template there is a composition which has a trigger which is only activated at 20 players or more. This can be synced to ActionBuilder to raise the AI count to match player count. This can be used for Vehicles or even QRF.
 
+---
+
 ## **Helicopters**
 
 Ideally, most missions should be able to incorporate helicopter usage should Actual feel we require one. If the mission has AA emplacements but the briefing has no prior warning for this, a helicopter with countermeasures must be placed. Check the [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) page for information on which ones to use.
