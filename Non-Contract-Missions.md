@@ -17,7 +17,7 @@ For Non-Contract missions, the setting is not required to be Theseus related wha
 **Example:**    
 We'll start by putting down a Squad Leader and a Medic and then grouping them together. Then we'll customize these two units, making sure they have all the necessary gear.
 
-Now we'll rename the units. The Squad Leaders `Role Description` will be set to `Squad Leader@Ares Actual`, and the Medic will be set to `Squad Medic@Ares Actual`.
+Now we'll rename the units. The Squad Leaders `Role Description` will be set to `Squad Leader@Ares Actual`, and the Medic will be set to `Squad Medic`.
 
 Next, we'll make a fireteam. We'll add a Team Leader, Autorifleman, Assistant Autorifleman and Rifleman (AT) to keep things small and simple, and then customize these units, and giving them proper names:
 
