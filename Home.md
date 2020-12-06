@@ -3,6 +3,10 @@ Here you will find guides on how to set up your mission for Theseus use, general
 
 ---
 
+**Current Mission Master:** Tyrone Woods
+
+---
+
 ### Contents
 * [Starting Out](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out)    
 Learn the basics of what to do with the template.
