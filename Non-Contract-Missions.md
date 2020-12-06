@@ -21,13 +21,13 @@ Now we'll rename the units. The Squad Leaders `Role Description` will be set to 
 
 Next, we'll make a fireteam. We'll add a Team Leader, Autorifleman, Assistant Autorifleman and Rifleman (AT) to keep things small and simple, and then customize these units, and giving them proper names:
 
-`Fireteam Leader@Ares 1`, `Autorifleman@Ares 1`, `Asst. Autorifleman@Ares 1` and `Rifleman (AT)@Ares 1`.
+`Fireteam Leader@Ares 1`, `Autorifleman`, `Asst. Autorifleman` and `Rifleman (AT)`.
 
 We'll copy and paste this fireteam twice, and name the second and third group `Ares 2` and `Ares 3` respectively.
 
 For our mission, we also want a UH-60 transport helicopter. The helicopter has 2 pilots, 2 gunner seats and 12 passenger seats, so we'll add 2 pilots and 2 crewmen and group them together, then name them:
 
-`Pilot@Helios (UH-60 [16])`, `Co-Pilot@Helios (UH-60 [16])` and the two crewmen `Gunner@Helios (UH-60 [16])`.
+`Pilot@Helios (UH-60 [16])`, `Co-Pilot (UH-60 [16])` and the two crewmen `Gunner (UH-60 [16])`.
 
 After saving your mission and adding the template files to it, head into `cba_settings.sqf` and change the line that says `force tac_apollo_enabled = true;` to `force tac_apollo_enabled = false;`. This will disable the persistance and gear system and allows you to set custom loadouts.
 
