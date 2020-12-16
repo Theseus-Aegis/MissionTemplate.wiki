@@ -2,12 +2,25 @@ This page will guide you on making your first mission with Theseus.
 
 
 #### Contents
+- [Working with External Files](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#working-with-external-files)
 - [The Template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#the-template)
 - [Mission File](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-file)
 - [Compositions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#compositions)
 - [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#scripts)
 - [Mission Making Guide](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-making-guide)
 - [Binarizing and Layering](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#binarizing-and-layering)
+
+---
+## **Working with External Files**
+To open any files with the following extensions:
+- `.cpp`
+- `.hpp`
+- `.sqf`
+- `.sqm`
+
+Regular Notepad can work, but it is not recommended. There are multiple alternatives and two of the most common are [Notepad++](https://notepad-plus-plus.org/downloads/) or [Visual Studio Code](https://code.visualstudio.com/) if you're feeling adventurous.
+
+These can help by utilising Syntax highlighting and code formatting features.
 
 ---
 
