@@ -14,6 +14,7 @@ This page will guide you on making your first mission with Theseus.
 ## **Working with External Files**
 To open any files with the following extensions:
 - `.cpp`
+- `.ext`
 - `.hpp`
 - `.sqf`
 - `.sqm`
