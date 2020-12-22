@@ -7,7 +7,7 @@
 ---
 
 ### Guidelines
-Regardless of experience everybodys first mission for Theseus is always a [Non-Contract Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) with no exceptions. This allows you to gain useful feedback from members and other mission makers.
+Regardless of experience everybodys first mission for Theseus is always a [Non-Contract Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) or a Sub-Contract with no exceptions. This allows you to gain useful feedback from members and other mission makers.
 
 If you are brand new to mission making you will want to start with a basic idea to work with, keep in mind that NCO missions do not require us to be playing as Theseus or using our own gear. Going for more intermediate/advanced plans is never a good idea, while you do have support from the mission making team you should aim to learn this for yourself and not rely on others to do it for you.
 
