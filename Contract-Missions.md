@@ -10,6 +10,7 @@ If you have any questions, feel free to ask in the `#dev-missions` channel on Sl
 - [Vehicles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#vehicles)
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
 - [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
+- [Purchasable Upgrades](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#purchasable-upgrades)
 
 ---
 
@@ -121,5 +122,19 @@ The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby
 Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.  
 When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.  
 _Important:_ Objects saved to Chronos will not be in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
+
+---
+
+## Purchasable Upgrades
+Contract missions have the possibility of adding additional new assets for a fee donated by contractors collectively. When the option is offered one contractor will be responsible for collecting the money and forwarding it to the Theseus account when the target is reached or refunding the contractors if the target is not reached.
+
+_Note:_ Offering assets which are out of scope for a PMC is not allowed i.e Tanks.
+
+Guidelines for pricing of assets is as follows:
+- Armored Cars (Unarmed) ~5000 - 12500
+- Armored Cars (Armed) ~12500 - 20000
+- Specialised Aircraft ~15000 - 25000
+- Turrets - ~2500 - 7000
+- Equipment - ~2500 - 5000
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)_
