@@ -6,6 +6,7 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 - [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#helicopters)
 - [Mines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#mines)
 - [Obstacles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#obstacles)
+- [RPGs](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#rpgs)
 - [Scaling Enemies to Player Count](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#scaling-enemies-to-player-count)
 - [Vehicles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#vehicles)
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#zeusing)
@@ -44,6 +45,14 @@ Utilising Obstacles in missions to slow players down or provide an entirely new 
 - Traps
 
 (_Note: Don't overdo locking doors as Breachers only carry so many breaching charges._)
+
+---
+
+## **RPGs**
+
+AI have the ability to fire RPGs at infantry, this should be taken into account as one lucky rocket could mean the end of the mission for up to 10 players. If the mission has too many AT units it is upto you to decide on whether to thin them out or not.
+
+Keep in mind that AI will not engage with an RPG unless the target is over 50m away.
 
 ---
 
