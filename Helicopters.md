@@ -4,7 +4,7 @@ A list of helicopters and their allowed use in Theseus operations, how well they
 - Standard helicopters are marked with a :helicopter:, they should be used in Contracts as per the Theseus SOP.
   - Compositions with standard helicopters are available in the Mission Template.
 - Mouse over the helicopter name to see the class name form.
-- _If a helicopter is missing, leave a message in `#dev-missions` channel on Slack._
+- _If a helicopter is missing, leave a message in `#mission-making` channel on Slack._
 
 ---
 
