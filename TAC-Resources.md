@@ -320,7 +320,7 @@ To clear this alarm you can simply use
 
 **NOTE:** When utilising `createSoundSource` you must remember to only execute the sound on the server, otherwise it will execute for every player and duplicate the sound.
 
-```
+```sqf
 if (isServer) then {
     tac_soundAlarm = createSoundSource ["Sound_Alarm", position loudSpeaker, [], 0];
 };
