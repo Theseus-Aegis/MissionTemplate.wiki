@@ -1,3 +1,95 @@
 This page will explain the usage of the Reinforcements function.
 
+#### Contents
+  * [How it works](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#How-it-works)
+  * [Usage](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Usage)
+  * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
+
+---
+
+## How it works
+The function takes a group variable name, then iterates disabling all AI behaviours, disables simulation and then hides the unit. If the units are in a vehicle it will also disable the simulation and hide the vehicle too. When hidden these units cannot be seen, heard or damaged in any way.
+
+Any waypoints or behaviours set on these units will remain after you run the function on them.
+
+---
+
+## Usage
+Each group you want to act as reinforcements must have a group variable name. You can set this by double clicking the rectangle above the group leader. For explanation purposes the group we'll use is called `Example_Group_1`
+
+Once named you must run the function on the group, this is done via `init.sqf` and **NOT** the editor init field.
+`[Example_Group_1, true] call FUNC(reinforcements);`
+
+Upon loading into your mission that group will now be hidden.
+
+If you have multiple groups you can run a `forEach` loop to make things easier.
+
+```sqf
+{
+    [_x, true] call FUNC(Reinforcements);
+} forEach [Example_Group_1, Example_Group_2];
+```
+
+This directly translates into
+```sqf
+[Example_Group_1, true] call FUNC(Reinforcements);
+[Example_Group_2, true] call FUNC(Reinforcements);
+```
+
+`_x` is a magic variable, it will iterate through everything in your array which is `[Example_Group_1, Example_Group_2];`
+
+---
+
+## Activation
+Now that you have your reinforcement units set, you will need to activate them at some point.
+
+Above uses a macro which cannot be resolved in game, Macros only work in the file structure outside of the game.
+
+Attempting to use
+`[Example_Group_1, false] call FUNC(Reinforcements);`
+in game will give you an error.
+
+The func macro works like this: `FUNC(x)` == `TAC_Scripts_fnc_x`
+
+So to correctly activate your units you would need to use
+`[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;`
+
+This can be called from a trigger in the `onActivation`.
+
+Be aware that running a large `forEach` loop on hiding the units at mission start is fine, but doing it mid-game will cause noticable lag. Simply activating the units with a time delay is much smoother and less noticeable.
+
+```sqf
+[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
+
+[{
+    [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
+}, [], 10] call CBA_fnc_waitAndExecute;
+```
+
+This will activate `Example_Group_1` and then wait 10s and then activate `Example_Group_2`. the waitAndExecute function is cheap and costs no performance to run while a trigger is expensive.
+
+_Note: the `10` in the waitAndExecute function is done in seconds, and the delay is from when the trigger is activated, not the last thing that ran._
+
+This can also be expanded on to make things a bit easier, while activating 1 or 2 groups will not be noticeable the more you activate at once the more noticeable it will become. i.e 5 groups of 10 men at once is noticeable. 2 groups is not.
+
+```sqf
+{
+    [_x, false] call TAC_Scripts_fnc_reinforcements;
+} forEach [Example_Group_1, Example_Group_2];
+
+[{
+    {
+        [_x, false] call TAC_Scripts_fnc_reinforcements;
+    } forEach [Example_Group_3, Example_Group_4];
+}, [], 10] call CBA_fnc_waitAndExecute;
+
+[{
+    {
+        [_x, false] call TAC_Scripts_fnc_reinforcements;
+    } forEach [Example_Group_5, Example_Group_6];
+}, [], 20] call CBA_fnc_waitAndExecute;
+```
+
+This block will activate 6 groups in the space of 20 seconds.
+
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
