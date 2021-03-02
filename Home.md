@@ -20,7 +20,7 @@ Details and guidelines on making non-contract missions.
 Details and guidelines on how to set difficulty in your mission.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
 List of helicopters and their allowed use in Theseus operations and how well they support Advanced Flight Model.
-* [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)
+* [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)    
 Detailed explanation on how to use the function.
 * [TAC-Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)    
 Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
