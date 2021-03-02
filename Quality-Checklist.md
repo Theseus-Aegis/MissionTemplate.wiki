@@ -56,7 +56,7 @@ Once your mission is completed, navigate to your mission folder and open the `De
 
 In here you will find 3 lines in particular that need to be edited.
 
-```
+```sqf
 OnLoadName = "MISSION NAME";
 OnLoadMission = "MISSION SUMMARY";
 author = "YOUR NAME, Theseus Inc.";
@@ -73,7 +73,7 @@ You should not remove lines, or edit any other part of this file.
 If your mission is designed based around a small team and **the current mission master has allowed it**, you must navigate to `admin\Description.ext`
 
 In here you will find the following lines
-```
+```sqf
 class Header {
     gameType = "COOP";
     minPlayers = 1;
@@ -95,7 +95,7 @@ Here you will find the `Intelligence`, `Equipment`, `Objectives` & `Situation` s
 Each section needs to have complete information as this will be what is posted to the details on the website.
 
 Under Equipment, if you have 6 Arcadian GTs and 1 MH-60 you should have the following:
-```
+```sqf
 <br/><font color='#0ECE68'>GROUND ASSETS:</font color>
 <br/>- 6x Arcadian GT
 <br/>
