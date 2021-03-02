@@ -98,7 +98,7 @@ Generally it is allowed to utilize Zeus in contract missions, however there are 
 
 First, it is important to note that when zeusing, you are _not_ building a mission, but _controlling_ it. That is to say, you're not putting down bases, filling locations with enemies etc. All of this should already have been done when making the mission. Instead, when Zeusing you'll mainly be responsible for ensuring the players have fun through smaller interactions with zeus controlled units, as well as making sure that the AI doesn't pull any shenanigans that can result in odd behavior.
 
-And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using Actionbuilder instead of spawning units with Zeus.  
+And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using the Reinforcements function instead of spawning units with Zeus.  
 Of course, the occasional spawning in is fine, such as if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves. In this case, it is okay to spawn in a replacement AI).  
 
 Additionally, it is also advised that you ensure your mission is fully playable _without_ an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.  
