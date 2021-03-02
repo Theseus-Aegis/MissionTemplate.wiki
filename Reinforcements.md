@@ -1,0 +1,1 @@
+This page will explain the usage of the Reinforcements function.
