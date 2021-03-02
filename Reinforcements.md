@@ -41,9 +41,7 @@ This directly translates into
 ---
 
 ## Activation
-Now that you have your reinforcement units set, you will need to activate them at some point.
-
-Above uses a macro which cannot be resolved in game, Macros only work in the file structure outside of the game.
+Now that you have your reinforcement units set, you will need to activate them at some point. Above uses a macro which cannot be resolved in game, Macros only work in the file structure outside of the game.
 
 Attempting to use
 `[Example_Group_1, false] call FUNC(Reinforcements);`
