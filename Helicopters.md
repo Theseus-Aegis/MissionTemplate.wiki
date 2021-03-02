@@ -45,4 +45,4 @@ CH-53E <sup>CUP</sup> | :boom: | 2
 - _Last updated: 2021-02-27_
 - _`*` indicates any character or nothing._
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)_
