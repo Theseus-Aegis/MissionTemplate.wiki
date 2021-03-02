@@ -51,7 +51,7 @@ in game will give you an error.
 
 The func macro works like this: `FUNC(x)` == `TAC_Scripts_fnc_x`
 
-So to correctly activate your units you would need to use
+So to correctly activate your units you would need to use  
 `[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;`
 
 This can be called from a trigger in the `onActivation`.
