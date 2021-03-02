@@ -95,7 +95,7 @@ Here you will find the `Intelligence`, `Equipment`, `Objectives` & `Situation` s
 Each section needs to have complete information as this will be what is posted to the details on the website.
 
 Under Equipment, if you have 6 Arcadian GTs and 1 MH-60 you should have the following:
-```md
+```
 <br/><font color='#0ECE68'>GROUND ASSETS:</font color>
 <br/>- 6x Arcadian GT
 <br/>
