@@ -112,7 +112,7 @@ Using this method is helpful if you want to give your reinforcements a larger sp
 ---
 
 ## Tips
-Before placing your reinforcements, build your mission first. Once you hit your normal AI count then you can worry about placing additional AI.
+Before placing your reinforcements, build your mission first. Once you have your objectives done and are under the AI limit then you can worry about placing additional AI.
 
 To speed up the naming process of groups, simply place a group and give it a variable name of `Example_Group_1`, if you then copy and paste this group the next one will already be named `Example_Group_2` the x here: `Example_Group_X` goes up sequentially.
 
