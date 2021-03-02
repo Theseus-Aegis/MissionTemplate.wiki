@@ -4,6 +4,8 @@ This page will explain the usage of the Reinforcements function.
   * [How it works](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#How-it-works)
   * [Usage](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Usage)
   * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
+  * [Randomisation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Randomisation)
+  * [Tips](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Tips)
 
 ---
 
@@ -89,5 +91,34 @@ This can also be expanded on to make things a bit easier, while activating 1 or 
 ```
 
 This block will activate 6 groups in the space of 20 seconds.
+
+---
+
+## Randomisation
+You can randomise the time at which these units will spawn with `CBA_fnc_waitAndExecute`
+
+```sqf
+[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
+
+[{
+    [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
+}, [], (random 20) + 10] call CBA_fnc_waitAndExecute;
+```
+
+on the time delay using `(random 20)` will give you a number between 0-20. Then the `+ 10` will simply add another 10 seconds onto it.
+
+Using this method is helpful if you want to give your reinforcements a larger spread for filtering in.
+
+---
+
+## Tips
+Before placing your reinforcements, build your mission first. Once you hit your normal AI count then you can worry about placing additional AI.
+
+To speed up the naming process of groups, simply place a group and give it a variable name of `Example_Group_1`, if you then copy and paste this group the next one will already be named `Example_Group_2` the x here: `Example_Group_X` goes up sequentially.
+
+If your group name has the number anywhere but the end it will automatically gain a `_x` at the end. i.e
+`Example_1_Group` becomes `Example_1_Group_1` and then any other units copied become `Example_1_Group_2` and so on.
+
+---
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
