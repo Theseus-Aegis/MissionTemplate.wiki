@@ -59,6 +59,21 @@ This example works with all of the available AI behaviours. And if you wish to r
 
 ---
 
+### Forcing flashlight use
+This uses the command [enableGunLights](https://community.bistudio.com/wiki/enableGunLights)
+
+This can be done via:    
+`Example_Group_1 enableGunLights "ForceOn";`
+
+or if you have multiple groups you want lights on:
+```sqf
+{
+    _x enableGunLights "ForceOn";
+} forEach [Example_Group_1, Example_Group_2, Example_Group_3];
+```
+
+---
+
 ### Limit Speed
 Vehicles in Arma can have their speed limited if required, in my experience it does seemingly limit the amount of accidents the AI get into.
 
