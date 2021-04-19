@@ -31,3 +31,5 @@ This disables the path on every unit inside `Example_Group_1` and you can expand
 `} forEach [Example_Group_1];` to `} forEach [Example_Group_1, Example_Group_2, Example_Group_3];`
 
 Ensure that you have a comma between each group variable otherwise it will give you an error.
+
+This example works with all of the available AI behaviours. And if you wish to re-enable any of the ones you disable, you can use the same example as above but using `enableAI` instead of `disableAI`
