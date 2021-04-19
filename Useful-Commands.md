@@ -59,7 +59,7 @@ This example works with all of the available AI behaviours. And if you wish to r
 
 ---
 
-### Forcing flashlight use
+### Forcing Flashlight Use
 This uses the command [enableGunLights](https://community.bistudio.com/wiki/enableGunLights)
 
 This can be done via:    
@@ -172,3 +172,5 @@ if (isServer) then {
 ```
 
 This will end the looped sound and bring peace and quiet.
+
+_[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
