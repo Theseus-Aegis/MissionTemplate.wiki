@@ -127,7 +127,7 @@ These are the last parameters required.
 
 ---
 
-### Base Alarms or ambient Firefights
+### Base Alarms or Ambient Firefights
 This uses the [createSoundSource](https://community.bistudio.com/wiki/createSoundSource) command.
 
 You can create a simple base alarm by utilising the following:
