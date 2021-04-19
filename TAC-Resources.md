@@ -352,4 +352,4 @@ if (isServer) then {
 
 
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
