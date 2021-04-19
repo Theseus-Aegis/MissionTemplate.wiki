@@ -1,5 +1,7 @@
 This page is for utilising fun or immersive things in missions.
 
+Most if not all of these should be placed inside `init.sqf` and **never** in the object init field in the editor.
+
 #### Contents
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
 
@@ -33,3 +35,35 @@ This disables the path on every unit inside `Example_Group_1` and you can expand
 Ensure that you have a comma between each group variable otherwise it will give you an error.
 
 This example works with all of the available AI behaviours. And if you wish to re-enable any of the ones you disable, you can use the same example as above but using `enableAI` instead of `disableAI`
+
+---
+
+### Combat Unloading
+When utilising helicopters in missions units being held in vehicles away from the AO more often than not do spot helicopters, eject from their vehicles and go into combat mode. Essentially even if the pilot doesn't see these units they have become useless. The vehicle will move away without the QRF when activated.
+
+The example on the [wiki](https://community.bistudio.com/wiki/setUnloadInCombat) is:
+`_veh setUnloadInCombat [true, false];`
+
+The first part of the command needs to be a vehicle variable name, not the driver.
+
+The second parts are allowing Cargo to dismount and allowing Turrets to dismount.
+
+To prevent any units from dismounting before you force them to you simply need to use
+`Example_Vehicle setUnloadInCombat [false, false];`
+
+This doesn't need to be changed if you use a waypoint for "Transport Unload" as they will be ordered to dismount by themselves.
+
+---
+
+### Limit Speed
+Vehicles in Arma can have their speed limited if required, in my experience it does seemingly limit the amount of accidents the AI get into.
+
+A basic example of utilising this is:
+
+`ExampleVehicle limitSpeed 50;`
+
+The vehicle itself (not the unit driving it) needs a variable name and using the above command will not allow it to go above the speed specified until it reaches it's destination or you change the speed it's allowed to travel at.
+
+The [wiki](https://community.bistudio.com/wiki/limitSpeed) has examples of using loops but that is for much older versions of Arma, it now remains set without being looped.
+
+---
