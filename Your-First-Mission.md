@@ -56,4 +56,4 @@ Everything written out in the Wiki must be completed and in a final state. Do no
 
 Ensure you follow the [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) before submitting.
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
