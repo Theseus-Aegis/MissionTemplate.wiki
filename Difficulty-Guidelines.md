@@ -78,4 +78,4 @@ Utilising Zeus for immersive suppression is allowed, using it to outright kill p
 
 ---
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
