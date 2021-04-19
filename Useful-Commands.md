@@ -124,3 +124,35 @@ These are the last parameters required.
 - 1 = Volume, this is capped to 5.
 - 1 = sound pitch, don't touch this.
 - 50 = distance, the distance at which you can hear the sound.
+
+---
+
+### Base Alarms or ambient Firefights
+This uses the [createSoundSource](https://community.bistudio.com/wiki/createSoundSource) command.
+
+You can create a simple base alarm by utilising the following:
+```sqf
+if (isServer) then {
+    tac_baseAlarm = createSoundSource ["Sound_Alarm", position Example_Object, [], 0];
+};
+```
+
+This is wrapped in `if (isServer) then {` for a reason. If it is not it will execute globally and you'll have more than 1 alarm playing at once and it's bad. _There will be no global sound sources._
+
+The parameters of this are:
+- The Sound (the wiki has a list of preconfigured ones)
+- Position of an object, usually using a loudspeaker or something.
+- Marker array, unless you want a randomly placed soundSource leave it as `[]`
+- Random radius around the object for the soundSource to be placed in, recommended to leave as 0.
+
+One final note on using this:
+**Have a way of stopping it.**
+
+in this case, the "vehicle" is `tac_baseAlarm` and can be deleted with `deleteVehicle`.
+
+```sqf
+if (isServer) then {
+    deleteVehicle tac_baseAlarm;
+};```
+
+This will end the looped sound and bring peace and quiet.
