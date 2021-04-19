@@ -137,4 +137,4 @@ Guidelines for pricing of assets is as follows:
 - Turrets - ~2500 - 7000
 - Equipment - ~2500 - 5000
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
