@@ -50,4 +50,4 @@ Ensure that you read and understand whats written in [Your First Mission](https:
 While it is designed for beginners, it still applies as general guidelines for both Contracts and Non-Contracts.
 
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
