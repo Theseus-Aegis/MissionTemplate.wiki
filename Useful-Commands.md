@@ -4,6 +4,7 @@ Most if not all of these should be placed inside `init.sqf` and **never** in the
 
 #### Contents
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
+- [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA Functions)
 
 ---
 
@@ -69,3 +70,32 @@ The vehicle itself (not the unit driving it) needs a variable name and using the
 The [wiki](https://community.bistudio.com/wiki/limitSpeed) has examples of using loops but that is for much older versions of Arma, it now remains set without being looped.
 
 ---
+
+## CBA Functions
+This section is for utilising CBA functions.
+
+### CBA wait and Execute
+[Wait and Execute](https://cbateam.github.io/CBA_A3/docs/files/common/fnc_waitAndExecute-sqf.html) is the ONLY option when wanting to execute code with delays. _There will be no sleep._
+
+A useful method to using it is:    
+```sqf
+ied_1 setDamage 1;
+
+[{
+    ied_2 setDamage 1;
+}, [], 1] call CBA_fnc_waitAndExecute;
+
+[{
+    ied_3 setDamage 1;
+}, [], 2] call CBA_fnc_waitAndExecute;
+
+[{
+    ied_4 setDamage 1;
+}, [], 3] call CBA_fnc_waitAndExecute;
+```
+
+In this example, when the code runs it will detonate `ied_1` then the others with a 1 second delay.
+
+`[{ CODE HERE }, [PARAMS], DELAY] call CBA_fnc_waitAndExecute;`
+
+The delay is not time since the last one ran, it is time after the block starts. So for code that runs in sequence of 5, it's 5, 10, 15 & 20 instead of using only 5 in each. 
