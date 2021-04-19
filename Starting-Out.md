@@ -117,4 +117,4 @@ class EngineAttributes
 
 After following these steps you are now ready to make your [first mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) for Theseus.
 
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)_
+_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
