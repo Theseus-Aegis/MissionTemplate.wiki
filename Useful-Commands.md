@@ -4,7 +4,7 @@ Most if not all of these should be placed inside `init.sqf` and **never** in the
 
 #### Contents
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
-- [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA Functions)
+- [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA-Functions)
 
 ---
 
