@@ -153,6 +153,7 @@ in this case, the "vehicle" is `tac_baseAlarm` and can be deleted with `deleteVe
 ```sqf
 if (isServer) then {
     deleteVehicle tac_baseAlarm;
-};```
+};
+```
 
 This will end the looped sound and bring peace and quiet.
