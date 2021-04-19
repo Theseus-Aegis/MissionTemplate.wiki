@@ -5,6 +5,7 @@ Most if not all of these should be placed inside `init.sqf` and **never** in the
 #### Contents
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
 - [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA-Functions)
+- [Immersion](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Immersion)
 
 ---
 
@@ -98,4 +99,28 @@ In this example, when the code runs it will detonate `ied_1` then the others wit
 
 `[{ CODE HERE }, [PARAMS], DELAY] call CBA_fnc_waitAndExecute;`
 
-The delay is not time since the last one ran, it is time after the block starts. So for code that runs in sequence of 5, it's 5, 10, 15 & 20 instead of using only 5 in each. 
+The delay is not time since the last one ran, it is time after the block starts. So for code that runs in sequence of 5, it's 5, 10, 15 & 20 instead of using only 5 in each.
+
+---
+
+## Immersion
+This has examples of some commands for useful immersion features in missions.
+
+---
+
+### Cellphone Ringing
+This uses the [playSound3D](https://community.bistudio.com/wiki/playSound3D) command.
+
+`playSound3D ["z\ace\addons\explosives\data\audio\cellphone_ring.wss", example, false, getPosASL example, 1, 1, 50];`
+
+for this to work properly, you must specify a path to the sound which is already present. Then follow it with the Object that will make the sound, this can be anything but it must have a variable name.
+
+`example, false, getPosASL example, 1, 1, 50];`
+These are the last parameters required.
+
+- example = Object making the sound
+- false = is inside
+- getPosASL example = location of the object making the sound
+- 1 = Volume, this is capped to 5.
+- 1 = sound pitch, don't touch this.
+- 50 = distance, the distance at which you can hear the sound.
