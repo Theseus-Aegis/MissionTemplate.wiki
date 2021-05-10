@@ -1,6 +1,6 @@
 This page goes into details on how to make a Contract mission for Theseus.  
 First, make sure you've read and understood the [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup) wiki page before continuing.  
-If you have any questions, feel free to ask in the `#dev-missions` channel on Slack.  
+If you have any questions, feel free to ask in the `#mission-making` channel on Slack.  
 
 #### Contents
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
@@ -24,7 +24,7 @@ In the odd case that your respawn point is in another location than the original
 
 You've now set up the initial part of your mission.  
 From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
-As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#dev-missions` channel on Slack.
+As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#mission-making` channel on Slack.
 
 ---
 
