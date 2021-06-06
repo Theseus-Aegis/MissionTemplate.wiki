@@ -12,6 +12,7 @@ You should move through this list yourself and ensure it is fully ready by the t
   * [Triggers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#triggers)
   * [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#scripts)
   * [Slot Order](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#slot-order)
+  * [DLC](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#dlc)
 
 ---
 
@@ -148,6 +149,14 @@ When previewing your mission in multiplayer the role selection screen should imm
 - Helios
 
 If role select is blank and it hasn't "pre-selected" blufor, go back to the editor and copy (CTRL+C) the headless client module that came with the template. Delete them, then paste (CTRL+V) them back in. This will make blufor the primary role select instead of the headless client.
+
+---
+
+## **DLC**
+
+If any mission is going to require any DLCs beside Apex it must be noted somewhere in the mission parameters.
+
+If specific slots require a specific DLC simply add it to the role description; `Rifleman (Contact DLC)`
 
 ---
 ## **Final Note**
