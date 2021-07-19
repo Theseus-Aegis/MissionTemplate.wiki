@@ -33,16 +33,17 @@ MH-6 / AH-6 Little Bird <sup>Vanilla</sup> | :heavy_check_mark: | 0 | **Prefer**
 Mi-290 / CH-54 Skycrane <sup>Vanilla</sup> | :heavy_check_mark: | 2/4
 UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES) | **Prefer** MH-60/UH-60 <sup>CUP</sup>
 [Ka-50](a "CUP*Ka50_DL*") <sup>CUP</sup> | :heavy_plus_sign: | 0
+[Mi-24 Superhind](a "CUP*Mi24_Mk*") <sup>CUP</sup> | :heavy_plus_sign: | 0 | Rotor damage explosion
 [UH-1Y Venom](a "CUP*UH1Y*USMC") <sup>CUP</sup> | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
 [AW159 Wildcat](a "CUP*AW159*") <sup>CUP</sup> | :heavy_minus_sign: | 2 (FRIES) | **Prefer** AW159 Wildcat <sup>Vanilla</sup>
 CH-47F <sup>CUP</sup> | :heavy_minus_sign: | 3
 [UH-1H](a "CUP*UH1H* / TACU_Vietnam_V_US_UH1H*") / [UH-1D](a "CUP*UH1D*GER_KSK*") <sup>CUP/TACU</sup> | :heavy_minus_sign: | 2 (FRIES)
-[Mi-24 Superhind](a "CUP*Mi24_Mk*") <sup>CUP</sup> | :heavy_minus_sign: | 0
+[Mi-8(AMT/MT/MTV3)](a "CUP*Mi8* / CUP*Mi17*") <sup>CUP</sup> | :heavy_minus_sign: | 0/1/2
 MH-47E <sup>CUP</sup> | :heavy_minus_sign: | 2 | No internal sounds
 SA-330 Puma HC(1/2) <sup>CUP</sup> | :heavy_minus_sign: | 2
 CH-53E <sup>CUP</sup> | :boom: | 2
 
-- _Last updated: 2021-02-27_
+- _Last updated: 2021-07-19_
 - _`*` indicates any character or nothing._
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
