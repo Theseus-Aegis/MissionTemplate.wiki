@@ -58,7 +58,7 @@ Keep in mind that AI will not engage with an RPG unless the target is over 50m a
 
 ## **Scaling Enemies to Player Count**
 
-This is probably not necessary but in the template there is a composition which has a trigger which is only activated at 20 players or more. This can be synced to ActionBuilder to raise the AI count to match player count. This can be used for Vehicles or even QRF.
+This is probably not necessary but in the template there is a composition which has a trigger which is only activated at 20 players or more. This can be used to unhide groups hidden by the `reinforcements` function.
 
 ---
 
