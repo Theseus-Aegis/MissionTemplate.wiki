@@ -53,7 +53,7 @@ These are gimmicky gamemodes, and can be anything from racing to wild west shoot
 - **Special Operations**    
 `tac_SpecOpsXX_MissionName`
 
-These are missions which use the "Special Operations" modpack and will be played on the Special Operations server.
+These are missions which use the "Special Operations" modpack and will be played on the Special Operations server, replace XX with the number of max player slots.
 
 ---
 
