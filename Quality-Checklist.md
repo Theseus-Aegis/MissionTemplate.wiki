@@ -51,7 +51,7 @@ Very similar to Non-Contract missions, except these missions do utilize Zeus. As
 These are gimmicky gamemodes, and can be anything from racing to wild west shooting. As with Non-Contracts, replace XX with the number of max player slots.
 
 - **Special Operations**    
-`tac_SpecOpsXX_MissionName`
+`tac_specXX_MissionName`
 
 These are missions which use the "Special Operations" modpack and will be played on the Special Operations server, replace XX with the number of max player slots.
 
