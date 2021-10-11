@@ -4,8 +4,17 @@ Most if not all of these should be placed inside `init.sqf` and **never** in the
 
 #### Contents
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
+  - [Combat Unloading](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Combat-Unloading)
+  - [Disable Movement](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Disable-Movement)
+  - [Forcing Flashlight Use](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Forcing-Flashlight-Use)
+  - [Limit Speed](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Limited-Speed)
 - [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA-Functions)
+  - [Wait And Execute](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Wait-And-Execute)
+  - [Task Patrol](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Task-Patrol)
+  - [Task Defend](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Task-Defend)
 - [Immersion](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Immersion)
+  - [Cellphone Ringing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Cellphone-Ringing)
+  - [Base Alarms or Ambient Firefights](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Base-Alarms-Or-Ambient-Firefights)
 
 ---
 
@@ -90,7 +99,7 @@ The [wiki](https://community.bistudio.com/wiki/limitSpeed) has examples of using
 ## CBA Functions
 This section is for utilising CBA functions.
 
-### CBA wait and Execute
+### Wait and Execute
 [Wait and Execute](https://cbateam.github.io/CBA_A3/docs/files/common/fnc_waitAndExecute-sqf.html) is the ONLY option when wanting to execute code with delays. _There will be no sleep._
 
 A useful method to using it is:    
@@ -118,7 +127,7 @@ The delay is not time since the last one ran, it is time after the block starts.
 
 ---
 
-### CBA task Patrol
+### Task Patrol
 [Task Patrol](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskPatrol-sqf.html) is a useful function for having units dynamically patrol an area with optional "searching" capabilities.
 
 Note: Using this requires you to toggle the "Headless Blacklist" checkbox under Attributes > ACE Options.
@@ -154,7 +163,7 @@ _Note: Because these won't be ran on the headless client, don't spam usage of th
 
 ---
 
-### CBA task Defend
+### Task Defend
 [Task Defend](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskDefend-sqf.html) is a function for having a group take control of an area by garrisoning buildings, manning unmanned turrets and patrolling the vicinity.
 
 Note: Using this requires you to toggle the "Headless Blacklist" checkbox under Attributes > ACE Options.
