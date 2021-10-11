@@ -116,6 +116,36 @@ In this example, when the code runs it will detonate `ied_1` then the others wit
 
 The delay is not time since the last one ran, it is time after the block starts. So for code that runs in sequence of 5, it's 5, 10, 15 & 20 instead of using only 5 in each.
 
+### CBA task Patrol
+[Task Patrol](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskPatrol-sqf.html) is a useful function for having units dynamically patrol an area with optional "searching" capabilities.
+
+Note: Using this requires you to toggle the "Headless Blacklist" checkbox under Attributes > ACE Options.
+
+Parameters:
+1. Group Variable Name
+2. Position (Default: Group, for markers use `getMarkerPos "MarkerName"`)
+3. Radius in meters
+4. Waypoint count (How many waypoints this will generate)
+5. Waypoint Type (Example: "MOVE")
+6. Behaviour ("CARELESS", "SAFE", "AWARE", "COMBAT", "STEALTH")
+7. Combat Mode ((See Here)[https://community.bistudio.com/wiki/combatMode])
+8. Speed Mode ("UNCHANGED", "LIMITED", "NORMAL", "FULL")
+9. Formation ((See Here)[https://community.bistudio.com/wiki/formation])
+10. Code to execute at each waypoint (Default: `"this call CBA_fnc_searchNearby"`, Can simply change to `""` to not use this feature.)
+11. Timeout at each waypoint, Min/Med/Max gravitating towards Medium.
+
+Example:   
+```sqf
+[MyGroup, nil, 300, 7, "MOVE", "AWARE", "YELLOW", "FULL", "STAG COLUMN", "this call CBA_fnc_searchNearby", [3, 6, 9]] call CBA_fnc_taskPatrol;
+```
+
+Alternative Example:
+```sqf
+[MyGroup, getMarkerPos "MyMarker", "MOVE", "COMBAT", "RED", "LIMITED", "WEDGE", "", [0, 0, 0]] call CBA_fnc_taskPatrol;
+```
+
+_Note: Because these won't be ran on the headless client, don't spam usage of this in a single mission. We use headless clients for a reason._
+
 ---
 
 ## Immersion
