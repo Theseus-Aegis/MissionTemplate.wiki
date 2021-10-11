@@ -146,6 +146,8 @@ Alternative Example:
 [MyGroup, getMarkerPos "MyMarker", "MOVE", "COMBAT", "RED", "LIMITED", "WEDGE", "", [0, 0, 0]] call CBA_fnc_taskPatrol;
 ```
 
+Code should be ran from `initServer.sqf`
+
 _Note: Because these won't be ran on the headless client, don't spam usage of this in a single mission. We use headless clients for a reason._
 
 ---
