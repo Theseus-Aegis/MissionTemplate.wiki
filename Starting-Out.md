@@ -1,7 +1,7 @@
 This page will guide you on making your first mission with Theseus.
 
 
-#### Contents
+**Contents**
 - [Working with External Files](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#working-with-external-files)
 - [The Template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#the-template)
 - [Mission File](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-file)
