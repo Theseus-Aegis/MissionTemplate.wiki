@@ -2,7 +2,7 @@ This page goes into details on how to make a Contract mission for Theseus.
 First, make sure you've read and understood the [Mission Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mission-Setup) wiki page before continuing.  
 If you have any questions, feel free to ask in the `#mission-making` channel on Slack.  
 
-#### Contents
+**Contents**
 - [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
 - [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
 - [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
