@@ -2,7 +2,7 @@ This page is for utilising fun or immersive things in missions.
 
 Most if not all of these should be placed inside `init.sqf` and **never** in the object init field in the editor.
 
-#### Contents
+**Contents**
 - [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
   - [Combat Unloading](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Combat-Unloading)
   - [Disable Movement](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Disable-Movement)
