@@ -140,11 +140,44 @@ Example:
 ```sqf
 [MyGroup, nil, 300, 7, "MOVE", "AWARE", "YELLOW", "FULL", "STAG COLUMN", "this call CBA_fnc_searchNearby", [3, 6, 9]] call CBA_fnc_taskPatrol;
 ```
+This example will setup a 300m, 7 waypoint patrol in staggered column around the group. Stopping for 3-9s between waypoints and conducting a small search.
 
 Alternative Example:
 ```sqf
-[MyGroup, getMarkerPos "MyMarker", "MOVE", "COMBAT", "RED", "LIMITED", "WEDGE", "", [0, 0, 0]] call CBA_fnc_taskPatrol;
+[MyGroup, getMarkerPos "MyMarker", 100, 3, "MOVE", "COMBAT", "RED", "LIMITED", "WEDGE", "", [0, 0, 0]] call CBA_fnc_taskPatrol;
 ```
+This example will have your group setup a 100m, 3 waypoint patrol in Wedge around your marker position with no delay on waypoints or searching involved.
+
+Code should be ran from `initServer.sqf`
+
+_Note: Because these won't be ran on the headless client, don't spam usage of this in a single mission. We use headless clients for a reason._
+
+---
+
+### CBA task Defend
+[Task Defend](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskDefend-sqf.html) is a function for having a group take control of an area by garrisoning buildings, manning unmanned turrets and patrolling the vicinity.
+
+Note: Using this requires you to toggle the "Headless Blacklist" checkbox under Attributes > ACE Options.
+
+Parameters:
+1. Group Variable Name
+2. Position (Can be Group, Object or Marker.)
+3. Radius in meters
+4. Threshold, minimal amount of positions in building to be considered for garrison.
+5. Patrol Chance, can be true (100%) or false (0%) or a number between 0.1 - 1
+6. Hold Garrison Chance, works the same as above. Can be used to simulate units moving to engage instead of waiting to die.
+
+Example:    
+```sqf
+[MyGroup, getMarkerPos "MyMarker", 100, 1, 0.5, 0.5] call CBA_fnc_taskDefend;
+```
+The example should have your group search for buildings and setup patrol routes 100m around your marker with a 50% chance of patrolling and 50% chance of leaving the garrison to engage.
+
+Alternative Example:
+```sqf
+[MyGroup, MyGroup, 50, 3, false, true] call CBA_fnc_taskDefend;
+```
+This example should have your group search for buildings 50m around the groups starting position with 0% chance of patrols and 100% chance of leaving the garrison to engage.
 
 Code should be ran from `initServer.sqf`
 
