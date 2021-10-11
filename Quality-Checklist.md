@@ -4,7 +4,7 @@ You should move through this list yourself and ensure it is fully ready by the t
 
 ---
 
-#### **Contents**
+**Contents**
   * [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#Naming-Convention)
   * [Description](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
   * [Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#briefing)
