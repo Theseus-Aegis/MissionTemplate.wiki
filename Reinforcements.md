@@ -1,6 +1,6 @@
 This page will explain the usage of the Reinforcements function.
 
-#### Contents
+**Contents**
   * [How it works](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#How-it-works)
   * [Usage](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Usage)
   * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
