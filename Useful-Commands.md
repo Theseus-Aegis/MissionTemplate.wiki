@@ -116,6 +116,8 @@ In this example, when the code runs it will detonate `ied_1` then the others wit
 
 The delay is not time since the last one ran, it is time after the block starts. So for code that runs in sequence of 5, it's 5, 10, 15 & 20 instead of using only 5 in each.
 
+---
+
 ### CBA task Patrol
 [Task Patrol](https://cbateam.github.io/CBA_A3/docs/files/ai/fnc_taskPatrol-sqf.html) is a useful function for having units dynamically patrol an area with optional "searching" capabilities.
 
