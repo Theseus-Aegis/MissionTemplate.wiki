@@ -128,9 +128,9 @@ Parameters:
 4. Waypoint count (How many waypoints this will generate)
 5. Waypoint Type (Example: "MOVE")
 6. Behaviour ("CARELESS", "SAFE", "AWARE", "COMBAT", "STEALTH")
-7. Combat Mode [See Here](https://community.bistudio.com/wiki/combatMode)
+7. Combat Mode ([See Here](https://community.bistudio.com/wiki/combatMode))
 8. Speed Mode ("UNCHANGED", "LIMITED", "NORMAL", "FULL")
-9. Formation [See Here](https://community.bistudio.com/wiki/formation)
+9. Formation ([See Here](https://community.bistudio.com/wiki/formation))
 10. Code to execute at each waypoint (Default: `"this call CBA_fnc_searchNearby"`, Can simply change to `""` to not use this feature.)
 11. Timeout at each waypoint, Min/Med/Max gravitating towards Medium.
 
