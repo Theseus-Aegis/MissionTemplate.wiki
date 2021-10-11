@@ -1,7 +1,7 @@
 This page is a general guideline as to how to balance difficulty in a mission. Mission makers should take care to create a challenging but not impossible mission, the idea is to make the players feel accomplished by finishing it and not to ensure you kill everybody.
 
 
-#### Contents
+**Contents**
 - [Enemy Compositions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#enemy-compositions)
 - [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#helicopters)
 - [Mines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#mines)
