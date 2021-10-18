@@ -2,6 +2,7 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 
 
 **Contents**
+- [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#ai)
 - [Enemy Compositions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#enemy-compositions)
 - [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#helicopters)
 - [Mines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#mines)
@@ -10,6 +11,14 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 - [Scaling Enemies to Player Count](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#scaling-enemies-to-player-count)
 - [Vehicles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#vehicles)
 - [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines#zeusing)
+
+---
+
+## **AI**
+
+AI are now significantly more aware than before, being able to see players and engage them at distances over 500m. This also works by AI passing information onto other groups nearby who will join in on the engagement.
+
+Keep this in mind along with the recommended AI count of ~125-150. Going over this will likely result in a long and deadly contract.
 
 ---
 
