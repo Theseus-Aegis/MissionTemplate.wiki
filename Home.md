@@ -3,7 +3,7 @@ Here you will find guides on how to set up your mission for Theseus use, general
 
 ---
 
-**Current Mission Master:** Tyrone Woods
+**Current Mission Masters:** Jack Laird, Tyrone Woods
 
 ---
 
