@@ -19,7 +19,7 @@ Any waypoints or behaviours set on these units will remain after you run the fun
 ## Usage
 Each group you want to act as reinforcements must have a group variable name. You can set this by double clicking the rectangle above the group leader. For explanation purposes the group we'll use is called `Example_Group_1`
 
-Once named you must run the function on the group, this is done via `init.sqf` and **NOT** the editor init field.
+Once named you must run the function on the group, this is done via `initServer.sqf` and **NOT** the editor init field.
 `[Example_Group_1, true] call FUNC(reinforcements);`
 
 Upon loading into your mission that group will now be hidden.
