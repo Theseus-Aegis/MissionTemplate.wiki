@@ -6,6 +6,7 @@ This page will explain the usage of the Reinforcements function.
   * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
   * [Distance Checking](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Distance-Checking)
   * [Randomisation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Randomisation)
+  * [Hunting](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Hunting)
   * [Tips](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Tips)
 
 ---
@@ -130,6 +131,30 @@ if (isServer) then {
 on the time delay using `(random 20)` will give you a number between 0-20. Then the `+ 10` will simply add another 10 seconds onto it.
 
 Using this method is helpful if you want to give your reinforcements a larger spread for filtering in.
+
+---
+
+## Hunting
+**(NOT YET IMPLEMENTED IN MISSION TEMPLATE)**
+Reinforcements can be expanded into the hunt function to move to the nearest player group.
+
+```sqf
+if (isServer) then {
+    [Example_Group_1, false, 0, true] call TAC_Scripts_fnc_reinforcements;
+};
+```
+
+The above codeblock will unhide units with a distance check of 0 and activate them as hunters, they will search for players within 1000m and move to engage the nearest ones.
+
+```sqf
+if (isServer) then {
+    [Example_Group_1, false, 100, true, 2000] call TAC_Scripts_fnc_reinforcements;
+};
+```
+
+The above codeblock will unhide units with a distance check of 100 and activate them as hunters, they will search for players within 2000m and move to engage the nearest ones.
+
+_Note: This is performance heavy so do not use this part of the function excessively. Having all reinforcements act as hunters is a huge no and the mission will not be played until it is resolved._
 
 ---
 
