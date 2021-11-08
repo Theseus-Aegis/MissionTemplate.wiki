@@ -54,16 +54,18 @@ The func macro works like this: `FUNC(x)` == `TAC_Scripts_fnc_x`
 So to correctly activate your units you would need to use  
 `[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;`
 
-This can be called from a trigger in the `onActivation`.
+This can be called from a trigger in the `onActivation` with an `isServer` check.
 
 Be aware that running a large `forEach` loop on hiding the units at mission start is fine, but doing it mid-game will cause noticable lag. Simply activating the units with a time delay is much smoother and less noticeable.
 
 ```sqf
-[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
+if (isServer) then {
+    [Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
 
-[{
-    [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
-}, [], 10] call CBA_fnc_waitAndExecute;
+    [{
+         [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
+    }, [], 10] call CBA_fnc_waitAndExecute;
+};
 ```
 
 This will activate `Example_Group_1` and then wait 10s and then activate `Example_Group_2`. the waitAndExecute function is cheap and costs no performance to run while a trigger is expensive.
@@ -73,21 +75,23 @@ _Note: the `10` in the waitAndExecute function is done in seconds, and the delay
 This can also be expanded on to make things a bit easier, while activating 1 or 2 groups will not be noticeable the more you activate at once the more noticeable it will become. i.e 5 groups of 10 men at once is noticeable. 2 groups is not.
 
 ```sqf
-{
-    [_x, false] call TAC_Scripts_fnc_reinforcements;
-} forEach [Example_Group_1, Example_Group_2];
-
-[{
+if (isServer) then {
     {
         [_x, false] call TAC_Scripts_fnc_reinforcements;
-    } forEach [Example_Group_3, Example_Group_4];
-}, [], 10] call CBA_fnc_waitAndExecute;
+    } forEach [Example_Group_1, Example_Group_2];
 
-[{
-    {
-        [_x, false] call TAC_Scripts_fnc_reinforcements;
-    } forEach [Example_Group_5, Example_Group_6];
-}, [], 20] call CBA_fnc_waitAndExecute;
+    [{
+        {
+            [_x, false] call TAC_Scripts_fnc_reinforcements;
+        } forEach [Example_Group_3, Example_Group_4];
+    }, [], 10] call CBA_fnc_waitAndExecute;
+
+    [{
+        {
+            [_x, false] call TAC_Scripts_fnc_reinforcements;
+        } forEach [Example_Group_5, Example_Group_6];
+    }, [], 20] call CBA_fnc_waitAndExecute;
+};
 ```
 
 This block will activate 6 groups in the space of 20 seconds.
