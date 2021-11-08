@@ -102,11 +102,13 @@ This block will activate 6 groups in the space of 20 seconds.
 You can randomise the time at which these units will spawn with `CBA_fnc_waitAndExecute`
 
 ```sqf
-[Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
+if (isServer) then {
+    [Example_Group_1, false] call TAC_Scripts_fnc_reinforcements;
 
-[{
-    [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
-}, [], (random 20) + 10] call CBA_fnc_waitAndExecute;
+    [{
+        [Example_Group_2, false] call TAC_Scripts_fnc_reinforcements;
+    }, [], (random 20) + 10] call CBA_fnc_waitAndExecute;
+};
 ```
 
 on the time delay using `(random 20)` will give you a number between 0-20. Then the `+ 10` will simply add another 10 seconds onto it.
