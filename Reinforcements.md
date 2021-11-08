@@ -4,6 +4,7 @@ This page will explain the usage of the Reinforcements function.
   * [How it works](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#How-it-works)
   * [Usage](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Usage)
   * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
+  * [Distance Checking](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Distance-Checking)
   * [Randomisation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Randomisation)
   * [Tips](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Tips)
 
@@ -95,6 +96,19 @@ if (isServer) then {
 ```
 
 This block will activate 6 groups in the space of 20 seconds.
+
+---
+
+## Distance Checking
+When unhiding these units it is entirely possible that players might be right on top of them. To prevent this utilise the built in distance check.
+
+```sqf
+if (isServer) then {
+    [Example_Group_1, false, 500] call TAC_Scripts_fnc_reinforcements;
+};
+```
+
+The distance check parameter should never be used for hiding units on mission start, only unhiding them.
 
 ---
 
