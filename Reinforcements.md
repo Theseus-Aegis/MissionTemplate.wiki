@@ -110,6 +110,8 @@ if (isServer) then {
 
 The distance check parameter should never be used for hiding units on mission start, only unhiding them.
 
+_Note: If players are too close the units will not activate and will remain hidden._
+
 ---
 
 ## Randomisation
