@@ -135,7 +135,6 @@ Using this method is helpful if you want to give your reinforcements a larger sp
 ---
 
 ## Hunting
-**(NOT YET IMPLEMENTED IN MISSION TEMPLATE)**
 Reinforcements can be expanded into the hunt function to move to the nearest player group.
 
 ```sqf
