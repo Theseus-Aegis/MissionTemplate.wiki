@@ -135,6 +135,15 @@ If any of the boxes have failed this must be corrected before the mission is sub
 
 Any triggers utilised in the mission will be checked to ensure that they will function when the time comes. However, triggers should not be enormously big if it is not necessary as stated in the [Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) page.
 
+Unless a trigger is repeatable, delete it after use. (Ensure the `deleteVehicle` is wrapped in `if (isServer) then {`
+```sqf
+if (isServer) then {
+    [{
+        deleteVehicle MY_TRIGGER;
+    }, [], 5] call CBA_fnc_waitAndExecute;
+};
+```
+
 ---
 
 ## **Scripts**
