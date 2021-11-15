@@ -104,19 +104,22 @@ This section is for utilising CBA functions.
 
 A useful method to using it is:    
 ```sqf
-ied_1 setDamage 1;
+if (isServer) then {
+    ied_1 setDamage 1;
 
-[{
-    ied_2 setDamage 1;
-}, [], 1] call CBA_fnc_waitAndExecute;
+    [{
+        ied_2 setDamage 1;
+    }, [], 1] call CBA_fnc_waitAndExecute;
 
-[{
-    ied_3 setDamage 1;
-}, [], 2] call CBA_fnc_waitAndExecute;
+    [{
+        ied_3 setDamage 1;
+    }, [], 2] call CBA_fnc_waitAndExecute;
 
-[{
-    ied_4 setDamage 1;
-}, [], 3] call CBA_fnc_waitAndExecute;
+    [{
+        ied_4 setDamage 1;
+    }, [], 3] call CBA_fnc_waitAndExecute;
+};
+
 ```
 
 In this example, when the code runs it will detonate `ied_1` then the others with a 1 second delay.
