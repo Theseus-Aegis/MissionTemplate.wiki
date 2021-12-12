@@ -2,20 +2,6 @@ This page is for utilising fun or immersive things in missions.
 
 Most if not all of these should be placed inside `init.sqf` and **never** in the object init field in the editor.
 
-**Contents**
-- [AI](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#AI)
-  - [Combat Unloading](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Combat-Unloading)
-  - [Disable Movement](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Disable-Movement)
-  - [Forcing Flashlight Use](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Forcing-Flashlight-Use)
-  - [Limit Speed](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Limited-Speed)
-- [CBA Functions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#CBA-Functions)
-  - [Wait And Execute](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Wait-And-Execute)
-  - [Task Patrol](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Task-Patrol)
-  - [Task Defend](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Task-Defend)
-- [Immersion](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Immersion)
-  - [Cellphone Ringing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Cellphone-Ringing)
-  - [Base Alarms or Ambient Firefights](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands#Base-Alarms-Or-Ambient-Firefights)
-
 ---
 
 ## A.I
