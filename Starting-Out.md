@@ -1,16 +1,7 @@
 This page will guide you on making your first mission with Theseus.
 
-
-**Contents**
-- [Working with External Files](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#working-with-external-files)
-- [The Template](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#the-template)
-- [Mission File](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-file)
-- [Compositions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#compositions)
-- [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#scripts)
-- [Mission Making Guide](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#mission-making-guide)
-- [Binarizing and Layering](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out#binarizing-and-layering)
-
 ---
+
 ## **Working with External Files**
 To open any files with the following extensions:
 - `.cpp`
