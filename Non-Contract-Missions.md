@@ -3,11 +3,6 @@ This page will detail out how to make a Non-Contract mission for Theseus.
 Ensure that you have read and understood the [Starting Out](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out) page.
 If you have any questions feel free to ask in the `#mission-making` channel on Slack.
 
-**Contents**
-- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#initial-setup)
-- [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#making-the-briefing)
-- [Finalising the Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions#finalising-the-mission)
-
 ---
 
 ## **Initial Setup**
