@@ -2,16 +2,6 @@ This page goes into details on how to make a Contract mission for Theseus.
 First, make sure you've read and understood the [Starting Out](Starting-Out) wiki page before continuing.  
 If you have any questions, feel free to ask in the `#mission-making` channel on Slack.  
 
-**Contents**
-- [Initial Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#initial-setup)
-- [Making the Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#making-the-briefing)
-- [Map Markers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#map-markers)
-- [Mission Start Time](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#mission-start-time)
-- [Vehicles](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#vehicles)
-- [Zeusing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#zeusing)
-- [Campaigns](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#campaigns)
-- [Purchasable Upgrades](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions#purchasable-upgrades)
-
 ---
 
 ## Initial Setup
