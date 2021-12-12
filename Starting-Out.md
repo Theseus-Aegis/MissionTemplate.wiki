@@ -31,27 +31,27 @@ To actually utilise the template you first need to have saved a mission. Then op
 The next step is to Navigate again to your profile folder in your documents.    
 `My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `MPMissions` > `YourMissionName.MapName`
 
-And inside the **Mission Template** folder you downloaded open the `Contract Template` folder. Here you will see a list of files:    
+And inside the **Mission Template** folder you downloaded open the `template` folder. Here you will see a list of files:    
 
 [[/Images/MissionSetup/ContractTemplate.png]]    
 _Note: The file layout may change but the method will remain the same._
 
-Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `Mission.sqm` before you paste the template, **Do NOT** delete the `Mission.sqm` file.
+Copy every file and folder from inside here into your `MPMissions` > `YourMissionName.MapName` folder. The folder should only contain one file named `mission.sqm` before you paste the template, **Do NOT** delete the `mission.sqm` file.
 
 ---
 
 ## **Compositions**
-The first folder inside the template is "Compositions" these make placing Theseus based assets easy to achieve. There are 2 sub-folders which are named
-- Contract Compositions
-- Extra Compositions
+The first folder inside the template is "compositions" these make placing Theseus based assets easy to achieve. There are 2 sub-folders which are named
+- `contract` (Contract Compositions)
+- `extra` (Extra Compositions)
 
-The "Contract Compositions" are the necessary ones, Extras are potentially useful tools.
+The "Contract Compositions" are the necessary ones, "Extra Compositions" are potentially useful tools.
 
 [[/Images/MissionSetup/CompositionsFolder.png]]    
 
 _Note: Over time the amount of compositions may change, but the steps will not._    
 
-To be able to access these compositions in-game, Copy everything inside the `Contract Compositions` folder and navigate to    
+To be able to access these compositions in-game, Copy everything inside the `contract` (Contract Compositions) folder and navigate to    
 `My Documents` > `Arma 3 - Other Profiles` > `Your%20Name` > `Compositions`    
 
 Paste the files into here.
@@ -60,7 +60,7 @@ Paste the files into here.
 
 ## **Scripts**
 
-If you are brand new to making missions, this folder can be largely ignored for now as it is more "advanced".
+If you are brand new to making missions, the `scripts` folder can be largely ignored for now as it is more "advanced".
 
 For those who are more familiar with the editor and scripting, each file has an example of how it's utilised at the top of each file.
 
@@ -68,7 +68,7 @@ For those who are more familiar with the editor and scripting, each file has an 
 
 This tells you which file to call it from and the parameters it requires. If you get lost you can always ask on Slack or message a mission maker.
 
-Additional Information for scripts can be found [here.](https://github.com/Theseus-Aegis/MissionTemplate/blob/master/README.md)
+Additional Information for scripts can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/blob/master/scripts/README.md).
 
 ---
 
