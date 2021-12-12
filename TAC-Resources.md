@@ -5,17 +5,6 @@
 
 This wiki page will have previews of the different files the mod adds, as well as the paths and classnames so they are easy to copy-paste into your missions.
 
-**Contents**
-  * [Images](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#images)
-  * [Maps](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#maps)
-  * [Signs](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#signs)
-  * [Sounds](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sounds)
-  * [Sound Previews](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#sound-previews)
-  * [Ambience](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#ambience)
-  * [Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)
-  * [Fun](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#fun)
-  * [Alternative Sound Method](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#alternative-sound-method)
-
 ---
 
 # Images
