@@ -1,14 +1,5 @@
 This page will explain the usage of the Reinforcements function.
 
-**Contents**
-  * [How it works](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#How-it-works)
-  * [Usage](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Usage)
-  * [Activation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Activation)
-  * [Distance Checking](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Distance-Checking)
-  * [Randomisation](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Randomisation)
-  * [Hunting](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Hunting)
-  * [Tips](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements#Tips)
-
 ---
 
 ## How it works
