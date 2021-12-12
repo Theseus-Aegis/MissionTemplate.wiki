@@ -4,18 +4,6 @@ You should move through this list yourself and ensure it is fully ready by the t
 
 ---
 
-**Contents**
-  * [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#Naming-Convention)
-  * [Description](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#description)
-  * [Briefing](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#briefing)
-  * [Autotest](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#autotest)
-  * [Triggers](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#triggers)
-  * [Scripts](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#scripts)
-  * [Slot Order](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#slot-order)
-  * [DLC](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#dlc)
-
----
-
 ## **Naming Convention**
 Every mission submitted should follow the naming convention with no exceptions.
 
