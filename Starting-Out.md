@@ -89,7 +89,7 @@ This itself is an actual mission you can open in-editor. It has comments, good p
 
 ## **Binarizing and Layering**
 
-The game automatically binarizes the `mission.sqm` file upon saving. It is a better practice to not follow this as removing mods from the modpack could result in you being unable to load your mission without redownloading and enabling the removed mods.
+The game automatically binarizes the `mission.sqm` file upon saving. This **shall** be disabled, as removing mods from the modpack could result in you being unable to load your mission without redownloading and enabling the removed mods. Additionally it allows quick fixes to be made without opening the Editor.
 
 Update 2.0 for Arma also added another setting named "Automatic Composition Layering" when placing the template this always messes up the role select by having some of the playable units in a layer and leaving the others out of it.
 
