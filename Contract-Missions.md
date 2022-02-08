@@ -75,7 +75,10 @@ _Note: There is a composition with the most commonly used helicopters._
 However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types, but also do not mix different versions (eg. CUP UH-60 and Vanilla UH-80) as their flight models and quality are different!
 
 That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters  
-Note that AFM support is only important for player used vehicles. What the AI uses does not matter.
+
+Ensure that when you incorporate helicopters into a mission that there is an alternative vehicle/route in the unlikely event no pilots are available to attend the mission.
+
+_Note: AFM support is only important for player used vehicles. What the AI uses does not matter._
 
 A final note on all vehicles that we use is that you need to clear the equipment storage.  
 Either double-click a vehicle, or right click and hit `Attributes` to open the attribute window. From there, expand the `Object: Equipment Storage` section, and press the `CLEAR` button.  
