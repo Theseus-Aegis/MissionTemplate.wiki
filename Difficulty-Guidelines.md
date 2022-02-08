@@ -6,7 +6,7 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 
 AI are now significantly more aware than before, being able to see players and engage them at distances over 500m. This also works by AI passing information onto other groups nearby who will join in on the engagement.
 
-Keep this in mind along with the recommended AI count of ~125-150. Going over this will likely result in a long and deadly contract.
+Keep this in mind along with the recommended AI count of ~125-150. Going over this will likely result in a long and deadly contract. Additionally, having over the recommended amount of AI will impact performance.
 
 ---
 
