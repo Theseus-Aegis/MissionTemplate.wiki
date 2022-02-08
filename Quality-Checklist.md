@@ -45,6 +45,11 @@ These are missions which use the "Special Operations" modpack and will be played
 
 ---
 
+## **AI Grouping**
+AI Groups over 12 will be extremely ineffective and will not be accepted. Units will not react or follow orders until the group leader iterates through the entire group.
+
+---
+
 ## **Description**
 Once your mission is completed, navigate to your mission folder and open the `Description.ext` file.
 
