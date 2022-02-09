@@ -238,4 +238,25 @@ if (isServer) then {
 
 This will end the looped sound and bring peace and quiet.
 
+---
+
+### Map Markers
+If you want your map markers to be toggled on and off in the mission to not cluter the map you can use the following.
+
+Enter into 'fn_brief.sqf' 
+```sqf
+_player createDiaryRecord ["Diary", ["Toggle Markers", "
+            <br/><font face='RobotoCondensedBold'>Toggled markers are local to you, not global.</font face>
+            <br/>
+            <br/><font color='#39823b' face='RobotoCondensedBold'>Objective Markers</font color>
+            <br/><execute expression = '{_x setMarkerAlphaLocal 1} forEach tac_ObjectiveMarkers;'>On</execute>/<execute expression = '{_x setMarkerAlphaLocal 0} forEach tac_ObjectiveMarkers;'>Off</execute>
+            <br/>
+        "]];
+```
+
+Then enter the following line into 'init.sqf' with the markers you want to be togglable.
+```sqf
+tac_ObjectiveMarkers = ["Marker_1","Marker_2","Marker_3","marker_4"];
+```
+
 _[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
