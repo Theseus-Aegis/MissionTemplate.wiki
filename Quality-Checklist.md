@@ -64,6 +64,15 @@ author = "YOUR NAME, Theseus Inc.";
 - The "MISSION NAME" is whatever you decided to call your mission.
 - The "MISSION SUMMARY" is a short tagline that appears under the map when loading in.
 - The "YOUR NAME, Theseus Inc." Should be your full name i.e "Tyrone Woods, Theseus Inc."
+- The tac_type = 0; Should always be set, this allows OCAP to correctly tag missions.
+
+Values for `tac_type` are: 
+0: Contract
+1: Non-Contract
+2: Training
+3: Special
+4: PvP
+5: Gimmick
 
 You should not remove lines, or edit any other part of this file.
 
