@@ -59,6 +59,7 @@ In here you will find 3 lines in particular that need to be edited.
 OnLoadName = "MISSION NAME";
 OnLoadMission = "MISSION SUMMARY";
 author = "YOUR NAME, Theseus Inc.";
+tac_type = 0;
 ```
 
 - The "MISSION NAME" is whatever you decided to call your mission.
