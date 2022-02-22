@@ -285,7 +285,7 @@ initServer:
 
 ```sqf
 {
-    [ACE_Wheel", _x, 4] call ACEFUNC(cargo,AddCargoItem);
+    ["ACE_Wheel", _x, 4] call ACEFUNC(cargo,AddCargoItem);
 } forEach [My_Vehicle, My_Vehicle2];
 ```
 
