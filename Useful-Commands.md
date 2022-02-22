@@ -259,4 +259,36 @@ Then enter the following line into `init.sqf` with the markers you want to be to
 tac_ObjectiveMarkers = ["Marker_1", "Marker_2", "Marker_3", "Marker_4"];
 ```
 
+---
+
+## Other
+
+This section covers anything that doesn't fit into other categories.
+
+---
+
+### Adding wheels to vehicles
+Friendly vehicles should have wheels inside the cargo space. It can be done in 2 ways either via the vehicle init box or by `initServer.sqf`
+
+This is one of the rare cases using an editor init field is acceptable, it's also much easier than doing it via `initServer`
+
+Init Box:
+```sqf
+if (isServer) then { 
+    ["ACE_Wheel", this, 4] call ace_cargo_fnc_addCargoItem;
+};
+```
+initServer:
+```sqf
+["ACE_Wheel", My_Vehicle, 4] call ACEFUNC(cargo,addCargoItem);
+```
+
+```sqf
+{
+    [ACE_Wheel", _x, 4] call ACEFUNC(cargo,AddCargoItem);
+} forEach [My_Vehicle, My_Vehicle2];
+```
+
+---
+
 _[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
