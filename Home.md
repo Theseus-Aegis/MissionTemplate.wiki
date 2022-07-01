@@ -3,7 +3,7 @@ Here you will find guides on how to set up your mission for Theseus use, general
 
 ---
 
-**Current Mission Masters:** Jack Laird, Zak Zakharov
+**Current Mission Masters:** Zak Zakharov
 
 ---
 
