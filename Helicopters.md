@@ -43,7 +43,7 @@ MH-47E <sup>CUP</sup> | :heavy_minus_sign: | 2 | No internal sounds
 SA-330 Puma HC(1/2) <sup>CUP</sup> | :heavy_minus_sign: | 2
 CH-53E <sup>CUP</sup> | :boom: | 2
 
-- _Last updated: 2021-07-19_
+- _Last updated: 2022-10-07_
 - _`*` indicates any character or nothing._
 
 _[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
