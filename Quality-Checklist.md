@@ -48,6 +48,8 @@ These are missions which use the "Special Operations" modpack and will be played
 ## **AI Grouping**
 AI Groups over 12 will be extremely ineffective and will not be accepted. Units will not react or follow orders until the group leader iterates through the entire group.
 
+Single unit groups are a performance hog. It's better to have 8 units in 1 group with only one group running commander calculations than 8 groups.
+
 ---
 
 ## **Description**
