@@ -43,7 +43,7 @@ These are gimmicky gamemodes, and can be anything from racing to wild west shoot
 
 These are missions which use the "Special Operations" modpack and will be played on the Special Operations server, replace XX with the number of max player slots.
 
-- **SOG Prarie Fire Missions**
+- **SOG Prarie Fire Missions**    
 `tac_sogXX_MissionName`
 
 These are missions which use the CDLC SOG Prarie Fire and the SOG modpack and will be played on the SOG server, replace XX with the number of max player slots.
