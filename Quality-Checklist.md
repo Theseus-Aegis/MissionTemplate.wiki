@@ -178,9 +178,9 @@ If role select is blank and it hasn't "pre-selected" blufor, go back to the edit
 
 ## **DLC**
 
-If any mission is going to require any DLCs beside Apex it must be noted somewhere in the mission parameters.
+If any mission is going to require any DLCs beside **Apex** and (after 7th January 2023) **Western Sahara** it must be noted in the mission parameters.
 
-If specific slots require a specific DLC simply add it to the role description; `Rifleman (Contact DLC)`
+If specific slots require a specific DLC simply add it to the role description: `Rifleman (Contact DLC)`
 
 ---
 ## **Final Note**
