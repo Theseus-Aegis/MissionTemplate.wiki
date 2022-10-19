@@ -83,9 +83,9 @@ The [wiki](https://community.bistudio.com/wiki/limitSpeed) has examples of using
 ---
 
 ### Reaction Event Handlers
-Sometimes AI feels a bit sluggish or useless with reacting to contact. Patrols just continue their route while being engaged or they'll just stand there and take it.
+Sometimes AI feels a bit sluggish or useless with reacting to contact. Patrols just continue their route while being engaged or they'll just stand there and take it. (The code blocks can be thrown into `init.sqf`
 
-For Patrols:    
+**For Patrols:**    
 ```sqf
 {
     private _leader = leader _x;
@@ -103,7 +103,7 @@ For Patrols:
 
 This will have a patrol unit that gets engaged stop using it's waypoints and directly move and engage the players firing at them.
 
-For Static Units:
+**For Static Units:**
 ```sqf
 {
     {
