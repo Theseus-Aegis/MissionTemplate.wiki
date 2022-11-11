@@ -95,3 +95,16 @@ An in-depth explanation on how to set the difficulty of your mission. [Found her
 
 ## **Useful Commands**
 A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)
+
+---
+
+## **Zeusing**
+Generally it is allowed to utilize Zeus in contract missions, however there are some ground rules.
+
+First, it is important to note that when zeusing, you are not building a mission, but controlling it. That is to say, you're not putting down bases, filling locations with enemies etc. All of this should already have been done when making the mission. Instead, when Zeusing you'll mainly be responsible for ensuring the players have fun through smaller interactions with zeus controlled units, as well as making sure that the AI doesn't pull any shenanigans that can result in odd behavior.
+
+And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using the [Reinforcements function](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements) instead of spawning units with Zeus.
+Of course, the occasional spawning in is fine, such as if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves. In this case, it is okay to spawn in a replacement AI).
+
+Additionally, it is also advised that you ensure your mission is fully playable without an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.
+Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. Someone being in Zeus means one less player on the field.
