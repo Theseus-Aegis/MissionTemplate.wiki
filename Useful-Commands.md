@@ -328,7 +328,3 @@ initServer:
     ["ACE_Wheel", _x, 4] call ACEFUNC(cargo,addCargoItem);
 } forEach [My_Vehicle, My_Vehicle2];
 ```
-
----
-
-_[Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
