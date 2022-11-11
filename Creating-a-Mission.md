@@ -98,6 +98,17 @@ A comprehensive list of available commands in Arma 3 with explanations on how to
 
 ---
 
+## **Updating a Mission**
+Taking older missions which have already been played and modernising them is perfectly fine. Ideally you should do the following:
+- Ensure the version clearly marked as "V2" or "V3"
+- Update to newer difficulty guidelines
+- Change enemy placements
+- Improve code or older methods.
+
+Most of these missions will have errors for missing mods, you can simply force load it and save again. Then proceed to make your edits.
+
+---
+
 ## **Zeusing**
 Generally it is allowed to utilize Zeus in contract missions, however there are some ground rules.
 
