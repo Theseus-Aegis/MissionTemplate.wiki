@@ -8,12 +8,8 @@ Here you will find guides on how to set up your mission for Theseus use, general
 ---
 
 **Contents**
-* [Starting Out](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out)    
-Learn the basics of what to do with the template.
 * [Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission)  
 What is expected of you and your first mission.
-* [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)    
-Details and guidelines on making contract missions.
 * [Non-Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions)  
 Details and guidelines on making non-contract missions.
 * [Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)  
