@@ -89,7 +89,7 @@ An in-depth explanation on how to set the difficulty of your mission. [Found her
 ---
 
 ## **Functions Library**
-TODO. FOREVER WAITING ON JJ.
+**TODO. FOREVER WAITING ON JJ.**
 
 ---
 
