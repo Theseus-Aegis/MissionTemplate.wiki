@@ -11,7 +11,9 @@ This page will guide you on making missions for Theseus.
 <details>
 <summary><h4>Campaign missions</h4></summary>
 - These are typically 2 or more linked missions of any type.  
+
 - Naming Convention: `tac_ca_CampaignNameXX_MissionName`  
+
 - XX: Mission number, Lobby is `00` with sub contracts being `01a`
 </details>
 <details>
