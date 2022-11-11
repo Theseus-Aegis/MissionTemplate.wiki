@@ -8,17 +8,23 @@ This page will guide you on making missions for Theseus.
 ---
 
 ## **Mission Types and Naming Convention**
- - **Campaign missions**
+<details>
+<summary>**Campaign missions**</summary>
     - These are typically 2 or more linked missions of any type.
     - Naming Convention: `tac_ca_CampaignNameXX_MissionName`
     - XX: Mission number, Lobby is `00` with sub contracts being `01a`
- - **Contract Missions**
+</details>
+<details>
+<summary>**Contract Missions**</summary>
     - These are missions which utilise the persistent gear system while playing as Theseus.
     - Naming Convention: `tac_co_MissionName`
- - **Non-Contract Missions**
+</details>
+<details>
+<summary>**Non-Contract Missions**</summary>
     - These are missions which are not using persistence.
     - Naming Convention: `tac_ncoXX_MissionName`
     - XX: Player count (Ideally 32 slots)
+</details>
  - **Zeus Missions**
     - These are not typical missions which are designed for Zeus to control the flow of the mission.
     - Naming Convention: `tac_zcoXX_MissionName`
