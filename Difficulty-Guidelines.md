@@ -66,13 +66,3 @@ APCS & IFVs are significant force multipliers which if used correctly can change
 MRAPS should follow the same limit as APCS & IFVs. They're armored with HMG/GMG variants with the gunner being extremely well protected.
 
 Technicals can be used more liberally as both the HMG/GMG variants have a very vulnerable gunner which any rifleman can take out.
-
----
-
-## **Zeusing**
-
-Utilising Zeus for immersive suppression is allowed, using it to outright kill players is not. Nor is it allowed to spawn an enemy behind players for either of these purposes and will result in you being banned from using Zeus again.
-
----
-
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Non-Contract-Missions) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
