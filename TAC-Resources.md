@@ -338,7 +338,3 @@ if (isServer) then {
 - "tacr_v_sfx_geigerhigh" (Geiger Counter - High)
 - "tacr_v_sfx_geigernormal" (Geiger Counter - Normal)
 - "tacr_v_sfx_geigerlow" (Geiger Counter - Low)
-
-
-
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
