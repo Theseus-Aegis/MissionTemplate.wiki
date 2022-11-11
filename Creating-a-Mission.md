@@ -90,6 +90,7 @@ An in-depth explanation on how to set the difficulty of your mission. [Found her
 
 ## **Functions Library**
 **TODO. FOREVER WAITING ON JJ.**
+ - [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)
 
 ---
 
