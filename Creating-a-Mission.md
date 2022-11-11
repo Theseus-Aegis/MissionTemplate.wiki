@@ -80,3 +80,13 @@ This page will guide you on making missions for Theseus.
 
 ## **Contract Missions**
 Contract missions within Theseus utilise the persistence system. These are the core of all operations in Theseus and will be ran on Saturdays. Detailed run down of setup can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)
+
+---
+
+## **Functions Library**
+TODO. FOREVER WAITING ON JJ.
+
+---
+
+## **Useful Commands**
+A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)
