@@ -108,3 +108,5 @@ Of course, the occasional spawning in is fine, such as if it's to correct someth
 
 Additionally, it is also advised that you ensure your mission is fully playable without an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.
 Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. Someone being in Zeus means one less player on the field.
+
+It should be noted that if you abuse Zeus to actively kill players or spawn AI behind players, it will show in the AAR footage. This is not fun for anybody but you. It will also result in you being permanently banned from Zeusing again.
