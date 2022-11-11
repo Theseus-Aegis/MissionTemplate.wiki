@@ -157,7 +157,3 @@ If your group name has the number anywhere but the end it will automatically gai
 `Example_1_Group` becomes `Example_1_Group_1` and then any other units copied become `Example_1_Group_2` and so on.
 
 If you are stacking multiple `waitAndExecute` into a trigger, do it in a text editor and not in the onActivation box. It will help.
-
----
-
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)_
