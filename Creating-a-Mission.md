@@ -35,3 +35,8 @@ This page will guide you on making missions for Theseus.
     - Self explanatory really.
     - Naming Convention: `tac_sogXX_MissionName`
     - XX: Player count
+
+---
+
+## **Contract Missions**
+Contract missions within Theseus utilise the persistence system. These are the core of all operations in Theseus and will be ran on Saturdays. Detailed run down of setup can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)
