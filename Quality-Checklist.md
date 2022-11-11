@@ -97,7 +97,7 @@ If any of the boxes have failed this must be corrected before the mission is sub
 
 ## **Triggers**
 
-Any triggers utilised in the mission will be checked to ensure that they will function when the time comes. However, triggers should not be enormously big if it is not necessary as stated in the [Your First Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Your-First-Mission) page.
+Any triggers utilised in the mission will be checked to ensure that they will function when the time comes. However, triggers should not be enormously big if it is not necessary.
 
 Unless a trigger is repeatable, delete it after use. (Ensure the `deleteVehicle` is wrapped in `if (isServer) then {`
 ```sqf
