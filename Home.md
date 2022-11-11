@@ -20,5 +20,3 @@ List of helicopters and their allowed use in Theseus operations and how well the
 Browse the content available in TAC Resources, with previews and paths to easily use it in missions.
 * [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist)    
 Your mission should pass this quality control before you submit it for playing.
-* [Useful Commands](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)    
-Useful commands and how to utilise them.
