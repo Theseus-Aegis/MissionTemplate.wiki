@@ -23,7 +23,6 @@ This page will guide you on making missions for Theseus.
 - These are missions which utilise the persistent gear system while playing as Theseus.  
 
 - Naming Convention: `tac_co_MissionName`
-
 </details>
 <details>
 <summary><h4>Non-Contract Missions</h4></summary>
