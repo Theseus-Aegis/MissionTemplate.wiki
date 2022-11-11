@@ -4,52 +4,6 @@ You should move through this list yourself and ensure it is fully ready by the t
 
 ---
 
-## **Naming Convention**
-Every mission submitted should follow the naming convention with no exceptions.
-
-**Note:** When editing your mission folder to utilise the naming convention do **NOT** delete the `.MapName` part at the end. This tells the game what map the mission is for.
-
-- **Campaign Missions:**   
-`tac_ca_CampaignNameXX_MissionName`
-
-Replace `CampaignName` with the name of your campaign, the XX indicates which number the mission is in the campaign starting from 01.
-
-`MissionName` is the mission name itself.
-
-- **Contract Missions**    
-`tac_co_MissionName`
-
-Contracts are normal one-off missions that utilises Apollo, the persistence system we use.
-
-- **Non-Contract Missions**    
-`tac_ncoXX_missionName`
-
-Non-Contracts are missions that do not use Apollo, and as such aren't persistent. They can be more specialized missions where we take a different role than our normal PMC stuff, or it can simply be backup missions in case the original planned contract cannot be done for whatever reason.
-
-Ideally Non-Contracts should have 32 player slots.
-
-- **Zeus Missions**    
-`tac_zcoXX_MissionName`
-
-Very similar to Non-Contract missions, except these missions do utilize Zeus. As with Non-Contracts, replace XX with the number of max player slots.
-
-- **Gimmick Missions**    
-`tac_gimXX_MissionName`
-
-These are gimmicky gamemodes, and can be anything from racing to wild west shooting. As with Non-Contracts, replace XX with the number of max player slots.
-
-- **Special Operations**    
-`tac_specXX_MissionName`
-
-These are missions which use the "Special Operations" modpack and will be played on the Special Operations server, replace XX with the number of max player slots.
-
-- **SOG Prarie Fire Missions**    
-`tac_sogXX_MissionName`
-
-These are missions which use the CDLC SOG Prarie Fire and the SOG modpack and will be played on the SOG server, replace XX with the number of max player slots.
-
----
-
 ## **AI Grouping**
 AI Groups over 12 will be extremely ineffective and will not be accepted. Units will not react or follow orders until the group leader iterates through the entire group.
 
@@ -190,6 +144,3 @@ Once your mission is submitted, it is submitted. If you submit another version i
 The review on your mission is not negotiable, if you are told something will not work or is not acceptable then it is final.
 
 Causing multiple issues or frequently submitting incomplete missions will simply end with your missions being extremely low priority or you will be prevented from making any. Reviewing them takes time and it is unfair on the current mission master to expect them to constantly tell you it's not ready.
-
-
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
