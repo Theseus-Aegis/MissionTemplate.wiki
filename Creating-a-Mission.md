@@ -10,6 +10,7 @@ This page will guide you on making missions for Theseus.
 ## **Mission Types and Naming Convention**
 <details>
 <summary><h4>Campaign missions</h4></summary>
+
 - These are typically 2 or more linked missions of any type.  
 
 - Naming Convention: `tac_ca_CampaignNameXX_MissionName`  
@@ -17,39 +18,62 @@ This page will guide you on making missions for Theseus.
 - XX: Mission number, Lobby is `00` with sub contracts being `01a`
 </details>
 <details>
-<summary>Contract Missions</summary>
-    - These are missions which utilise the persistent gear system while playing as Theseus.  
-    - Naming Convention: `tac_co_MissionName`
+<summary><h4>Contract Missions</h4></summary>
+
+- These are missions which utilise the persistent gear system while playing as Theseus.  
+
+- Naming Convention: `tac_co_MissionName`
+
 </details>
 <details>
-<summary>Non-Contract Missions</summary>
-    - These are missions which are not using persistence.  
-    - Naming Convention: `tac_ncoXX_MissionName`  
-    - XX: Player count (Ideally 32 slots)
+<summary><h4>Non-Contract Missions</h4></summary>
+
+- These are missions which are not using persistence.
+
+- Naming Convention: `tac_ncoXX_MissionName`
+
+- XX: Player count (Ideally 32 slots)
+
 </details>
 <details>
-<summary>Zeus Missions</summary>
-    - These are not typical missions which are designed for Zeus to control the flow of the mission.  
-    - Naming Convention: `tac_zcoXX_MissionName`  
-    - XX: Player count (Ideally 32 slots)
+<summary><h4>Zeus Missions</h4></summary>
+
+- These are not typical missions which are designed for Zeus to control the flow of the mission.
+
+- Naming Convention: `tac_zcoXX_MissionName`
+
+- XX: Player count (Ideally 32 slots)
+
 </details>
 <details>
-<summary>Gimmick Missions</summary>
-    - These are fun gamemodes like Laser tag, Duck hunt or Wild west.  
-    - Naming Convention: `tac_gimXX_MissionName`  
-    - XX: Player count
+<summary><h4>Gimmick Missions</h4></summary>
+
+- These are fun gamemodes like Laser tag, Duck hunt or Wild west.
+
+- Naming Convention: `tac_gimXX_MissionName`
+
+- XX: Player count
+
 </details>
 <details>
-<summary>Special Operations</summary>
-    - These are any missions using the Theseus Special Operations modpack  
-    - Naming Convention: `tac_specXX_MissionName`  
-    - XX: Player count
+<summary><h4>Special Operations</h4></summary>
+
+- These are any missions using the Theseus Special Operations modpack
+
+- Naming Convention: `tac_specXX_MissionName`
+
+- XX: Player count
+
 </details>
 <details>
-<summary>SOG Prarie Fire Missions</summary>
-    - Self explanatory really.  
-    - Naming Convention: `tac_sogXX_MissionName`  
-    - XX: Player count
+<summary><h4>SOG Prarie Fire Missions</h4></summary>
+
+- Self explanatory really.
+
+- Naming Convention: `tac_sogXX_MissionName`
+
+- XX: Player count
+
 </details>
 
 ---
