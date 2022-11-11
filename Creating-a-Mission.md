@@ -17,6 +17,7 @@ This page will guide you on making missions for Theseus.
 
 - XX: Mission number, Lobby is `00` with sub contracts being `01a`
 </details>
+
 <details>
 <summary><h4>Contract Missions</h4></summary>
 
@@ -24,6 +25,7 @@ This page will guide you on making missions for Theseus.
 
 - Naming Convention: `tac_co_MissionName`
 </details>
+
 <details>
 <summary><h4>Non-Contract Missions</h4></summary>
 
@@ -32,8 +34,8 @@ This page will guide you on making missions for Theseus.
 - Naming Convention: `tac_ncoXX_MissionName`
 
 - XX: Player count (Ideally 32 slots)
-
 </details>
+
 <details>
 <summary><h4>Zeus Missions</h4></summary>
 
@@ -42,8 +44,8 @@ This page will guide you on making missions for Theseus.
 - Naming Convention: `tac_zcoXX_MissionName`
 
 - XX: Player count (Ideally 32 slots)
-
 </details>
+
 <details>
 <summary><h4>Gimmick Missions</h4></summary>
 
@@ -52,8 +54,8 @@ This page will guide you on making missions for Theseus.
 - Naming Convention: `tac_gimXX_MissionName`
 
 - XX: Player count
-
 </details>
+
 <details>
 <summary><h4>Special Operations</h4></summary>
 
@@ -62,8 +64,8 @@ This page will guide you on making missions for Theseus.
 - Naming Convention: `tac_specXX_MissionName`
 
 - XX: Player count
-
 </details>
+
 <details>
 <summary><h4>SOG Prarie Fire Missions</h4></summary>
 
@@ -72,7 +74,6 @@ This page will guide you on making missions for Theseus.
 - Naming Convention: `tac_sogXX_MissionName`
 
 - XX: Player count
-
 </details>
 
 ---
