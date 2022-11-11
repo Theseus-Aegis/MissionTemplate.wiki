@@ -12,8 +12,6 @@ Here you will find guides on how to set up your mission for Theseus use, general
 What is expected of you and your first mission.
 * [Creating A Mission](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Creating-a-Mission)  
 Details and guidelines on making a contract mission.
-* [Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)  
-Details and guidelines on how to set difficulty in your mission.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
 List of helicopters and their allowed use in Theseus operations and how well they support Advanced Flight Model.
 * [TAC-Resources](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources)    
