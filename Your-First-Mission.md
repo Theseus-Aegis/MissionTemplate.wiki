@@ -42,12 +42,3 @@ For the very first mission it is generally good practice to avoid the following:
 **Water based missions** - Arma does have the ability to provide on and under water missions, But the AI is severely bad at this and it often turns out to be a less than fun experience for most.
 
 **Zeus reliance** - Theseus does not for the most part utilise Zeus, for your first mission you should avoid requiring it at all as it is a curation tool, not a building tool.
-
----
-
-### Submitting for review
-Everything written out in the Wiki must be completed and in a final state. Do not submit the mission until that point and listen to any feedback provided. If a mission fails review it will not pass until you have implemented the changes requested.
-
-Ensure you follow the [Quality Checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) before submitting.
-
-_[Next Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) | [Previous Page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Starting-Out) | [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)_
