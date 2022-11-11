@@ -83,6 +83,11 @@ Contract missions within Theseus utilise the persistence system. These are the c
 
 ---
 
+## **Difficulty Guidelines**
+An in-depth explanation on how to set the difficulty of your mission. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)
+
+---
+
 ## **Functions Library**
 TODO. FOREVER WAITING ON JJ.
 
