@@ -7,7 +7,7 @@ Functions INSIDE a mission file are still accessed via `FUNC(myFunction)` or `TA
 Anything from the functions library are accessed via `MFUNC(reinforcements)` or `TAC_Mission_fnc_reinforcements`
 
 Variable Macros are also:    
-Mission Template: `GVAR(myVar)` or `QGVAR(myVar)`    
+Mission Template: `GVAR(myVar)` (`TAC_Scripts_MyVar`) or `QGVAR(myVar)` (`"TAC_Scripts_MyVar"`)
 Functions Library: `MGVAR(myVar)` or `QMGVAR(myVar)`
 
 ---
