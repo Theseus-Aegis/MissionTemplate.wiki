@@ -2,10 +2,6 @@ This page will explain the usage of the Base Spectator function.
 
 ---
 
-## How it works
-
----
-
 ## Header
 
 ```sqf
