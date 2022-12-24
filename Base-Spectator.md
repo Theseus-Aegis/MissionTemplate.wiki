@@ -2,8 +2,6 @@ This page will explain the usage of the Base Spectator function.
 
 ---
 
-## Header
-
 ```sqf
 /*
  * Author: Jonpas
