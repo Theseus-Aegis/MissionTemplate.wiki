@@ -3,11 +3,11 @@ This page has direct links to all functions currently available in the library f
 ---
 
 ## Macro usage
-Functions INSIDE a mission file are still accessed via `FUNC(myFunction)` or `TAC_Scripts_fnc_myFunction`
+Functions INSIDE a mission file are still accessed via `FUNC(myFunction)` or `TAC_Scripts_fnc_myFunction`    
 Anything from the functions library are accessed via `MFUNC(reinforcements)` or `TAC_Mission_fnc_reinforcements`
 
-Variable Macros are also:
-Mission Template: `GVAR(myVar)` or `QGVAR(myVar)`
+Variable Macros are also:    
+Mission Template: `GVAR(myVar)` or `QGVAR(myVar)`    
 Functions Library: `MGVAR(myVar)` or `QMGVAR(myVar)`
 
 ---
