@@ -88,12 +88,6 @@ An in-depth explanation on how to set the difficulty of your mission. [Found her
 
 ---
 
-## **Functions Library**
-**TODO. FOREVER WAITING ON JJ.**
- - [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)
-
----
-
 ## **Useful Commands**
 A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)
 
