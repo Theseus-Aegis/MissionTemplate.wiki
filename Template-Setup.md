@@ -58,20 +58,6 @@ Paste the files into here.
 
 ---
 
-## **Scripts**
-
-If you are brand new to making missions, the `scripts` folder can be largely ignored for now as it is more "advanced".
-
-For those who are more familiar with the editor and scripting, each file has an example of how it's utilised at the top of each file.
-
-[[/Images/MissionSetup/ScriptExample.png]]
-
-This tells you which file to call it from and the parameters it requires. If you get lost you can always ask on Slack or message a mission maker.
-
-Additional Information for scripts can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/blob/master/scripts/README.md).
-
----
-
 ## **Mission Making Guide**
 
 This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
