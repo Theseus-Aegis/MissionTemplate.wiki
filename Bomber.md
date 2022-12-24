@@ -29,3 +29,24 @@ This page will explain the usage of the Bomber function.
 ---
 
 ## Usage
+This function will actively turn any unit (armed or otherwise) into a suicide bomber. It will add a suicide vest to the unit.
+
+When calling this function the default values are considered fair and optimal. Raising these will probably result in either unfair or strange behaviour.
+
+**Called from initServer.sqf**
+
+Example (Using defaults):
+```sqf
+[My_Unit_Variable_Name] call MFUNC(bomber);
+```
+
+Example (Without defaults):
+```sqf
+[My_Unit_Variable_Name, 5, 50, 50] call MFUNC(bomber);
+```
+
+The parameters are:
+0: The Unit
+1: The Radius (Distance required for detonation)
+2: Activation Distance (Distance between Unit & Player before bomber will actively seek a targett)
+3: Screaming Distance (Distance you should be able to hear the unit screaming at you. Should match above.)
