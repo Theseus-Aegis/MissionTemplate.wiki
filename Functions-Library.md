@@ -18,4 +18,20 @@ Variable Macros are also:
 ---
 
 ## Available Functions:
+* [baseSpectator]()
+* [bomber]()
+* [caves]()
+* [collectIntel]()
+* [connectBatteryToDefusable]()
+* [d30Strike]()
+* [forceShooting]()
+* [hunt]()
+* [monitorUnits]()
+* [mortarStrike]()
+* [reaction]()
 * [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)
+* [respiratorEffects]()
+* [surrender]()
+* [switchAction]()
+* [teleport]()
+* [toggleLights]()
