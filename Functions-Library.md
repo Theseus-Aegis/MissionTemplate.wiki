@@ -22,7 +22,7 @@ Variable Macros are also:
 * [Bomber](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Bomber)
 * [Caves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Caves)
 * [Collect Intel](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Collect-Intel)
-* [Connect Battery To Defusable]()
+* [Connect Battery To Defusable](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Connect-Battery-To-Defusable)
 * [D30 Strike]()
 * [Force Shooting]()
 * [Hunt]()
