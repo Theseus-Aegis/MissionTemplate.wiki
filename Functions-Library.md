@@ -19,7 +19,7 @@ Variable Macros are also:
 
 ## Available Functions:
 * [Base Spectator](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Base-Spectator)
-* [Bomber]()
+* [Bomber](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Bomber)
 * [Caves]()
 * [Collect Intel]()
 * [Connect Battery To Defusable]()
