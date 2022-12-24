@@ -21,7 +21,7 @@ Variable Macros are also:
 * [Base Spectator](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Base-Spectator)
 * [Bomber](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Bomber)
 * [Caves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Caves)
-* [Collect Intel]()
+* [Collect Intel](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Collect-Intel)
 * [Connect Battery To Defusable]()
 * [D30 Strike]()
 * [Force Shooting]()
