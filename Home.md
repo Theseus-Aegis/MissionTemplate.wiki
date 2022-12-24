@@ -14,7 +14,7 @@ What is expected of you and your first mission.
 Details and guidelines on making missions.
 * [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)    
 Details on what is expected for a contract mission.
-* [Functions Library]()    
+* [Functions Library](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Functions-Library)    
 Contains information on all functions and usecases.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
 List of helicopters and their allowed use in Theseus operations and how well they support Advanced Flight Model.
