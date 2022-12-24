@@ -45,8 +45,8 @@ Example (Without defaults):
 [My_Unit_Variable_Name, 5, 50, 50] call MFUNC(bomber);
 ```
 
-The parameters are:
-0: The Unit
-1: The Radius (Distance required for detonation)
-2: Activation Distance (Distance between Unit & Player before bomber will actively seek a targett)
-3: Screaming Distance (Distance you should be able to hear the unit screaming at you. Should match above.)
+The parameters are:    
+* 0: The Unit
+* 1: The Radius (Distance required for detonation)
+* 2: Activation Distance (Distance between Unit & Player before bomber will actively seek a targett)
+* 3: Screaming Distance (Distance you should be able to hear the unit screaming at you. Should match above.)
