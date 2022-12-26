@@ -1,6 +1,6 @@
 # Scripts
 
-Scripts now live in a Mission Function Library in [TAC Mods](https://github.com/Theseus-Aegis/Mods/tree/4b275506d4272f3cecf8710a9641fd36654c9c3e/addons/mission/functions).
+Scripts now live in a Mission [Functions Library](Functions-Library) in [TAC Mods](https://github.com/Theseus-Aegis/Mods/tree/4b275506d4272f3cecf8710a9641fd36654c9c3e/addons/mission/functions).
 
 This page describes how to make changes to those scripts or create your own.
 
