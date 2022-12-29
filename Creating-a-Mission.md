@@ -79,7 +79,7 @@ This page will guide you on making missions for Theseus.
 ---
 
 ## **Basic Information**
-Any mission will require it's basic information which is located inside `script_component.hpp` (Previously located in `Description.ext`)
+Any mission will require it's basic information which is located inside `script_component.hpp` (Previously located in `description.ext`)
 
 ```sqf
 #define MISSION_NAME     MISSION NAME
