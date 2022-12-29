@@ -78,6 +78,29 @@ This page will guide you on making missions for Theseus.
 
 ---
 
+## **Basic Information**
+Any mission will require it's basic information which is located inside `script_component.hpp`
+
+```sqf
+#define MISSION_NAME     MISSION NAME
+#define MISSION_SUMMARY  MISSION SUMMARY
+#define MISSION_AUTHOR   YOUR FULL NAME
+#define MISSION_TYPE     0 // 0: Contract, 1: Non-Contract, 2: Training, 3: Special, 4: PvP, 5: Gimmick
+#define MISSION_SETTINGS 0 // 0: Contract, 1: Non-Contract, 2: SOG
+```
+
+If you were to make a mission named "Test" which is a Non-Contract.
+
+```sqf
+#define MISSION_NAME     Test
+#define MISSION_SUMMARY  This is a test mission
+#define MISSION_AUTHOR   Mike Woods
+#define MISSION_TYPE     1 // 0: Contract, 1: Non-Contract, 2: Training, 3: Special, 4: PvP, 5: Gimmick
+#define MISSION_SETTINGS 1 // 0: Contract, 1: Non-Contract, 2: SOG
+```
+
+---
+
 ## **Contract Missions**
 Contract missions within Theseus utilise the persistence system. These are the core of all operations in Theseus and will be ran on Saturdays. Detailed run down of setup can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)
 
