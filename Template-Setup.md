@@ -58,12 +58,6 @@ Paste the files into here.
 
 ---
 
-## **Mission Making Guide**
-
-This itself is an actual mission you can open in-editor. It has comments, good practices and useful things to know with an example you can view for yourself. Simply copy the folder "Theseus_Mission_Making_Guide.VR" to your `MPMissions` folder and open it via the Editor.
-
----
-
 ## **Binarizing and Layering**
 
 The game automatically binarizes the `mission.sqm` file upon saving. This **shall** be disabled, as removing mods from the modpack could result in you being unable to load your mission without redownloading and enabling the removed mods. Additionally it allows quick fixes to be made without opening the Editor.
