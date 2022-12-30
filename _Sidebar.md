@@ -1,6 +1,6 @@
 **Pages**
 
-- [Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)
+- **[Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)**
 - [[Your First Mission]]
 - [[Creating A Mission]]
     - [[Difficulty Guidelines]]
