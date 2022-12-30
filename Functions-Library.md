@@ -38,7 +38,7 @@ Variable Macros are also:
 
 ---
 
-## Custom Script
+## Custom Scripts
 
 This section describes how to make changes to the existing library scripts or create your own specific to your mission. General scripts useful to more missions should be added to the Functions Library at least eventually, while scripts specific to the mission should live in the mission itself.
 
