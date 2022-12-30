@@ -41,7 +41,7 @@ Copy every file and folder from inside here into your `MPMissions` > `YourMissio
 ---
 
 ## **Compositions**
-The first folder inside the template is "compositions" these make placing Theseus based assets easy to achieve. There are 2 sub-folders which are named
+The first folder inside the template is "compositions", these make placing Theseus based assets easy to achieve. There are 2 sub-folders which are named
 - `contract` (Contract Compositions)
 - `extra` (Extra Compositions)
 - `sog` (S.O.G CDLC Compositions)
