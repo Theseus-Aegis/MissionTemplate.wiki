@@ -34,7 +34,7 @@ This page will explain the usage of the Switch Action function.
 ---
 
 ## Usage
-This function is designed for the X(Classname) object. It will increase/decrease levels on the object and switch light colours.
+This function is designed for the "Transfer Switch" (`Land_TransferSwitch_01_F`) object. It will increase/decrease levels on the object and switch light colours.
 
 Switch can be checked via `My_Switch getVariable ["TAC_Switched", false];` for usage elsewhere.
 
