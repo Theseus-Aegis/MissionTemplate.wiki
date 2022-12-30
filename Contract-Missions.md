@@ -19,7 +19,7 @@ As always, if you need assistance with anything ranging from scripting, general 
 
 ## Making the Briefing
 While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `fn_briefing.sqf` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
-The `fn_briefing.sqf` file is located under the `functions` folder in the root directory of your mission.  
+The `fnc_briefing.sqf` file is located under the `functions` folder in the root directory of your mission.  
 Edit this file with a text editor of your choice, for example Notepad++. Inside the file, edit each section with the proper information.  
 - **Situation**  
 Describe the overall situation of the mission, and include details of friendly and enemy forces.  
