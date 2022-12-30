@@ -31,7 +31,7 @@ This page will explain the usage of the Force Shooting function.
 ---
 
 ## Usage
-This function is designed for **INFANTRY ONLY.** usage on vehicles is not supported.
+This function is designed for **INFANTRY ONLY.** Usage on vehicles is not supported.
 
 It will force a unit to target an object of your choosing and fire at it in your selected firemode, time between shots can also be specified along with the amount of time the "firing" will go on for.
 
