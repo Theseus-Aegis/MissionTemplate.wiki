@@ -62,7 +62,11 @@ if (isServer) then {
 };
 ```
 
-**Staggered unhiding**
+**Staggered unhiding**    
+Note: the 10/20 in the waitAndExecute function is done in seconds, and the delay is from when the trigger is activated, not the last thing that ran.
+
+While activating 1 or 2 groups will not be noticeable the more you activate at once the more noticeable it will become. i.e 5 groups of 10 men at once is noticeable. 2 groups is not. In this case the example below should **always** be used.
+
 ```sqf
 if (isServer) then {
     {
