@@ -57,7 +57,7 @@ If any of the boxes have failed this must be corrected before the mission is sub
 
 ## **Briefing**
 
-The briefing must be filled out fully before the mission is submitted. To do this navigate into `functions\fn_briefing.sqf`
+The briefing must be filled out fully before the mission is submitted. To do this navigate into `functions\fnc_briefing.sqf`
 
 Here you will find the `Intelligence`, `Equipment`, `Objectives` & `Situation` sections.
 
@@ -88,7 +88,7 @@ If specific slots require a specific DLC simply add it to the role description: 
 
 ### **Limited-Slot Non-Contracts**
 
-If your mission is designed based around a small team and **the current mission master has allowed it**, you must navigate to `admin\Description.ext`
+If your mission is designed based around a small team and **the current mission master has allowed it**, you must navigate to `description.ext`
 
 In here you will find the following lines
 ```sqf
