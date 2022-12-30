@@ -79,7 +79,7 @@ This page will guide you on making missions for Theseus.
 ---
 
 ## **Basic Information**
-Any mission will require it's basic information which is located inside `script_component.hpp` (Previously located in `description.ext`)
+Any mission will require it's basic information which is located inside `script_component.hpp` (Previously located in `description.ext` before v4.0.0)
 
 ```sqf
 #define MISSION_NAME     MISSION NAME
@@ -98,6 +98,8 @@ If you were to make a mission named "Test" which is a Non-Contract.
 #define MISSION_TYPE     1 // 0: Contract, 1: Non-Contract, 2: Training, 3: Special, 4: PvP, 5: Gimmick
 #define MISSION_SETTINGS 1 // 0: Contract, 1: Non-Contract, 2: SOG
 ```
+
+Note: Available Types and Settings might change, always reference the values in the comment.
 
 ---
 
