@@ -90,7 +90,7 @@ if (isServer) then {
 };
 ```
 
-**Hunting**
+**Hunting**    
 This codeblock will "look" for players within a 1000m radius and hunt the nearest ones.
 ```sqf
 if (isServer) then {
