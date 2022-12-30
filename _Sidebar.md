@@ -7,7 +7,7 @@
     - [[Template Setup]]
 - **[[Contract Missions]]**
 <details>
-- <summary>**[[Functions Library]]**</summary>
+- **<summary>[[Functions Library]]</summary>**
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Caves]]
