@@ -1,12 +1,12 @@
 **Pages**
 
 - **[Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)**
-- [[Your First Mission]]
-- [[Creating A Mission]]
+- **[[Your First Mission]]**
+- **[[Creating A Mission]]**
     - [[Difficulty Guidelines]]
     - [[Template Setup]]
-- [[Contract Missions]]
-- [[Functions Library]]
+- **[[Contract Missions]]**
+- **[[Functions Library]]**
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Caves]]
@@ -24,7 +24,7 @@
     - [[Switch Action]]
     - [[Teleport]]
     - [[Toggle Lights]]
-- [[Helicopters]]
-- [[TAC Resources]]
-- [[Quality Checklist]]
-- [[Useful Commands]]
+- **[[Helicopters]]**
+- **[[TAC Resources]]**
+- **[[Quality Checklist]]**
+- **[[Useful Commands]]**
