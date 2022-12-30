@@ -3,7 +3,7 @@ This page will guide you on making missions for Theseus.
 ---
 
 ## **Template Setup**
-[This page](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Template-Setup) will explain how to utilise the template and follow the format correctly.
+[Template Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Template-Setup) will explain how to utilise the template and follow the format correctly.
 
 ---
 
@@ -104,17 +104,17 @@ Note: Available Types and Settings might change, always reference the values in 
 ---
 
 ## **Contract Missions**
-Contract missions within Theseus utilise the persistence system. These are the core of all operations in Theseus and will be ran on Saturdays. Detailed run down of setup can be found [here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)
+Contract missions within Theseus utilise the persistence system. These are the core of all operations in Theseus and will be ran on Saturdays. Detailed run down of setup can be found on the [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions) page.
 
 ---
 
 ## **Difficulty Guidelines**
-An in-depth explanation on how to set the difficulty of your mission. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)
+[Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines), An in-depth explanation on how to set the difficulty of your mission.
 
 ---
 
 ## **Useful Commands**
-A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly. [Found here](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)
+[Useful Commands](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands), A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly.
 
 ---
 
