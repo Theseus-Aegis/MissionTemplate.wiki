@@ -9,7 +9,7 @@ Mission reviews will be checking for the following:
 - Autotest is successful
 - AI Grouping
 - Briefing is complete with no errors
-- Description.ext is filled out correctly
+- description.ext is filled out correctly
 - Difficulty is acceptable
 - Naming convention was followed
 - Slot order is correct
