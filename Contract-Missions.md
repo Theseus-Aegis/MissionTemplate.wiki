@@ -18,8 +18,8 @@ As always, if you need assistance with anything ranging from scripting, general 
 ---
 
 ## Making the Briefing
-While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `fnc_briefing.sqf` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
-The `fnc_briefing.sqf` file is located under the `functions` folder in the root directory of your mission.  
+While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `briefing` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
+The `briefing` file is located under the `functions` folder in the root directory of your mission.  
 Edit this file with a text editor of your choice, for example Notepad++. Inside the file, edit each section with the proper information.  
 - **Situation**  
 Describe the overall situation of the mission, and include details of friendly and enemy forces.  
@@ -29,7 +29,7 @@ If there's no access to certain assets, then leave the assets at `N/A`.
 - **Objectives**  
 Give a short rundown of the objectives Theseus has been tasked with, and fill out the primary and secondary objectives in short bullet form. `Primary Objectives` are for any objectives that are deemed as a requirement for mission completion, while `Secondary Objectives` are for additional tasks that, while not crucial for mission completion, should still be completed if the opportunity presents itself.  
 
-At the top of the `fn_briefing.sqf` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.  
+At the top of the `briefing` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.  
 
 ---
 
@@ -40,7 +40,7 @@ Generally things like the base marker for where Theseus spawns is fine, however 
 
 Grid references should be self explanatory, simply write down the 6-digit grid of a location, eg. an objective. If you need something to be more exact, then use an 8-digit grid instead.
 
-For marker links, in the editor, under `System` you can place an `Empty` marker. These markers are not visible in-game. Give this marker a variable name, for example `task_01`. Then in the `fn_briefing.sqf` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then in-game, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.
+For marker links, in the editor, under `System` you can place an `Empty` marker. These markers are not visible in-game. Give this marker a variable name, for example `task_01`. Then in the `briefing` file, you can add the following: `<marker name = 'task_01'>Click me</marker>`. Then in-game, in the briefing "Click me" will be a yellow text that when clicked will move the camera to the position of the marker. You can use this method for marking things such as objectives.
 
 In general for markers, it can be summarized that anything inside the AO that could "obstruct" mission planning markers (such as putting big markers on top of the objective saying "OBJECTIVE HERE") should be avoided.
 
