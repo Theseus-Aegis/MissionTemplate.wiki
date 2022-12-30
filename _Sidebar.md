@@ -6,7 +6,8 @@
     - [[Difficulty Guidelines]]
     - [[Template Setup]]
 - **[[Contract Missions]]**
-- **[[Functions Library]]**
+<details>
+- <summary>**[[Functions Library]]**</summary>
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Caves]]
@@ -24,6 +25,7 @@
     - [[Switch Action]]
     - [[Teleport]]
     - [[Toggle Lights]]
+</details>
 - **[[Helicopters]]**
 - **[[TAC Resources]]**
 - **[[Quality Checklist]]**
