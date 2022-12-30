@@ -1,6 +1,5 @@
 This page goes into details on how to make a Contract mission for Theseus.  
-First, make sure you've read and understood the [Starting Out](Starting-Out) wiki page before continuing.  
-If you have any questions, feel free to ask in the `#mission-making` channel on Slack.  
+If you have any questions, feel free to ask in the `#mission-making` channel on Discord.  
 
 ---
 
