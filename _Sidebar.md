@@ -7,7 +7,7 @@
     - [[Template-Setup]]
 - [[Contract-Missions]]
 - [[Functions-Library]]
-    - [[Base-Spectator]]
+    - [[Base Spectator]]
     - [[Bomber]]
     - [[Caves]]
     - [[Collect-Intel]]
