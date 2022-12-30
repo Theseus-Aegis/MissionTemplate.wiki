@@ -42,7 +42,7 @@ It will force a unit to target an object of your choosing and fire at it in your
 [My_Unit, My_Target] call TAC_Mission_fnc_forceShooting;
 ```
 
-**Example without defaults**
+**Example without defaults:**
 ```sqf
 [My_Unit, My_Target, 1, 10, 0.4] call MFUNC(forceShooting);
 ```
