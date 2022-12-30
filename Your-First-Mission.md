@@ -18,7 +18,7 @@ Some key points to ensure that your mission maintains the Theseus standard.
 
 **Gearing** - When setting gear for players, it is probably easier to utilise the ACE Arsenal. While forcibly setting gear on the player slots is another option, you really need to know what each player needs and has for this to work out perfectly.
 
-**Objective** - The objective should be exactly where you say it is, either by a clickable marker (explained in `fn_briefing.sqf`) or a map marker which is available via the AO image on the website. These should be removed before the mission is played with the exception of the Theseus HQ.
+**Objective** - The objective should be exactly where you say it is, either by a clickable marker (explained in `fnc_briefing.sqf`) or a map marker which is available via the AO image on the website. These should be removed before the mission is played with the exception of the Theseus HQ.
 
 **Testing** - When testing your mission, ALWAYS test in multiplayer, not singleplayer. (Click Play on the top bar > "Play in Multiplayer (MP)")
 
