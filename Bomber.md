@@ -48,5 +48,5 @@ Example (Without defaults):
 The parameters are:    
 * 0: The Unit
 * 1: The Radius (Distance required for detonation)
-* 2: Activation Distance (Distance between Unit & Player before bomber will actively seek a targett)
+* 2: Activation Distance (Distance between Unit & Player before bomber will actively seek a target)
 * 3: Screaming Distance (Distance you should be able to hear the unit screaming at you. Should match above.)
