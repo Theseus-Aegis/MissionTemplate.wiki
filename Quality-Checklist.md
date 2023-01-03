@@ -9,7 +9,7 @@ Mission reviews will be checking for the following:
 - Autotest is successful
 - AI Grouping
 - Briefing is complete with no errors
-- description.ext is filled out correctly
+- `script_component.hpp` is filled out correctly
 - Difficulty is acceptable
 - Naming convention was followed
 - Slot order is correct
@@ -17,9 +17,9 @@ Mission reviews will be checking for the following:
 
 Additionally things like the following will also be checked.
 
-- init.sqf
-- initPlayerLocal.sqf
-- initServer.sqf
+- `init.sqf`
+- `initPlayerLocal.sqf`
+- `initServer.sqf`
 - Any custom functions added
 
 Your review is not negotiable, if a change is suggested you are expected to change it yourself and learn from it. Nobody will do it for you. With the review process taking place on Github any changes made after a review can be seen in detail. Large changes will need to be reviewed again and if the changes are close to the date it will be ran, it may not be reviewed again and updated on the server.
