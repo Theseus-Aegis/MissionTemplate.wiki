@@ -31,6 +31,8 @@ This function will give the AI a chance for surrendering when being suppressed. 
 
 The recommended value for regular AI would be around 1-5%.
 
+Additionally you can add a distance check from the person suppressing (defaulted at 400m) and a chance of a unit to Rally and get back into the fight. (defaulted at 0) it will use a random time, minimum of 10 seconds and a maximum of 2 minutes.
+
 **Call from `init.sqf`**
 
 **Example:**
