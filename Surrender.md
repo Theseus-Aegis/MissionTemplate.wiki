@@ -12,7 +12,9 @@ This page will explain the usage of the Surrender function.
  *
  * Arguments:
  * 0: Group <GROUP>
- * 1: Chance <NUMBER> (default: 10)
+ * 1: Chance <NUMBER> (default: 5)
+ * 2: Distance <NUMBER> (default: 400)
+ * 3: Rally Chance <NUMBER> (default: 0)
  *
  * Return Value:
  * None
@@ -36,9 +38,17 @@ The recommended value for regular AI would be around 1-5%.
 [My_Group, 1] call MFUNC(surrender);
 ```
 
-**Extended Example:**
+**Extended Examples:**
 ```sqf
 {
     [_x, 1] call MFUNC(surrender);
 } forEach [My_Group_One, My_Group_Two, My_Group_Three];
+```
+
+Extra Parameters
+```sqf
+private _indepGroups = allGroups select {side _x isEqualTo resistance};
+{
+    [_x, 5, 300, 60] call MFUNC(surrender);
+} forEach _indepGroups;
 ```
