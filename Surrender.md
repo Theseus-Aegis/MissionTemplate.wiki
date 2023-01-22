@@ -49,6 +49,7 @@ Additionally you can add a distance check from the person suppressing (defaulted
 
 Extra Parameters
 ```sqf
+// Sides are: west, east, resistance & civilian
 private _indepGroups = allGroups select {side _x isEqualTo resistance};
 {
     [_x, 5, 300, 60] call MFUNC(surrender);
