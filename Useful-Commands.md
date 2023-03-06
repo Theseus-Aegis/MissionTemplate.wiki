@@ -82,46 +82,6 @@ The [wiki](https://community.bistudio.com/wiki/limitSpeed) has examples of using
 
 ---
 
-### Reaction Event Handlers
-Sometimes AI feels a bit sluggish or useless with reacting to contact. Patrols just continue their route while being engaged or they'll just stand there and take it. (The code blocks can be thrown into `init.sqf`)
-
-**For Patrols:**    
-```sqf
-{
-    private _leader = leader _x;
-    _leader addEventHandler ["Suppressed", {
-        params ["_unit", "", "_shooter"];
-
-        _unit removeEventHandler [_thisEvent, _thisEventHandler];
-
-        private _unitGroup = units (group _unit);
-        private _enemyPos = getPos _shooter;
-        _unitGroup doMove _enemyPos;
-    }];
-} forEach [My_Group_One, My_Group_Two];
-```
-
-This will have a patrol unit that gets engaged stop using it's waypoints and directly move and engage the players firing at them.
-
-**For Static Units:**
-```sqf
-{
-    {
-        _x addEventHandler ["Suppressed", {
-            params ["_unit", "", "_shooter"];
-
-            _unit removeEventHandler [_thisEvent, _thisEventHandler];
-
-            private _unitGroup = group _unit;
-            _unitGroup reveal [_shooter, 1.5];
-        }];
-    } forEach (units _x);
-} forEach [My_Group_One, My_Group_Two];
-```
-This will have units being suppressed or fired at gain immediate knowledge of the players position who are engaging and will start returning fire much earlier.
-
----
-
 ## CBA Functions
 This section is for utilising CBA functions.
 
