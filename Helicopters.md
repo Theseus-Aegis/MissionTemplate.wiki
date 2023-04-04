@@ -24,8 +24,8 @@ Helicopter <sup>Mod</sup> | AFM | Ropes | Notes
 :helicopter: [H-6M](a "*MELB*H6M*") <sup>MELB/Services</sup> | :heavy_check_mark: | 0 | :copyright: Theseus variant
 :helicopter: [MH-6M](a "*MELB*MH6M*") <sup>MELB/Services</sup> | :heavy_check_mark: | 2 | :copyright: Theseus variant
 :helicopter: [MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "CUP*UH60*") <sup>CUP</sup> | :heavy_check_mark: | 1/2 (FRIES)
+:helicopter: [AW159 Wildcat](a "I_Heli_light_03*F / *Wildcat*Theseus*") <sup>Vanilla/Services</sup> | :heavy_check_mark: | 2 (FRIES) | :copyright: Theseus variant
 AW101 Merlin <sup>Vanilla</sup> | :heavy_check_mark: | 2
-[AW159 Wildcat](a "I_Heli_light_03*F / *Wildcat*Theseus*") <sup>Vanilla/Services</sup> | :heavy_check_mark: | 2 (FRIES) | :copyright: Theseus variant
 CH-47I Chinook <sup>Vanilla</sup> | :heavy_check_mark: | 2
 Ka-60 Kasatka <sup>Vanilla</sup> | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird <sup>Vanilla</sup> | :heavy_check_mark: | 0 | **Prefer** <sup>MELB</sup>
