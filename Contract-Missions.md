@@ -69,6 +69,8 @@ For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M varian
 
 For larger transports, we usually prefer the UH-60M Blackhawks, which can be found under the `United States Army` faction for BLUFOR.
 
+For medium transport or utility, we usually prefer the AW159 Wildcat, which can be found under the `Theseus Inc.` faction as well.
+
 _Note: There is a composition with the most commonly used helicopters._
 
 However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types, but also do not mix different versions (eg. CUP UH-60 and Vanilla UH-80) as their flight models and quality are different!
