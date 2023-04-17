@@ -10,7 +10,7 @@ To open any files with the following extensions:
 - `.sqf`
 - `.sqm`
 
-Regular Notepad can work, but it is not recommended. There are multiple alternatives and two of the most common are [Notepad++](https://notepad-plus-plus.org/downloads/) or [Visual Studio Code](https://code.visualstudio.com/) if you're feeling adventurous.
+Regular Notepad shall not be used! There are multiple alternatives and two of the most common are [Visual Studio Code](https://code.visualstudio.com/) (with [SQF](https://marketplace.visualstudio.com/items?itemName=Armitxes.sqf) extension) and [Notepad++](https://notepad-plus-plus.org/downloads/) (older and slimmer).
 
 These can help by utilising Syntax highlighting and code formatting features.
 
