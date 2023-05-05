@@ -22,6 +22,7 @@ This page will explain the usage of the Reinforcement Waves function.
 ```
 
 ## Usage
+This function takes an array of groups and a time between unhiding as reinforcements so if you select 60, every 60 seconds the groups will unhide in the order placed in the array.
 
 Example:
 ```sqf
