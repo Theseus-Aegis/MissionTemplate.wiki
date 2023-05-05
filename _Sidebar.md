@@ -19,6 +19,7 @@
     - [[Mortar Strike]]
     - [[Reaction]]
     - [[Reinforcements]]
+    - [[Reinforcement Waves]]
     - [[Respirator Effects]]
     - [[Surrender]]
     - [[Switch Action]]
