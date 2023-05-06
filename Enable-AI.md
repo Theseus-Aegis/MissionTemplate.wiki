@@ -29,7 +29,7 @@ The disable AI function allows you to easily enable certain [types](https://comm
 
 Example:
 ```sqf
-[[My_Group_One, My_Group_Two], "PATH"] call TAC_Mission_fnc_enabbleAI;
+[[My_Group_One, My_Group_Two], "PATH"] call TAC_Mission_fnc_enableAI;
 ```
 
 This should be called globally from trigger or via `init.sqf`
