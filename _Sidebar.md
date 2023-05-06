@@ -13,6 +13,7 @@
     - [[Collect Intel]]
     - [[Connect Battery To Defusable]]
     - [[D30 Strike]]
+    - [[Dialogue]]
     - [[Disable AI]]
     - [[Enable AI]]
     - [[Force Shooting]]
