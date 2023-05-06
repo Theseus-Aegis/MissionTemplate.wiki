@@ -25,7 +25,7 @@ This page will explain the usage of the Disable AI function.
 ```
 
 ## Usage
-The disable AI function allows you to easily enable certain parts of group AI behaviour via the function instead of using the forEach loops.
+The disable AI function allows you to easily enable certain [types](https://community.bistudio.com/wiki/disableAI) of group AI behaviour via the function instead of using the forEach loops.
 
 Example:
 ```sqf
