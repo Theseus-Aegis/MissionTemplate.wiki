@@ -98,6 +98,6 @@ if (isServer) then {
 This codeblock will "look" for players within a 1000m radius and hunt the nearest ones.
 ```sqf
 if (isServer) then {
-    [Example_Group_1, false, 100, true, 2000 call TAC_Mission_fnc_reinforcements;
+    [Example_Group_1, false, 100, true, 2000] call TAC_Mission_fnc_reinforcements;
 };
 ```
