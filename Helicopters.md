@@ -43,5 +43,5 @@ MH-47E <sup>CUP</sup> | :heavy_minus_sign: | 2 | No internal sounds
 SA-330 Puma HC(1/2) <sup>CUP</sup> | :heavy_minus_sign: | 2
 CH-53E <sup>CUP</sup> | :boom: | 2
 
-- _Last updated: 2022-10-07_
+- _Last updated: 2023-04-04_
 - _`*` indicates any character or nothing._
