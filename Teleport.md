@@ -15,6 +15,7 @@ This page will explain the usage of the Teleport function.
  * 1: Teleport target object <OBJECT>
  * 2: Teleport target display name <STRING>
  * 3: Condition <CODE> (default: {true})
+ * 4: Icon Path <STRING> (default: "")
  *
  * Return Value:
  * None
