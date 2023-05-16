@@ -15,6 +15,7 @@
     - [[D30 Strike]]
     - [[Dialogue]]
     - [[Disable AI]]
+    - [[Earthquake]]
     - [[Enable AI]]
     - [[Force Shooting]]
     - [[Ground Fog]]
