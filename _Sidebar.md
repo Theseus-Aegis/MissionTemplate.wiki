@@ -12,6 +12,7 @@
     - [[Caves]]
     - [[Collect Intel]]
     - [[Connect Battery To Defusable]]
+    - [[Contamination Gas]]
     - [[D30 Strike]]
     - [[Dialogue]]
     - [[Disable AI]]
