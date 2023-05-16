@@ -33,6 +33,8 @@ This function adds an ACE Action to an object, allowing you to teleport to a spe
 
 This function works well using invisible helipads. One as a helper object on a door. Another as the actual position to move to.
 
+Teleports can also be blocked by toggling a variable or inputting code that returns a bool. In the example below for this the first example uses a check for a unit to be alive, the other is checking if an object is not alive. (This can be changed by picking it up)
+
 Note: This function is considered "one-way" so if you want a return teleport the other side must have a setup there too.
 
 **Call from `initPlayerLocal.sqf`**
@@ -41,4 +43,10 @@ Note: This function is considered "one-way" so if you want a return teleport the
 ```sqf
 [Action_Object_1, Position_Object_2, "Climb to Roof"] call MFUNC(teleport);
 [Action_Object_2, Position_Object_1, "Go back to Ground"] call MFUNC(teleport);
+```
+
+**Condition Example:**
+```sqf
+[Action_Object_1, Position_Object_2, "Climb to Roof", {alive My_Unit}] call MFUNC(teleport);
+[Action_Object_2, Position_Object_1, "Go back to Ground", {!alive KeyToPickup}] call MFUNC(teleport);
 ```
