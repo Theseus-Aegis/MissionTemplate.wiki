@@ -34,6 +34,8 @@ This function takes an array of markers which are dangerous zones, only within t
 
 This function deals Burn damage to the Head/Torso.
 
+If you wanted a visual area for these zones it works well with the contamination gas function.
+
 **Call from `initPlayerLocal.sqf`**
 
 **Example:**
