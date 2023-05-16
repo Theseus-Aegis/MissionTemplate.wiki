@@ -18,23 +18,7 @@ Variable Macros are also:
 ---
 
 ## Available Functions
-* [Base Spectator](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Base-Spectator)
-* [Bomber](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Bomber)
-* [Caves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Caves)
-* [Collect Intel](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Collect-Intel)
-* [Connect Battery To Defusable](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Connect-Battery-To-Defusable)
-* [D30 Strike](https://github.com/Theseus-Aegis/MissionTemplate/wiki/D30-Strike)
-* [Force Shooting](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Force-shooting)
-* [Hunt](https://github.com/Theseus-Aegis/MissionTemplate/wiki/hunt)
-* [Monitor Units](https://github.com/Theseus-Aegis/MissionTemplate/wiki/monitor-units)
-* [Mortar Strike](https://github.com/Theseus-Aegis/MissionTemplate/wiki/mortar-strike)
-* [Reaction](https://github.com/Theseus-Aegis/MissionTemplate/wiki/reaction)
-* [Reinforcements](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcements)
-* [Respirator Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/respirator-effects)
-* [Surrender](https://github.com/Theseus-Aegis/MissionTemplate/wiki/surrender)
-* [Switch Action](https://github.com/Theseus-Aegis/MissionTemplate/wiki/switch-action)
-* [Teleport](https://github.com/Theseus-Aegis/MissionTemplate/wiki/teleport)
-* [Toggle Lights](https://github.com/Theseus-Aegis/MissionTemplate/wiki/toggle-lights)
+Full list is available on the sidebar.
 
 ---
 
