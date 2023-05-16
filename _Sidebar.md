@@ -17,6 +17,7 @@
     - [[Disable AI]]
     - [[Enable AI]]
     - [[Force Shooting]]
+    - [[Ground Fog]]
     - [[Hunt]]
     - [[Monitor Units]]
     - [[Mortar Strike]]
