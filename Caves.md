@@ -1,4 +1,4 @@
-# This function no longer works as it should. Pending rewrite.
+# This function no longer works as it should do NOT use it. Pending rewrite.
 
 
 This page will explain the usage of the Caves function.
