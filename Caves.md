@@ -1,3 +1,6 @@
+# This function no longer works as it should. Pending rewrite.
+
+
 This page will explain the usage of the Caves function.
 
 
