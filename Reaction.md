@@ -45,7 +45,5 @@ This function will make AI more reactive to fire. It has 3 modes "Static", "Patr
 
 **Extended Example:**
 ```sqf
-{
-    ["All", [_x]] call MFUNC(reaction);
-} forEach [My_Group_One, My_Group_Two, My_Group_Three];
+["All", [My_Group_One, My_Group_Two, My_Group_Three]] call MFUNC(reaction);
 ```
