@@ -17,6 +17,19 @@ Variable Macros are also:
 
 ---
 
+## Available Variables
+List of variables available for use.
+
+`GVAR(timeUntilStart)`: Will be available after `initServer` has run and will determine the seconds remaining until 14:00z
+
+Example:
+```sqf
+[{
+    // Code to run 1 hour after mission start
+}, [], (GVAR(timeUntilStart) + 3600)] call CBA_fnc_waitAndExecute;
+
+---
+
 ## Available Functions
 Full list is available on the sidebar.
 
