@@ -21,13 +21,13 @@ Variable Macros are also:
 List of variables available for use.
 
 `GVAR(timeUntilStart)`  
-Will be available after `initServer` has run and will determine the seconds remaining until 14:00z (Note: This does not change at any point. It will always remain the same number)
+Will be available after `initServer` has run and will determine the seconds remaining until 14:00 Zulu. _(Note: This does not get updated, if you use it later in the mission, you must take into account the time since start as well.)_
 
 Example:
 ```sqf
 [{
     // Code to run 1 hour after mission start
-}, [], (GVAR(timeUntilStart) + 3600)] call CBA_fnc_waitAndExecute;
+}, [], GVAR(timeUntilStart) + 3600] call CBA_fnc_waitAndExecute;
 ```
 
 ---
