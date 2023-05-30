@@ -21,7 +21,7 @@ Variable Macros are also:
 List of variables available for use.
 
 `GVAR(timeUntilStart)`  
-Will be available after `initServer` has run and will determine the seconds remaining until 14:00z
+Will be available after `initServer` has run and will determine the seconds remaining until 14:00z (Note: This does not change at any point. It will always remain the same number)
 
 Example:
 ```sqf
