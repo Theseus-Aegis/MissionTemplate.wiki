@@ -27,6 +27,7 @@ Example:
 [{
     // Code to run 1 hour after mission start
 }, [], (GVAR(timeUntilStart) + 3600)] call CBA_fnc_waitAndExecute;
+```
 
 ---
 
