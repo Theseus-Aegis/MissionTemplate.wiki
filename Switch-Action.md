@@ -46,13 +46,13 @@ The function also supports disabling the toggle with CODE. This can also be simp
 
 **Call from `init.sqf`**
 
-**Example 1:**
+**Example 1:**    
 ```sqf
 [My_Switch, 1, [0.5, 0.7]] call MFUNC(switchAction);
 ```
 
-**Example 2:**
-This example covers disabling the ACE action after the switch, it starts as OFF, once the switch has been flicked the code returns true and the action disappears.    
+**Example 2:**    
+This example covers disabling the ACE action after the switch, it starts as OFF, once the switch has been flicked the code returns true and the action disappears.
 ```sqf
 [My_Switch, 0, [1, 1], {!(My_Switch getVariable [QMGVAR(switchState)])}] call MFUNC(switchAction);
 ```
