@@ -39,7 +39,7 @@ This function is designed for the "Transfer Switch" (`Land_TransferSwitch_01_F`)
 
 For checking if the switch has been toggled use:
 
-`My_Switch getVariable [QMGVAR(switchState)]` For checking if switch is ON.
+`My_Switch getVariable [QMGVAR(switchState)]` For checking if switch is ON.    
 `!(My_Switch getVariable [QMGVAR(switchState)])` for checking if the switch is OFF.
 
 The function also supports disabling the toggle with CODE. This can also be simply checking if the switch is not in the desired state. (See Example 2)
