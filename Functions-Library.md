@@ -21,7 +21,7 @@ Variable Macros are also:
 List of variables available for use.
 
 `GVAR(timeUntilStart)`  
-Will be available after `initServer` has run and will determine the seconds remaining until 14:00 Zulu. If testing a mission do not use the variable until you're satisfied with results.
+Will be available after `initServer` has run and will determine the seconds remaining until 14:00 Zulu. If testing a mission do not use the variable until you're satisfied with results.    
 _(Note: This does not get updated, if you use it later in the mission, you must take into account the time since start as well.)_
 
 Example:
