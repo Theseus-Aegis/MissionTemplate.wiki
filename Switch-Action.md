@@ -52,7 +52,7 @@ The function also supports disabling the toggle with CODE. This can also be simp
 ```
 
 **Example 2:**
-This example covers disabling the ACE action after the switch, it starts as OFF, once the switch has been flicked the code returns true and the action disappears.
+This example covers disabling the ACE action after the switch, it starts as OFF, once the switch has been flicked the code returns true and the action disappears.    
 ```sqf
 [My_Switch, 0, [1, 1], {!(My_Switch getVariable [QMGVAR(switchState)])}] call MFUNC(switchAction);
 ```
