@@ -33,6 +33,8 @@ This function will actively turn any unit (armed or otherwise) into a suicide bo
 
 When calling this function the default values are considered fair and optimal. Deviating from these will probably result in either unfair or strange behaviour.
 
+Bombers that are killed will explode immediately, ones knocked unconscious will be killed by the function itself and will explode at a random point in the next 5 minutes.
+
 **Called from initServer.sqf**
 
 Example (Using defaults):
