@@ -7,7 +7,7 @@ This page will explain the usage of the Dialogue function. Note; this does not i
  * Author: Mike
  * On-screen text mimicking speech.
  *
- * Call only on locally on one machine.
+ * Call only locally on one machine.
  *
  * Arguments:
  * 0: Person Speaking <STRING>
