@@ -36,6 +36,12 @@ This function deals Burn damage to the Head/Torso.
 
 If you wanted a visual area for these zones it works well with the [Contamination Gas](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contamination-Gas) function.
 
+The selection of masks can be changed mid-mission or beforehand in `initPlayerLocal.sqf`
+```sqf
+MGVAR(respiratorMasks) = ["g_airpurifyingrespirator_01_f"];
+```
+This would overwrite the old list and only allow one type of mask to work. Any facewear can be used as a mask and the list can be updated at any point during the mission.
+
 **Call from `initPlayerLocal.sqf`**
 
 **Example:**
