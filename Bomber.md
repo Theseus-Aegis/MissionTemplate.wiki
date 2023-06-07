@@ -13,9 +13,9 @@ This page will explain the usage of the Bomber function.
  *
  * Arguments:
  * 0: Suicide Bomber <OBJECT>
- * 1: Radius <NUMBER> (default: 10)
+ * 1: Detonation Radius <NUMBER> (default: 10)
  * 2: Activation Distance <NUMBER> (default: 100)
- * 3: Screaming Distance <NUMBER> (default: 100) (Should match activation distance)
+ * 3: Screaming Distance <NUMBER> (default: 100) (should match activation distance)
  *
  * Return Value:
  * None
@@ -31,7 +31,7 @@ This page will explain the usage of the Bomber function.
 ## Usage
 This function will actively turn any unit (armed or otherwise) into a suicide bomber. It will add a suicide vest to the unit.
 
-When calling this function the default values are considered fair and optimal. Raising these will probably result in either unfair or strange behaviour.
+When calling this function the default values are considered fair and optimal. Deviating from these will probably result in either unfair or strange behaviour.
 
 **Called from initServer.sqf**
 
@@ -47,6 +47,6 @@ Example (Without defaults):
 
 The parameters are:    
 * 0: The Unit
-* 1: The Radius (Distance required for detonation)
+* 1: Detonation Radius (Distance required for detonation)
 * 2: Activation Distance (Distance between Unit & Player before bomber will actively seek a target)
 * 3: Screaming Distance (Distance you should be able to hear the unit screaming at you. Should match above.)
