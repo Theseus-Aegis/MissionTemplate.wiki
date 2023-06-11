@@ -1,3 +1,5 @@
+**NOTE! This function has been deprecated and will be removed in a future modpack update!**
+
 This page will explain the usage of the D30 Strike function. (Derivative of [Mortar Strike](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Mortar-Strike))
 
 
