@@ -31,6 +31,7 @@ Ka-60 Kasatka <sup>Vanilla</sup> | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird <sup>Vanilla</sup> | :heavy_check_mark: | 0 | **Prefer** <sup>MELB</sup>
 [Mi-24(D/P/V)](a "CUP*Mi24*Dynamic* / TACU_MSF_V*Mi24") / [Mi-35](a "CUP*Mi35_Dynamic_CZ*") <sup>CUP/TACU</sup> | :heavy_check_mark: | 0 | **Not** Mi-24 Superhind <sup>CUP</sup> (separate below)
 Mi-290 / CH-54 Skycrane <sup>Vanilla</sup> | :heavy_check_mark: | 2/4
+[MQ-12 Falcon](a "*_T_UAV_03_*_F") <sup>Vanilla</sup> | :heavy_check_mark: | 0 | UAV
 UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES) | **Prefer** MH-60/UH-60 <sup>CUP</sup>
 [Ka-50](a "CUP*Ka50_DL*") <sup>CUP</sup> | :heavy_plus_sign: | 0
 [Mi-24 Superhind](a "CUP*Mi24_Mk*") <sup>CUP</sup> | :heavy_plus_sign: | 0 | Rotor damage explosion
@@ -43,5 +44,4 @@ MH-47E <sup>CUP</sup> | :heavy_minus_sign: | 2 | No internal sounds
 SA-330 Puma HC(1/2) <sup>CUP</sup> | :heavy_minus_sign: | 2
 CH-53E <sup>CUP</sup> | :boom: | 2
 
-- _Last updated: 2023-04-04_
 - _`*` indicates any character or nothing._
