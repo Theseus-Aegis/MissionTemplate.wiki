@@ -13,15 +13,16 @@ This page will explain the usage of the Respirator Effects function.
  * Call from initPlayerLocal.sqf
  *
  * Arguments:
- * 0: Player <OBJECT>
- * 1: Markers <ARRAY>
+ * 0: Markers <ARRAY>
+ * 1: Damage Per Tick <NUMBER> (default: 0.15)
+ * 2: Damage Tick Rate <NUMBER> (default: 10)
  *
  * Return Value:
  * None
  *
  * Example:
- * [_player, ["MyMarker"]] call MFUNC(respiratorEffects)
- * [_player, ["MyMarker", "MyMarkerTwo"]] call MFUNC(respiratorEffects)
+ * [["MyMarker"]] call MFUNC(respiratorEffects)
+ * [["MyMarker", "MyMarkerTwo"], 0.6, 5] call MFUNC(respiratorEffects)
  */
 ```
 
@@ -42,6 +43,11 @@ The selection of masks can be changed mid-mission or beforehand in `initPlayerLo
 MGVAR(respiratorMasks) = ["g_airpurifyingrespirator_01_f"];
 ```
 This would overwrite the old list and only allow one type of mask to work. Any facewear can be used as a mask and the list can be updated at any point during the mission.
+
+Additionally the mask sounds can be disabled by using
+```sqf
+ace_player setVariable ["TAC_Mission_enableMaskSounds", false];
+```
 
 **Call from `initPlayerLocal.sqf`**
 
