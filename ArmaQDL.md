@@ -19,6 +19,8 @@ _The third way is for advanced users and is documented on the [ArmaQDL page](htt
 
 ### WinGet (recommended)
 
+**Not yet available!**
+
 Open a terminal and install ArmaQDL.
 
 ```sh
