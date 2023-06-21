@@ -22,7 +22,7 @@ _The third way is for advanced users and is documented on the [ArmaQDL page](htt
 Open a terminal and install ArmaQDL.
 
 ```sh
-winget install armaqdl
+$ winget install armaqdl
 ```
 
 ### Standalone
