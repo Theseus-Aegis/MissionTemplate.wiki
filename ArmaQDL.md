@@ -5,7 +5,7 @@ It supports the following features to make mission testing easier:
 - Open the last log file
 - Select the profile to start with
 - Easy **dedicated server and headless client launching**
-- Load mission on dedicated server (by manipulating `server.cfg`)
+- Load mission on dedicated server
 - Join server
 
 You can use ArmaQDL using any terminal application: PowerShell (recommended), Command Prompt, Bash etc.  
@@ -78,6 +78,8 @@ Arma 3
 ## Usage
 
 _Every example uses `-nfp` which disables file patching. This is by default enabled but only used when developing mods._
+
+Every example will also open the RPT log so you can follow it and search for any errors or warnings.
 
 **Example 1:** _(launch with Theseus modpack straight to the editor)_
 
