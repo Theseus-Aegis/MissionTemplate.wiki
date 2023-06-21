@@ -9,8 +9,7 @@ It supports the following features to make mission testing easier:
 - Join server
 
 You can use ArmaQDL using any terminal application: PowerShell (recommended), Command Prompt, Bash etc.  
-This guide expects you to use a terminal application throughout and will only use the word "terminal" to describe it.  
-`$` means it is a terminal command and you should not type it, only what follows it.
+This guide expects you to use a terminal application throughout and will only use the word "terminal" to describe it. `$` means it is a terminal command and you should not type it, only what follows it.
 
 
 ## Installation
