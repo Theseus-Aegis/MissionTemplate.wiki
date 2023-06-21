@@ -25,4 +25,4 @@ Your mission should pass this quality control before you submit it for playing.
 * [Useful Commands](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands)    
 Script commands useful for mission making.
 * [ArmaQDL](https://github.com/Theseus-Aegis/MissionTemplate/wiki/ArmaQDL)    
-How to test your missions locally in an "easy way" with a fully dedicated server.
+How to test your missions locally in an "easy way" with a full dedicated server.
