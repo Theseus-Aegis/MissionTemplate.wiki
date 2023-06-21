@@ -28,7 +28,7 @@ Before submitting your mission for a review, you should do the following:
 
 - Test mission objectives for successful completion (Local multiplayer and Server)
 
-These should never be done in a single player environment. Nor should you ever assume everything "Just works" without testing it.
+These should **never** be done in a single player environment. Nor should you ever assume everything "Just works" without testing it, see the [ArmaQDL](https://github.com/Theseus-Aegis/MissionTemplate/wiki/ArmaQDL) page for an easy method of testing in a server environment.
 
 ---
 
