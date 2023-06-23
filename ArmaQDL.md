@@ -21,7 +21,7 @@ _The third way is for advanced users and is documented on the [ArmaQDL page](htt
 
 **Not yet available!** Use Standalone installation for the time being.
 
-Open a terminal and install ArmaQDL.
+Open a terminal and install [ArmaQDL](https://winget.run/pkg/jonpas/ArmaQDL).
 
 ```sh
 $ winget install jonpas.ArmaQDL
