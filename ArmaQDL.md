@@ -90,10 +90,12 @@ $ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis
 **Example 2:** _(launch and join a Dedicated Server)_
 
 Launches Arma Dedicated Server with Theseus Core modpack and loads a given mission from the default profile (set in `settings.toml`).  
-Second line launches the same configuration and joins the server launched in the first line.
+Second line launches the same configuration on a Headless Client and makes it join the server launched in the first line.  
+Third line launches the same configuration as a player and joins the server launched in the first line.
 
 ```sh
 $ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis -s
+$ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis -hc
 $ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis -j
 ```
 
