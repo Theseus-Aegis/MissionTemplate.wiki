@@ -19,12 +19,10 @@ _The third way is for advanced users and is documented on the [ArmaQDL page](htt
 
 ### WinGet (recommended)
 
-**Not yet available!** Use Standalone installation for the time being.
-
 Open a terminal and install [ArmaQDL](https://winget.run/pkg/jonpas/ArmaQDL).
 
 ```sh
-$ winget install jonpas.ArmaQDL
+$ winget install ArmaQDL
 ```
 
 ### Standalone
