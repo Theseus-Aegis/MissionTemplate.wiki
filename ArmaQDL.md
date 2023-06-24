@@ -107,7 +107,7 @@ Launches **regular player client** with the same configuration and joins the lau
 $ armaqdl -nfp main:tac_core/* -j
 ```
 
-_Note: Mission (with `-m`) can be passed to Headless Client or player joining a server, but will not be used.
+_Note: Mission (with `-m`) can be passed to Headless Client or player joining a server, but will not be used._
 
 
 ---
