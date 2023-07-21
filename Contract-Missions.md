@@ -105,7 +105,7 @@ Theseus Campaigns is a series of contract missions telling a shorter collected s
 As campaigns are made up of contract missions, most of what has been mentioned already is the same, however there's some slight changes to a few points.  
 
 - **Naming**  
-The names of campaign missions differ slightly, as explained in the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist#Naming-Convention).
+The names of campaign missions differ slightly, as explained in the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Creating-a-Mission#mission-types-and-naming-convention).
 For campaigns, you'll name your mission the following: `tac_ca_CampaignNameXX_MissionName` where _"CampaignName"_ is the name of your campaign, _XX_ is the number for the mission, and _"MissionName"_ is the name of the mission.  
 For example, you're running a campaign called `Operation Mars`, and you're making the third mission in the campaign called `Martians`. The name of your mission will then be: `tac_ca_OperationMars03_Martians`  
 - **Lobby**  
