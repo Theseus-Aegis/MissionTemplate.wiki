@@ -3,33 +3,42 @@ If you have any questions, feel free to ask in the `#mission-making` channel on 
 
 ---
 
-## Initial Setup
-Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.  
-From your `Custom Compositions`, put down the `TAC - Contract Template` composition. This will put down a couple of objects, among them being the player spawn itself, a headless client, a game master module and a few more objects.  
+## A note to mission makers.
+Theseus is, first and foremost an infantry unit. We are not a mechanised unit in any capacity. This should be at the forefront of your mind when creating missions. Enemy vehicles in moderation add to the difficulty, immersion and overall enjoyment of a mission, while overusing these assets will just irritate the people it destroys.
+
+Missions should be designed to be fun and enjoyable for everyone who participates. Most people play one mission per week and if they die to unavoidable circumstances, it's understandably annoying. Keep this in mind going forward.
+
+---
+
+## Initial setup
+Start by choosing the terrain you want to make a mission on, and load it through the EDEN editor from the main menu.
+From your `Custom Compositions`, put down the `TAC - Contract Template` composition. This will put down a couple of objects, among them being the player spawn itself, a headless client, a game master module and a few more objects.
 Put all these at a place where you want the player base to be for when we spawn in. The players should be in a somewhat open space area, and should _not_ be on a road where vehicles may drive be driving. The spectator screen should be in a place that is easy to find. The armory crates should also be in some easy to locate and access area.
 
-_Note:_ Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.  
+**Note:** The headless client & Game master module should not be placed into layers.
+
+Make sure you also move the `Respawn` marker (with the variable name `respawn_west`). This marker is only visible on the map screen in the editor. Ensure this respawn marker is in an open area. Generally you can just put this marker on top of the players.
 In the odd case that your respawn point is in another location than the original player spawn, make sure that the Spectator Screen object is also moved to the same place as the respawn area and ensure additional armory crates are present at the location.
 
-You've now set up the initial part of your mission.  
-From here on, create your objectives, place down enemies and everything else that is needed in your mission.  
-As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#mission-making` channel on Slack.
+You've now set up the initial part of your mission.
+From here on, create your objectives, place down enemies and everything else that is needed in your mission.
+As always, if you need assistance with anything ranging from scripting, general mission make help or just simply some ideas, feel free to ask in the `#mission-making` channel on Discord.
 
 ---
 
 ## Making the Briefing
-While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `briefing` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.  
-The `briefing` file is located under the `functions` folder in the root directory of your mission.  
-Edit this file with a text editor of your choice, for example Visual Studio Code or Notepad++ (do not use regular Notepad). Inside the file, edit each section with the proper information.  
-- **Situation**  
-Describe the overall situation of the mission, and include details of friendly and enemy forces.  
-- **Equipment**  
-Give information on the available equipment, which cars and helicopters players have access to. Any other/special assets that do not fit under "Ground" or "Air" goes under "Special". This could, for example, be drones.  
+While contract missions will in most cases have a briefing on our website, it is generally a good idea to also edit the `briefing` file to include the briefing, as it means that players do not have to minimize their game to check objective details etc.
+The `briefing` file is located under the `functions` folder in the root directory of your mission.
+Edit this file with a text editor of your choice, for example Visual Studio Code or Notepad++ (do not use regular Notepad). Inside the file, edit each section with the proper information.
+- **Situation**
+Describe the overall situation of the mission, and include details of friendly and enemy forces.
+- **Equipment**
+Give information on the available equipment, which cars and helicopters players have access to. Any other/special assets that do not fit under "Ground" or "Air" goes under "Special". This could, for example, be drones.
 If there's no access to certain assets, then leave the assets at `N/A`.
-- **Objectives**  
-Give a short rundown of the objectives Theseus has been tasked with, and fill out the primary and secondary objectives in short bullet form. `Primary Objectives` are for any objectives that are deemed as a requirement for mission completion, while `Secondary Objectives` are for additional tasks that, while not crucial for mission completion, should still be completed if the opportunity presents itself.  
+- **Objectives**
+Give a short rundown of the objectives Theseus has been tasked with, and fill out the primary and secondary objectives in short bullet form. `Primary Objectives` are for any objectives that are deemed as a requirement for mission completion, while `Secondary Objectives` are for additional tasks that, while not crucial for mission completion, should still be completed if the opportunity presents itself.
 
-At the top of the `briefing` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.  
+At the top of the `briefing` file you'll also see a comment section which includes some small extras on how to format your briefing, such as how to make new lines, colored text or map marker links.
 
 ---
 
@@ -56,13 +65,13 @@ For example, if you wish the mission to start at 19:45, then in the editor you n
 ---
 
 ## Vehicles
-For Contract missions, we have a few standard vehicles that we utilize. 
+For Contract missions, we have a few standard vehicles that we utilize.
 For regular day-to-day operations, we use the **Arcadian GT**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.
 
-For high-danger situations, we have the **M-ATV**'s, which provide great protection, however only fits 4 people. These can be found under the `NATO` faction.  
+For high-danger situations, we have the **M-ATV**'s, which provide great protection, however only fits 4 people. These can be found under the `NATO` faction.
 For more offroad based operations, we often use the **Polaris DAGOR**, These can be found under the `NATO` faction.
 
-Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.  
+Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.
 So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
 
 For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M variants from MELB mod) as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.
@@ -75,58 +84,46 @@ _Note: There is a composition with the most commonly used helicopters._
 
 However, same as ground vehicles, do not feel like you have to limit yourself to _just_ these helicopter types, but also do not mix different versions (eg. CUP UH-60 and Vanilla UH-80) as their flight models and quality are different!
 
-That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters  
+That said, for contracts, do make sure the helicopters are fully AFM (Advanced Flight Model) compatible. You can see a list of helicopters and how well they support AFM here: https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters
 
 Ensure that when you incorporate helicopters into a mission that there is an alternative vehicle/route in the unlikely event no pilots are available to attend the mission.
 
 _Note: AFM support is only important for player used vehicles. What the AI uses does not matter._
 
-A final note on all vehicles that we use is that you need to clear the equipment storage.  
-Either double-click a vehicle, or right click and hit `Attributes` to open the attribute window. From there, expand the `Object: Equipment Storage` section, and press the `CLEAR` button.  
-You do not have to clear the inventory of AI vehicles, this is only for the player used ones to ensure they're not filled with things we shouldn't have.
+A final note on all vehicles that we use is that you need to clear the equipment storage.
+Either double-click a vehicle, or right click and hit `Attributes` to open the attribute window. From there, expand the `Object: Equipment Storage` section, and press the `CLEAR` button.
 
 ---
 
 ## Zeusing
-Generally it is allowed to utilize Zeus in contract missions, however there are some ground rules.
+If a mission requires some roleplaying aspects by the mission maker, Zeusing is allowed, however there are ground rules.
 
 First, it is important to note that when zeusing, you are _not_ building a mission, but _controlling_ it. That is to say, you're not putting down bases, filling locations with enemies etc. All of this should already have been done when making the mission. Instead, when Zeusing you'll mainly be responsible for ensuring the players have fun through smaller interactions with zeus controlled units, as well as making sure that the AI doesn't pull any shenanigans that can result in odd behavior.
 
-And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using the Reinforcements function instead of spawning units with Zeus.  
-Of course, the occasional spawning in is fine, such as if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves. In this case, it is okay to spawn in a replacement AI).  
+And again, you're not making the mission, and this includes things such as additional reinforcements. If you want units spawned in later, look into using the Reinforcements function instead of spawning units with Zeus.
+Of course, spawning AI is acceptable in some cases such as if it's to correct something an AI did (An example could be that the AI reinforcements drove off and killed themselves).
 
-Additionally, it is also advised that you ensure your mission is fully playable _without_ an active Zeus at all. That is to say, you use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.  
-Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. Someone being in Zeus means one less player on the field. 
+Additionally, it is required that you ensure your mission is fully playable _without_ an active Zeus at all. You use triggers and waypoints etc. to control most of the mission, rather than jumping into Zeus to start moving AI around.
+
+Reason for this is that occasionally we may have low numbers in the mission, and any additional contractor on the field can be a help. Someone being in Zeus means one less player on the field.
+
+Actively utilising Zeus to kill players directly by remote control will result in you never being able to Zeus again. There is a difference between suppressing and immersion building and outright killing players because you can.
 
 ---
 
 ## Campaigns
-Theseus Campaigns is a series of contract missions telling a shorter collected story. They are usually all on the same map, but not necessarily always.  
-As campaigns are made up of contract missions, most of what has been mentioned already is the same, however there's some slight changes to a few points.  
+Theseus Campaigns is a series of contract missions telling a shorter collected story. They are usually all on the same map, but not necessarily always.
+As campaigns are made up of contract missions, most of what has been mentioned already is the same, however there's some slight changes to a few points.
 
-- **Naming**  
+- **Naming**
 The names of campaign missions differ slightly, as explained in the [Naming Convention](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Creating-a-Mission#mission-types-and-naming-convention).
-For campaigns, you'll name your mission the following: `tac_ca_CampaignNameXX_MissionName` where _"CampaignName"_ is the name of your campaign, _XX_ is the number for the mission, and _"MissionName"_ is the name of the mission.  
-For example, you're running a campaign called `Operation Mars`, and you're making the third mission in the campaign called `Martians`. The name of your mission will then be: `tac_ca_OperationMars03_Martians`  
-- **Lobby**  
-It is a good idea to have a "lobby" mission that can be switched to in-between campaign missions. This lobby mission will have no AI placed, and very minimal objects placed (generally only objects within the Theseus FOB should be placed).  
-This gives a small mission that is quick to load, so players can quickly log in mid-week and change gear, without worrying about potential AI running about etc.  
-The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby` where _"CampaignName"_ once again is the name of the campaign.    
-- **Persistence**  
-Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.  
-When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.  
+For campaigns, you'll name your mission the following: `tac_ca_CampaignNameXX_MissionName` where _"CampaignName"_ is the name of your campaign, _XX_ is the number for the mission, and _"MissionName"_ is the name of the mission.
+For example, you're running a campaign called `Operation Mars`, and you're making the third mission in the campaign called `Martians`. The name of your mission will then be: `tac_ca_OperationMars03_Martians`
+- **Lobby**
+It is a good idea to have a "lobby" mission that can be switched to in-between campaign missions. This lobby mission will have no AI placed, and very minimal objects placed (generally only objects within the Theseus FOB should be placed).
+This gives a small mission that is quick to load, so players can quickly log in mid-week and change gear, without worrying about potential AI running about etc.
+The name of lobby missions should be the following: `tac_ca_CampaignName00_Lobby` where _"CampaignName"_ once again is the name of the campaign.
+- **Persistence**
+Often in campaigns we'll be utilizing persistent vehicles. This basically means that our vehicles have been added to Chronos, and the vehicle position is saved on the server, and across the campaign missions.
+When on the server, you can add vehicles to Chronos by opening Zeus, and under `Modules\TAC` you should see an `Add to Chronos` function. Put this module on the vehicle you wish to add. It can also be noted that objects such as item crates can be added to Chronos, and any items within the crates will then be saved as well.
 _Important:_ Objects saved to Chronos will not be in your mission when you're editing it with EDEN. You need to take note of where vehicles are parked (it is usually a good idea to have a clear parking space for players to park), and ensure nothing is in the area. If there's objects in the area where vehicles are stored, there's a good chance the vehicles will get stuck inside the object, and in most cases explode.
-
----
-
-## Purchasable Upgrades
-Contract missions have the possibility of adding additional new assets for a fee donated by contractors collectively. When the option is offered one contractor will be responsible for collecting the money and forwarding it to the Theseus account when the target is reached or refunding the contractors if the target is not reached.
-
-_Note:_ Offering assets which are out of scope for a PMC is not allowed i.e Tanks.
-
-Guidelines for pricing of assets is as follows:
-- Armored Cars (Unarmed) ~5000 - 12500
-- Armored Cars (Armed) ~12500 - 20000
-- Specialised Aircraft ~15000 - 25000
-- Turrets - ~2500 - 7000
-- Equipment - ~2500 - 5000
