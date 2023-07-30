@@ -62,3 +62,11 @@ Faction examples of the above:
 
 Template Example:    
 `Enemy Capabilities: Near Peer`
+
+---
+
+**Est. Time frame**
+This is literally the mission makers estimate of how long this mission will take to complete. Theseus does not require a mission to last 2 and a half hours. It's perfectly acceptable to make something aimed for 1 hour playtime, allowing us to run something afterwards for those interested.
+
+Example:    
+`Est. Time frame: 1 hour`
