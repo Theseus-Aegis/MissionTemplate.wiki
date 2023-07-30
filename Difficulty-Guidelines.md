@@ -13,6 +13,8 @@ This is an indicator of locked doors in missions, they don't have to be mission 
 Mission Example with locked doors:    
 `Locked Doors: Yes`
 
+---
+
 **EOD**    
 This is for us to understand if EOD is required and what kind of EOD, contracts with tripwires/mines indoors where the bot can't reach should require Defusal kits too.
 - Not Required
@@ -21,6 +23,8 @@ This is for us to understand if EOD is required and what kind of EOD, contracts 
 
 Mission Example with mines indoors and outdoors:    
 `EOD Required: EOD Bot + Defusal Kit`
+
+---
 
 **Enemy Count**    
 This is an estimation of AI numbers, not an exact amount.
