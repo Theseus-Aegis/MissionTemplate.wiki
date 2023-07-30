@@ -2,11 +2,6 @@ This page will guide you on making missions for Theseus.
 
 ---
 
-## **Template Setup**
-[Template Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Template-Setup) will explain how to utilise the template and follow the format correctly.
-
----
-
 ## **Mission Types and Naming Convention**
 <details>
 <summary><h4>Campaign missions</h4></summary>
