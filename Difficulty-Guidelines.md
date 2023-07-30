@@ -16,6 +16,8 @@ This is an estimation of AI numbers, not an exact amount.
 Mission Example with 70 Enemies:
 `Est. Enemy Force: 2x Platoon Sized Elements (32-50)`
 
+---
+
 **Enemy Vehicles**
 This is for us to know what to expect when fighting enemy vehicles.
 
@@ -34,6 +36,8 @@ This also covers whether AT is required and how much of it.
 - Improvised: Optional
 - Light: AT is required in smaller amounts.
 - Heavy: Heavy AT in large amounts.
+
+---
 
 **Enemy Capability**
 - Militia: No body armour, basic rifles and RPGs
