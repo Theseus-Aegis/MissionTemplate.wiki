@@ -60,5 +60,5 @@ Faction examples of the above:
     - Seven Rings
     - Vanguard
 
-Template Example:
+Template Example:    
 `Enemy Capabilities: Near Peer`
