@@ -66,17 +66,14 @@ For example, if you wish the mission to start at 19:45, then in the editor you n
 
 ## Vehicles
 For Contract missions, we have a few standard vehicles that we utilize.
-For regular day-to-day operations, we use the **Arcadian GT**. This can be found under the `Theseus Inc.` faction for both BLUFOR and INDEPENDENT sides, and can be found in Black, Green and Tan variants.
 
-For high-danger situations, we have the **M-ATV**'s, which provide great protection, however only fits 4 people. These can be found under the `NATO` faction.
-For more offroad based operations, we often use the **Polaris DAGOR**, These can be found under the `NATO` faction.
-
-Note that while these are our "standard" vehicles, it does not mean you're forced to use these for all of your missions. Depending on the scenario, it may make sense for us have other vehicles instead, eg. if we're hired by the British army to help out a base of theirs, it may make sense that we only have access to land rovers etc.
-So do not feel like you're limited to just these vehicles, but do keep in mind that they act as our standard ones, and are preferred.
-
-For helicopters, we usually have the Little Birds (AH-6M, MH-6M and OH-6M variants from MELB mod) as our standard helo. All Little Bird variants can be found under the `Theseus Inc.` faction.
-
-For medium transport or utility, we usually prefer the AW159 Wildcat, which can be found under the `Theseus Inc.` faction as well.
+All our vehicles can be found under the `Theseus Inc.` faction.
+- Regular day-to-day operations, we use the **Arcadian GT**
+- For more offroad based operations, we use either the **Polaris DAGOR** or **Offroad**
+- For transport or logistics operations, we use either the **HEMTT** or **Van Transport/Cargo**
+- For helicopters, we usually have the Little Birds (**AH-6M, MH-6M and OH-6M** variants from MELB mod) as our standard helo.
+- For medium transport or utility, we usually prefer the **AW159 Wildcat**.
+- For large transport or utility, we prefer the **AW101 Merlin**.
 
 _Note: There is a composition with the most commonly used helicopters._
 
