@@ -115,7 +115,10 @@ Guidelines for pricing of assets is as follows:
 It should be noted that requiring us to rent these assets every week will obviously fail as people cannot and will not afford it.
 
 In addition to this; 
-Crowd-funding is not fully necessary anymore, Actual if desired can pitch an idea with arguments to staff for Theseus to cover the costs.
+Crowd-funding is not fully necessary anymore, Actual if desired can pitch an idea with arguments to staff for Theseus to cover the costs. Simply stating "We need this" will obviously result in a no. A well reasoned argument and a great thought out use-case for the asset are more likely to get a yes.
+
+If Staff reject the idea, crowd-funding is still allowed.
+
 ---
 
 ## AI
