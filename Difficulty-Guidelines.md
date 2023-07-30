@@ -5,6 +5,23 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 ## Intelligence
 The briefing intelligence section now has new fields required to be filled out. This section will explain this.
 
+**Breaching**    
+This is an indicator of locked doors in missions, they don't have to be mission critical doors just an indicator that doors have in fact been locked.
+- No
+- Yes
+
+Mission Example with locked doors:    
+`Locked Doors: Yes`
+
+**EOD**    
+This is for us to understand if EOD is required and what kind of EOD, contracts with tripwires/mines indoors where the bot can't reach should require Defusal kits too.
+- Not Required
+- EOD Bot
+- EOD Bot + Defusal Kit
+
+Mission Example with mines indoors and outdoors:    
+`EOD Required: EOD Bot + Defusal Kit`
+
 **Enemy Count**    
 This is an estimation of AI numbers, not an exact amount.
 - Fire Team Sized Element (2-4)
