@@ -14,6 +14,8 @@ What is expected of you and your first mission.
 Details and guidelines on making missions.
 * [Contract Missions](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Contract-Missions)    
 Details on what is expected for a contract mission.
+* [Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines)    
+Guidelines for mission difficulty.
 * [Functions Library](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Functions-Library)    
 Contains information on all functions and usecases.
 * [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters)    
