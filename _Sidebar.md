@@ -6,6 +6,7 @@
     - [[Difficulty Guidelines]]
     - [[Template Setup]]
 - **[[Contract Missions]]**
+- **[[Difficulty Guidelines]]**
 - **[[Functions Library]]**
     - [[Base Spectator]]
     - [[Bomber]]
