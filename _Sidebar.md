@@ -2,8 +2,8 @@
 
 - **[Home](https://github.com/Theseus-Aegis/MissionTemplate/wiki)**
 - **[[Your First Mission]]**
-- **[[Creating A Mission]]**
     - [[Template Setup]]
+- **[[Creating A Mission]]**
 - **[[Contract Missions]]**
 - **[[Difficulty Guidelines]]**
 - **[[Functions Library]]**
