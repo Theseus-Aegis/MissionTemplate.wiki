@@ -13,7 +13,7 @@ This is an estimation of AI numbers, not an exact amount.
 - Company Sized Element (100-150)
 - Battalion Sized Element (300+)
 
-Mission Example with 70 Enemies:
+Mission Example with 70 Enemies:    
 `Est. Enemy Force: 2x Platoon Sized Elements (32-50)`
 
 ---
@@ -26,7 +26,7 @@ This is for us to know what to expect when fighting enemy vehicles.
 - Light Armored Support Capabilities (Light APCs and armored transports [M-ATV, Fennek, Karatel])
 - Heavy Armored Support Capabilities (Heavy APCS [Pandur, Namer, Leopard 2SG])
 
-Mission Example with Offroads and Pandur APCs.
+Mission Example with Offroads and Pandur APCs:    
 `Enemy Vehicle Composition: Heavy Armoured Support Capabilities`
 
 You're only required to write the 'level' that you hit in your mission, anything below that is already covered.
@@ -44,7 +44,7 @@ This also covers whether AT is required and how much of it.
 - Organised: Armour, Helmets & More advanced weapons
 - Near Peer: Heavy Armour & Theseus Equivalent armaments
 
-Examples of the above:
+Faction examples of the above:
 - Militia:
     - Somali Pirates
     - Revolutionaries
@@ -59,3 +59,6 @@ Examples of the above:
     - Southern Africa
     - Seven Rings
     - Vanguard
+
+Template Example:
+`Enemy Capabilities: Near Peer`
