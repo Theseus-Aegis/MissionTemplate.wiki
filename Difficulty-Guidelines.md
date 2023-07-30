@@ -68,5 +68,7 @@ Template Example:
 **Est. Time frame**    
 This is literally the mission makers estimate of how long this mission will take to complete. Theseus does not require a mission to last 2 and a half hours. It's perfectly acceptable to make something aimed for 1 hour playtime, allowing us to run something afterwards for those interested.
 
+Nobody should ever take this as an exact time, it does not count briefing/debriefing or organisation. It's entirely possible it could be over faster or take far longer depending on how events play out.
+
 Example:    
 `Est. Time frame: 1 hour`
