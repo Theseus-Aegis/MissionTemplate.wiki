@@ -123,7 +123,7 @@ It should be noted that requiring us to rent these assets every week will obviou
 ---
 
 ## AI
-AI are now significantly more aware than before, being able to see players and engage them at distances between 500m-1km. This also works by AI passing information onto other groups nearby who will join in on the engagement.
+AI are now significantly more aware than vanilla Arma 3, being able to see players and engage them at distances between 500m-1km. This also works by AI passing information onto other groups nearby who will join in on the engagement.
 
 Keep this in mind along with the recommended active AI count of ~125-150. Going over this will likely result in a long and deadly contract. Additionally, having over the recommended amount of AI will impact performance.
 
