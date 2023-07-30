@@ -5,7 +5,7 @@ This page is a general guideline as to how to balance difficulty in a mission. M
 ## Intelligence
 The briefing intelligence section now has new fields required to be filled out. This section will explain this.
 
-**Enemy Count**
+**Enemy Count**    
 This is an estimation of AI numbers, not an exact amount.
 - Fire Team Sized Element (2-4)
 - Squad Sized Element (8 -16)
@@ -18,7 +18,7 @@ Mission Example with 70 Enemies:
 
 ---
 
-**Enemy Vehicles**
+**Enemy Vehicles**    
 This is for us to know what to expect when fighting enemy vehicles.
 
 - No Armour Capabilities (Transports and Civilian Technicals)
@@ -39,7 +39,7 @@ This also covers whether AT is required and how much of it.
 
 ---
 
-**Enemy Capability**
+**Enemy Capability**    
 - Militia: No body armour, basic rifles and RPGs
 - Organised: Armour, Helmets & More advanced weapons
 - Near Peer: Heavy Armour & Theseus Equivalent armaments
@@ -65,7 +65,7 @@ Template Example:
 
 ---
 
-**Est. Time frame**
+**Est. Time frame**    
 This is literally the mission makers estimate of how long this mission will take to complete. Theseus does not require a mission to last 2 and a half hours. It's perfectly acceptable to make something aimed for 1 hour playtime, allowing us to run something afterwards for those interested.
 
 Example:    
