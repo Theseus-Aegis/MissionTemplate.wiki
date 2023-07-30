@@ -103,11 +103,6 @@ Contract missions within Theseus utilise the persistence system. These are the c
 
 ---
 
-## **Difficulty Guidelines**
-[Difficulty Guidelines](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Difficulty-Guidelines), An in-depth explanation on how to set the difficulty of your mission.
-
----
-
 ## **Useful Commands**
 [Useful Commands](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Useful-Commands), A comprehensive list of available commands in Arma 3 with explanations on how to use them correctly.
 
