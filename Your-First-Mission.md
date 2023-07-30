@@ -1,3 +1,10 @@
+---
+
+## **Template Setup**
+[Template Setup](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Template-Setup) will explain how to utilise the template and follow the format correctly.
+
+---
+
 ### Guidelines
 Regardless of experience everybodys first mission for Theseus is always a **Sub-Contract** or **Non-Contract** with no exceptions. This allows you to gain useful feedback from members and other mission makers.
 
