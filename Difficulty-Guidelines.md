@@ -102,9 +102,9 @@ From this point forward, Theseus will ONLY utilise it's own vehicle set. If it's
 
 **Theseus-Funded**
 
-If you wish to utilise some kind of APC for us, it needs to make sense lore-wise and it will be crowd funded as we've done in the past. If it doesn't reach the required funding, it will not get used. The mission should not be dependent upon something outside of our vehicle pool.
+If you wish to utilise some kind of APC for us, it needs to make sense lore-wise and it will be crowd funded as we've done in the past. If it doesn't reach the required funding, it will not get used. The mission should not be hard-dependent upon something outside of our vehicle pool.
 
-Crowd-funding is not fully necessary anymore, Actual, if desired can pitch an idea with arguments to staff for Theseus to cover the costs. Simply stating "We need this" will obviously result in a no. A well reasoned argument and a great thought out use-case for the asset are more likely to get a yes.
+Crowd-funding is not fully necessary anymore, Team leads, if desired can pitch an idea with arguments to staff for Theseus to cover the costs. Simply stating "We need this" will obviously result in a no. A well reasoned argument and a great thought out use-case for the asset are more likely to get a yes. This idea can be brought up inside the team-leads channel on Discord as all staff can see it.
 
 If Staff reject the idea, crowd-funding is still allowed.
 
@@ -118,7 +118,7 @@ Guidelines for pricing of assets is as follows:
 |         Turrets         	|   $2,500   	|   $7,000   	|
 |        Equipment        	|   $2,500   	|   $5,000   	|
 
-It should be noted that requiring us to rent these assets every week will obviously fail as people cannot and will not afford it.
+It should be noted that requiring us to rent these assets every week will obviously fail as people cannot afford it.
 
 ---
 
