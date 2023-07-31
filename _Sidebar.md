@@ -14,7 +14,6 @@
     - [[Connect Battery To Defusable]]
     - [[Contamination Gas]]
     - [[Count Alive]]
-    - [[D30 Strike (deprecated)]]
     - [[Dialogue]]
     - [[Disable AI]]
     - [[Earthquake]]
