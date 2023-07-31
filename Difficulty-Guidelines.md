@@ -182,6 +182,8 @@ Pretty much all turrets should be utilised sparingly, while some fail to react o
 
 If vehicles are being used the "Enemy Vehicle Composition" section of the briefing must be filled out.
 
+Tanks are the heaviest force multiplier Theseus will see. We are limited to fighting against the Leopard 2SG Tank. Tracked APCs are also considered in this category at a similar force multiplier.
+
 APCS & IFVs are significant force multipliers which if used correctly can change the balance of the mission in seconds. Using these should be done with care and not "spammed" as realistically players can only deal with so many before rockets run out or everybody is killed.
 
 MRAPS should follow the same limit as APCS & IFVs. They're armored with HMG/GMG variants with the gunner being extremely well protected.
