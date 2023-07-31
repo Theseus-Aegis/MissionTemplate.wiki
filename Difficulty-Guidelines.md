@@ -139,7 +139,7 @@ Positioning will always be more of a challenge than numbers. AI in good position
 ---
 
 ## **Helicopters**
-Ideally, most missions should be able to incorporate helicopter usage should Actual feel we require one. If the mission has AA emplacements but the briefing has no prior warning for this, a helicopter with countermeasures must be placed. Check the [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) page for information on which ones to use.
+If the mission has AA emplacements but the briefing has no prior warning for this, a helicopter with countermeasures must be placed. Check the [Helicopters](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Helicopters) page for information on which ones to use.
 
 ---
 
