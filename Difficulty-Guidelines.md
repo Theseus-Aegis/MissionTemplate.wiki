@@ -38,6 +38,7 @@ This is an estimation of AI numbers, not an exact amount.
 Mission Example with 70 Enemies:    
 `Est. Enemy Force: 2x Platoon Sized Elements (32-50)`
 
+
 Mission Examples with 150 Enemies:    
 `Est. Enemy Force: Company Sized Element`    
 or    
