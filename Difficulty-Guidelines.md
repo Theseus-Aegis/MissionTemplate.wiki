@@ -113,7 +113,7 @@ Guidelines for pricing of assets is as follows:
 |:-----------------------:	|:----------:	|:----------:	|
 | Armoured Cars (Unarmed) 	|   $5,000   	|   $12,500  	|
 |   Armored Cars (Armed)  	|   $12,500  	|   $20,000  	|
-|           APCs          	|   $15,000  	|   $25,000  	|
+|      APCs & Tanks     	|   $15,000  	|   $25,000  	|
 |   Specialised Aircraft  	|   $15,000  	|   $25,000  	|
 |         Turrets         	|   $2,500   	|   $7,000   	|
 |        Equipment        	|   $2,500   	|   $5,000   	|
