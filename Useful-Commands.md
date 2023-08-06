@@ -260,3 +260,15 @@ initServer:
     ["ACE_Wheel", _x, 4] call ACEFUNC(cargo,addCargoItem);
 } forEach [My_Vehicle, My_Vehicle2];
 ```
+
+---
+
+### Custom AAR Message
+
+_Will become available with Modpack v4.0.0 (OCAP v2)._
+
+General messages can be added to the [AAR](https://aar.theseus-aegis.com/) timeline. Execute the following event with your own text from wherever, but only on one machine (wrap in `isServer` or similar if executing from a global trigger). _Note: Do not modify `"generalEvent"`!_
+
+```sqf
+["ocap_customEvent", ["generalEvent", "The data drive has been recovered!"]] call CBA_fnc_serverEvent
+```
