@@ -23,16 +23,18 @@ Helicopter <sup>Mod</sup> | AFM | Ropes | Notes
 :helicopter: [AH-6M](a "*MELB*AH6M*") <sup>MELB/Services</sup> | :heavy_check_mark: | 0 | :copyright: Theseus variant
 :helicopter: [H-6M](a "*MELB*H6M*") <sup>MELB/Services</sup> | :heavy_check_mark: | 0 | :copyright: Theseus variant
 :helicopter: [MH-6M](a "*MELB*MH6M*") <sup>MELB/Services</sup> | :heavy_check_mark: | 2 | :copyright: Theseus variant
-:helicopter: [MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "CUP*UH60*") <sup>CUP</sup> | :heavy_check_mark: | 1/2 (FRIES)
 :helicopter: [AW159 Wildcat](a "I_Heli_light_03*F / *Wildcat*Theseus*") <sup>Vanilla/Services</sup> | :heavy_check_mark: | 2 (FRIES) | :copyright: Theseus variant
-AW101 Merlin <sup>Vanilla</sup> | :heavy_check_mark: | 2
+:helicopter: [AW101 Merlin](a "I_Heli_Transport_02*F / *Mohawk*Theseus*") <sup>Vanilla/Services</sup> | :heavy_check_mark: | 2 | :copyright: Theseus variant
 CH-47I Chinook <sup>Vanilla</sup> | :heavy_check_mark: | 2
 Ka-60 Kasatka <sup>Vanilla</sup> | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird <sup>Vanilla</sup> | :heavy_check_mark: | 0 | **Prefer** <sup>MELB</sup>
-[Mi-24(D/P/V)](a "CUP*Mi24*Dynamic*") / [Mi-35](a "CUP*Mi35_Dynamic_CZ*") <sup>CUP</sup> | :heavy_check_mark: | 0 | **Not** Mi-24 Superhind <sup>CUP</sup> (separate below)
 Mi-290 / CH-54 Skycrane <sup>Vanilla</sup> | :heavy_check_mark: | 2/4
 [MQ-12 Falcon](a "*_T_UAV_03_*_F") <sup>Vanilla</sup> | :heavy_check_mark: | 0 | UAV
-UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES) | **Prefer** MH-60/UH-60 <sup>CUP</sup>
+UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES)
+|  |
+**CUP** |
+[MH-60(S/L)](a "CUP*MH60**") / [UH-60(M/L)](a "CUP*UH60*") <sup>CUP</sup> | :heavy_check_mark: | 1/2 (FRIES)
+[Mi-24(D/P/V)](a "CUP*Mi24*Dynamic*") / [Mi-35](a "CUP*Mi35_Dynamic_CZ*") <sup>CUP</sup> | :heavy_check_mark: | 0 | **Not** Mi-24 Superhind <sup>CUP</sup> (separate below)
 [Ka-50](a "CUP*Ka50_DL*") <sup>CUP</sup> | :heavy_plus_sign: | 0
 [Mi-24 Superhind](a "CUP*Mi24_Mk*") <sup>CUP</sup> | :heavy_plus_sign: | 0 | Rotor damage explosion
 [UH-1Y Venom](a "CUP*UH1Y*USMC") <sup>CUP</sup> | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
