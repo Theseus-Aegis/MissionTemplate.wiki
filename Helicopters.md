@@ -46,7 +46,8 @@ CH-53E <sup>CUP</sup> | :boom: | ? | 2
 
 - _`*` indicates any character or nothing._
 
-A list of common objects and the ability to lift them.
+<details>
+<summary>A list of common objects and the ability to lift them.</summary>
 
 Object | Liftable by | Notes
 ---------- | :-: | -----
@@ -82,3 +83,4 @@ Typhoon Variants | ~13400 | Ammo, Fuel & Transport variants not slingloadable
 UGV Stomper Variants | 4266.54
 Van Transport/Cargo | ~4700
 Wiesel 2 Variants | ~4900
+</details>
