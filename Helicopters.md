@@ -50,5 +50,21 @@ A list of common objects and the ability to lift them.
 
 Object | Liftable by | Notes
 ---------- | :-: | -----
-Cars | TODO 
-Tanks | /
+Assault Boat | 565 |
+Fennek Variants | 9700 |
+HEMTT Variants | 10842.8
+KamAZ Variants | ~13000 | MRL & Fuel variants not slingloadable.
+Karatel Variants | ~8500 |
+LSV Mk. II Variants | ~4000
+M-ATV Variants | ~8400
+Offroad Variants | ~1500
+Offroad UP Variants | ~2500
+Polaris DAGOR Variants | 3413.35
+Quad Bike | 280.831
+SDV | 2600
+Speedboat Minigun | 9002.62
+Truck | 2400.04
+Typhoon Variants | ~13400 | Ammo, Fuel & Transport variants not slingloadable
+UGV Stomper Variants | 4266.54
+Van Transport/Cargo | ~4700
+Wiesel 2 Variants | ~4900
