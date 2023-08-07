@@ -29,7 +29,7 @@ AW101 Merlin <sup>Vanilla</sup> | :heavy_check_mark: | 2
 CH-47I Chinook <sup>Vanilla</sup> | :heavy_check_mark: | 2
 Ka-60 Kasatka <sup>Vanilla</sup> | :heavy_check_mark: | 2
 MH-6 / AH-6 Little Bird <sup>Vanilla</sup> | :heavy_check_mark: | 0 | **Prefer** <sup>MELB</sup>
-[Mi-24(D/P/V)](a "CUP*Mi24*Dynamic* / TACU_MSF_V*Mi24") / [Mi-35](a "CUP*Mi35_Dynamic_CZ*") <sup>CUP/TACU</sup> | :heavy_check_mark: | 0 | **Not** Mi-24 Superhind <sup>CUP</sup> (separate below)
+[Mi-24(D/P/V)](a "CUP*Mi24*Dynamic*") / [Mi-35](a "CUP*Mi35_Dynamic_CZ*") <sup>CUP</sup> | :heavy_check_mark: | 0 | **Not** Mi-24 Superhind <sup>CUP</sup> (separate below)
 Mi-290 / CH-54 Skycrane <sup>Vanilla</sup> | :heavy_check_mark: | 2/4
 [MQ-12 Falcon](a "*_T_UAV_03_*_F") <sup>Vanilla</sup> | :heavy_check_mark: | 0 | UAV
 UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES) | **Prefer** MH-60/UH-60 <sup>CUP</sup>
@@ -38,7 +38,7 @@ UH-80 Ghost Hawk <sup>Vanilla</sup> | :heavy_check_mark: | 2 (FRIES) | **Prefer*
 [UH-1Y Venom](a "CUP*UH1Y*USMC") <sup>CUP</sup> | :heavy_plus_sign: | 0/2 (FRIES) | Bump on entry
 [AW159 Wildcat](a "CUP*AW159*") <sup>CUP</sup> | :heavy_minus_sign: | 2 (FRIES) | **Prefer** AW159 Wildcat <sup>Vanilla</sup>
 CH-47F <sup>CUP</sup> | :heavy_minus_sign: | 3
-[UH-1H](a "CUP*UH1H* / TACU_Vietnam_V_US_UH1H*") / [UH-1D](a "CUP*UH1D*GER_KSK*") <sup>CUP/TACU</sup> | :heavy_minus_sign: | 2 (FRIES)
+[UH-1H](a "CUP*UH1H*") / [UH-1D](a "CUP*UH1D*GER_KSK*") <sup>CUP</sup> | :heavy_minus_sign: | 2 (FRIES)
 [Mi-8(AMT/MT/MTV3)](a "CUP*Mi8* / CUP*Mi17*") <sup>CUP</sup> | :heavy_minus_sign: | 0/1/2
 MH-47E <sup>CUP</sup> | :heavy_minus_sign: | 2 | No internal sounds
 SA-330 Puma HC(1/2) <sup>CUP</sup> | :heavy_minus_sign: | 2
