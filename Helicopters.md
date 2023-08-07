@@ -50,6 +50,20 @@ A list of common objects and the ability to lift them.
 
 Object | Liftable by | Notes
 ---------- | :-: | -----
+Ammo Cache | 300
+Basic Ammo  | 500
+Basic Weapons  | 500
+Equipment Box  | 20
+Equipment Cache | 100
+Explosives  | 500
+Grenades  | 500
+Launchers  | 500
+Special Weapons  | 500
+Supply Box  | 500
+Support  | 500
+Uniforms Box  | 20
+Vehicle Ammo  | 1500
+Weapon Cache | 100
 Assault Boat | 565 |
 Fennek Variants | 9700 |
 HEMTT Variants | 10842.8
