@@ -66,7 +66,7 @@ Vehicle Ammo  | 1500
 Weapon Cache | 100
 Assault Boat | 565 |
 Fennek Variants | 9700 |
-HEMTT Variants | 10842.8
+HEMTT Variants | ~11000
 KamAZ Variants | ~13000 | MRL & Fuel variants not slingloadable.
 Karatel Variants | ~8500 |
 LSV Mk. II Variants | ~4000
