@@ -64,3 +64,10 @@ Alternative Example:
 ```
 
 This example sets a 100GB download over 10 minutes total.
+
+
+The parameters are:
+- 0: Object
+- 1: TextureSource (See above for information)
+- 2: Filesize (Number shown in GB)
+- 3: Download Time (Time to download in seconds)
