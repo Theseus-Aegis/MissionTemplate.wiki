@@ -10,7 +10,7 @@ This page will explain the usage of the download intel function.
  * Has a laptop generate an intel download after an ACE interaction.
  * Will update in increments of 10% until 100. Refresh rate of the download is worked out as downloadTime / 10
  * Texture source is shown on the object via Attributes > Object Specific > Texture #X
- * Can use getVariable on the laptop to check if download is complete with QGVAR(downloadComplete)
+ * Can use getVariable on the laptop to check if download is complete with QGVAR(downloadIntel_complete)
  *
  * Call from init.sqf
  *
@@ -46,7 +46,7 @@ It was tested on dual-screen objects, they aren't big enough and should not be u
 
 ### Available variables
 There are variables available during the progress of the download.
-- `_myObject getVariable ["tac_mission_downloadComplete", false];` (Global: [BOOL])
+- `_myObject getVariable ["tac_mission_downloadIntel_complete", false];` (Global: [BOOL])
 - `_myObject getVariable ["tac_mission_downloadIntel_active", false];` (Global: [BOOL])
 - `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only: [NUMBER])
 
