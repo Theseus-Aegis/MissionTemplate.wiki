@@ -28,6 +28,7 @@
     - [[Reinforcements]]
     - [[Reinforcement Waves]]
     - [[Respirator Effects]]
+    - [[Set Sleeping]]
     - [[Surrender]]
     - [[Switch Action]]
     - [[Teleport]]
