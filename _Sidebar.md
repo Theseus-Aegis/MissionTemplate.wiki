@@ -16,6 +16,7 @@
     - [[Count Alive]]
     - [[Dialogue]]
     - [[Disable AI]]
+    - [[Download Intel]]
     - [[Earthquake]]
     - [[Enable AI]]
     - [[Force Shooting]]
