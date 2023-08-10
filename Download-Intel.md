@@ -43,9 +43,9 @@ The second parameter of the function is the texture source. To find this open th
 
 ### Available variables
 There are variables available during the progress of the download.
-- `_myObject getVariable ["tac_mission_downloadComplete", false];` (Global <BOOL>)
-- `_myObject getVariable ["tac_mission_downloadIntel_active", false];` (Global <BOOL>)
-- `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only <NUMBER>)
+- `_myObject getVariable ["tac_mission_downloadComplete", false];` (Global: [BOOL])
+- `_myObject getVariable ["tac_mission_downloadIntel_active", false];` (Global: [BOOL])
+- `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only: [NUMBER])
 
 **called from init.sqf**
 Example:
