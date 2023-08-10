@@ -51,6 +51,8 @@ There are variables available during the progress of the download.
 - `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only: [NUMBER])
 
 **called from init.sqf**
+
+
 Example:
 ```sqf
 [My_Laptop, 0, 450, 300] call MFUNC(downloadIntel);
