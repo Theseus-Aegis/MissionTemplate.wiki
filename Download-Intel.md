@@ -50,8 +50,7 @@ There are variables available during the progress of the download.
 - `_myObject getVariable ["tac_mission_downloadIntel_active", false];` (Global: [BOOL])
 - `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only: [NUMBER])
 
-**called from init.sqf**
-
+**called from init.sqf**    
 
 Example:
 ```sqf
