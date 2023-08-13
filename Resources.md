@@ -1,7 +1,7 @@
 [[/Images/TACResources/tacr_Icon.png]]
 
 ---
-**TAC Resources** is a collection of resources, such as images and sound files, that mission makers can use for their missions without having to increase the size of the mission itself.
+**Theseus Resources** is a collection of resources, such as images and sound files, that mission makers can use for their missions without having to increase the size of the mission itself.
 
 This wiki page will have previews of the different files the mod adds, as well as the paths and classnames so they are easy to copy-paste into your missions.
 
@@ -12,7 +12,7 @@ To add an image to an object, such as a sign or a whiteboard, the easiest way is
 
 [[/Images/TACResources/tacr_Example01.png]]
 
-Note: If you use custom images located in the mission directory (As in _not_ part of TAC Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668).
+Note: If you use custom images located in the mission directory (As in _not_ part of Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668).
 
 ---
 
@@ -269,7 +269,7 @@ That said, it may be more ideal to use commands (such as [playSound](https://com
 `x\tacr\addons\sounds\effects\punjitrap.ogg`
 
 ## Fun
-"Fun" is essentially a category for sounds intended for gimmicky stuff. They are used in the same ways as "[Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/TAC-Resources#effects)" sounds are.   
+"Fun" is essentially a category for sounds intended for gimmicky stuff. They are used in the same ways as "[Effects](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Resources#effects)" sounds are.   
 
 ### Classnames & Paths
 - Duck Hunt Theme    
@@ -326,7 +326,7 @@ if (isServer) then {
 - "Sound_SparklesWreck2"
 - "Sound_Stream"
 
-**List of TAC Resources sounds:**
+**List of Resources sounds:**
 - "tacr_v_amb_radiochatter_chi" (Radio Chatter Chinese)
 - "tacr_v_amb_radiochatter_eng" (Radio Chatter English)
 - "tacr_v_amb_radiochatter_rus" (Radio Chatter Russian)
