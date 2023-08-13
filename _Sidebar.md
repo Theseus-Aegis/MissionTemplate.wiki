@@ -34,7 +34,7 @@
     - [[Teleport]]
     - [[Toggle Lights]]
 - **[[Helicopters]]**
-- **[[TAC Resources]]**
+- **[[Resources]]**
 - **[[Quality Checklist]]**
 - **[[Useful Commands]]**
 - **[[ArmaQDL]]**
