@@ -12,8 +12,6 @@ To add an image to an object, such as a sign or a whiteboard, the easiest way is
 
 [[/Images/TACResources/tacr_Example01.png]]
 
-Note: If you use custom images located in the mission directory (As in _not_ part of Resources), then using the above Eden attribute will not work on servers due to a [BI bug](https://feedback.bistudio.com/T80668).
-
 ---
 
 ## Maps
