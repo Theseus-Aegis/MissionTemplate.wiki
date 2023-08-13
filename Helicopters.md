@@ -47,7 +47,7 @@ CH-53E <sup>CUP</sup> | :boom: | ? | 2
 - _`*` indicates any character or nothing._
 
 <details>
-<summary>A list of common objects and the ability to lift them.</summary>
+<summary><b>A list of common objects and the ability to lift them</b></summary>
 
 Object | Liftable by | Notes
 ---------- | :-: | -----
