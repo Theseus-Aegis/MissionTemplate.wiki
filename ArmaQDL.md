@@ -85,26 +85,26 @@ Every example will also open the RPT log so you can follow it and search for any
 Launches Arma with Theseus Core modpack and loads a given mission from the default profile (set in `settings.toml`).
 
 ```sh
-$ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis
+$ armaqdl -nfp main:wss main:tac_core/* -m tac_co_MyMission.Altis
 ```
 **Example 2:** _(launch and join a Dedicated Server)_
 
 Launches **Dedicated Server** with Theseus Core modpack and loads a given mission from the default profile (set in `settings.toml`).
 
 ```sh
-$ armaqdl -nfp main:tac_core/* -m tac_co_MyMission.Altis -s
+$ armaqdl -nfp main:wss main:tac_core/* -m tac_co_MyMission.Altis -s
 ```
 
 Launches **Headless Client** with the same configuration and makes it join the launched server.
 
 ```sh
-$ armaqdl -nfp main:tac_core/* -hc
+$ armaqdl -nfp main:wss main:tac_core/* -hc
 ```
 
 Launches **regular player client** with the same configuration and joins the launched server.
 
 ```sh
-$ armaqdl -nfp main:tac_core/* -j
+$ armaqdl -nfp main:wss main:tac_core/* -j
 ```
 
 _Note: Mission (with `-m`) can be passed to Headless Client or player joining a server, but will not be used._
