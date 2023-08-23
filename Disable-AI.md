@@ -27,7 +27,12 @@ This page will explain the usage of the Disable AI function.
 ## Usage
 The disable AI function allows you to easily disable certain [types](https://community.bistudio.com/wiki/disableAI) of group AI behaviour via the function instead of using the forEach loops.
 
-Example:
+Example From External Files:
+```sqf
+[[My_Group_One, My_Group_Two], "PATH"] call MFUNC(disableAI);
+```
+
+Example From Trigger:
 ```sqf
 [[My_Group_One, My_Group_Two], "PATH"] call TAC_Mission_fnc_disableAI;
 ```
