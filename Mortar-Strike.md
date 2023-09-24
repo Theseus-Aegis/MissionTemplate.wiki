@@ -45,6 +45,8 @@ For amount of rounds fired if you enter 0 it will randomly select an amount from
 
 It can also fire HE, Smoke and Illumination rounds. By default it will fire HE.
 
+The amount of barrages must be 1 or more, 0 will not fire.
+
 **Called globally from a trigger.**
 
 **Example:**
