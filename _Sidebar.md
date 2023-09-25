@@ -24,6 +24,7 @@
     - [[Hunt]]
     - [[Monitor Units]]
     - [[Mortar Strike]]
+    - [[Ping]]
     - [[Reaction]]
     - [[Reinforcements]]
     - [[Reinforcement Waves]]
