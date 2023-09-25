@@ -28,7 +28,7 @@ This page will explain the usage of the Ping function.
 ---
 
 ## Usage
-The Ping function requires an object to be the origin of the ping along with a unique name. It can be expanded on to have a longer "ping time" up to 120. The ping increases every 0.1s until it hits the maximum size (default at 60, max 120). The colour of the ping can also be changed using the list provided (here)[https://community.bistudio.com/wiki/Arma_3:_CfgMarkerColors] (default is Red).
+The Ping function requires an object to be the origin of the ping along with a unique name. It can be expanded on to have a longer "ping time" up to 120. The ping increases every 0.1s until it hits the maximum size (default at 60, max 120). The colour of the ping can also be changed using the list provided [here](https://community.bistudio.com/wiki/Arma_3:_CfgMarkerColors) (default is Red).
 
 If this is added to an ACE Action, the object the ping comes from can be checked with `MyObject getVariable [QMGVAR(pingInProgress), false]`. It will return true only after the ping has begun, false after it ends.
 
