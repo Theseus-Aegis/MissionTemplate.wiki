@@ -34,6 +34,8 @@ If this is added to an ACE Action, the object the ping comes from can be checked
 
 The ping will not run again if it's already running once.
 
+The ping will disappear if the location object is deleted.
+
 **Example:**
 ```sqf
 [MyObject, "MyUniqueName"] call MFUNC(ping);
