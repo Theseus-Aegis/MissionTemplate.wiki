@@ -52,13 +52,20 @@ This example will give you a ping that is global, quite large and pink.
 ```sqf
 private _action = [
     QGVAR(PingMyObject),
-    "Action Display Name",
+    "Ping Muh Object",
     "",
-    {[MyObject, "MyUniqueName"] call MFUNC(ping)},
-    {!(MyObject getVariable [QMGVAR(pingInProgress), false])}
+    {
+        [MyObject, "MyUniqueName"] call MFUNC(ping);
+        MyObject setVariable [QGVAR(missionTime), CBA_missionTime, true];
+    },
+    {
+        !(MyObject getVariable [QMGVAR(pingInProgress), false]) && (CBA_missionTime - (MyObject getVariable [QGVAR(missionTime), 0]) > 30)
+    }
 ] call ACEFUNC(interact_menu,createAction);
 
-[_player, 1, ["ACE_MainActions"], _action] call ACEFUNC(interact_menu,addActionToObject);
+[_player, 1, ["ACE_SelfActions"], _action] call ACEFUNC(interact_menu,addActionToObject);
 ```
 
-This example will only run locally for the player who calls it, using the advanced example would call it globally for all players.
+This example will only run locally for the player who calls it, using the advanced example would call it globally for all players. It will also only let you use the action every 30 seconds.
+
+Each time the action is used, the time is set to the object and the action will not become available until 30 seconds have passed again. (This counts for every single player the action is available to)
