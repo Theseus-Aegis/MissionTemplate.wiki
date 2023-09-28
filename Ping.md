@@ -59,7 +59,8 @@ private _action = [
         MyObject setVariable [QGVAR(missionTime), CBA_missionTime, true];
     },
     {
-        !(MyObject getVariable [QMGVAR(pingInProgress), false]) && (CBA_missionTime - (MyObject getVariable [QGVAR(missionTime), 0]) > 30)
+        !(MyObject getVariable [QMGVAR(pingInProgress), false]) &&
+        (CBA_missionTime - (MyObject getVariable [QGVAR(missionTime), 0]) > 30)
     }
 ] call ACEFUNC(interact_menu,createAction);
 
