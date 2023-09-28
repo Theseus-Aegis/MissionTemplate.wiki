@@ -60,3 +60,5 @@ private _action = [
 
 [_player, 0, ["ACE_MainActions"], _action] call ACEFUNC(interact_menu,addActionToObject;
 ```
+
+This example will only run locally for the player who calls it, using the advanced example would call it globally for all players.
