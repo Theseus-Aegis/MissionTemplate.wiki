@@ -38,10 +38,10 @@ If this is called via an ACE action then use the first example. If it's called f
 
 Example 1:
 ```sqf
-["John James", "I hate all of you.", #FFFFFF, 3] call TAC_Mission_fnc_dialogue;
+["John James", "I hate all of you.", "#FFFFFF", 3] call TAC_Mission_fnc_dialogue;
 ```
 
 Example 2:
 ```sqf
-["John James", "I hate all of you.", #FFFFFF, 3] call TAC_Mission_fnc_dialogueLocal;
+["John James", "I hate all of you.", "#FFFFFF", 3] call TAC_Mission_fnc_dialogueLocal;
 ```
