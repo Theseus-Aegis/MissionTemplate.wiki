@@ -33,6 +33,8 @@ The mark buildings function will create a map marker that cannot be edited exact
 
 The function does have its limits, i.e curved objects will still show as blocks, hence why it's better to only run this function on buildings and walls.
 
+This function should only ever be called from the server.
+
 ## Usage with Layers
 It is significantly easier to run this using layers. (see alternate example, replace the "Test Layer" with whatever you named your layer.), when creating this layer try and ensure only buildings and walls are inside of it, even if using the filter argument it will not filter out many objects as most things inherit from `Building` (including things like fire barrels)
 
