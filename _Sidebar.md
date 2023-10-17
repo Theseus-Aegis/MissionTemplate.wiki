@@ -35,6 +35,7 @@
     - [[Switch Action]]
     - [[Teleport]]
     - [[Toggle Lights]]
+    - [[Trigger Area]]
 - **[[Helicopters]]**
 - **[[Resources]]**
 - **[[Quality Checklist]]**
