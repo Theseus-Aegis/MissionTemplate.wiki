@@ -38,6 +38,18 @@ This function should only ever be called from the server.
 ## Usage with Layers
 It is significantly easier to run this using layers. (see alternate example, replace the "Test Layer" with whatever you named your layer.), when creating this layer try and ensure only buildings and walls are inside of it, even if using the filter argument it will not filter out many objects as most things inherit from `Building` (including things like fire barrels)
 
+## Deleting the markers
+If at any point the markers created would need to be deleted, you can run this on the server to do so. (Note, this is a nuclear option, it will delete ALL markers created by this function.)
+
+```sqf
+{
+    private _string = _x select [0, 12];
+    if ((toLower _string) isEqualTo "tac_mission_") then {
+        deleteMarker _x;
+    };
+} forEach allMapMarkers;
+```
+
 Example:
 ```sqf
 [[MyObject, MyObject2]] call MFUNC(markBuildings);
