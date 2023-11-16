@@ -13,7 +13,7 @@ This page will explain the usage of the Dialogue function. Note; this does not i
  * 0: Person Speaking <STRING>
  * 1: Message <STRING>
  * 2: Colour (Hex code) <STRING> (optional - default: #FFFFFF)
- * 3: On screen time <NUMBER> (optional - default: 2)
+ * 3: Fade in Time <NUMBER> (optional - default: 1)
  *
  * Colours are:
  * White - #fffffff
