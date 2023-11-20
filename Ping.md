@@ -13,24 +13,23 @@ This page will explain the usage of the Ping function.
  *
  * Arguments:
  * 0: Location <OBJECT>
- * 1: Marker Name (must be unique unless tracking the same object) <STRING>
- * 2: Global <BOOL> (default: false)
- * 3: Max size of ping <NUMBER> (default: 60, max 120)
- * 4: Colour <STRING> (default: "ColorRed")
+ * 1: Global <BOOL> (default: false)
+ * 2: Max size of ping <NUMBER> (default: 60, max 120)
+ * 3: Colour <STRING> (default: "ColorRed")
  *
  * Return Value:
  * None
  *
  * Examples:
- * [MyObject, "UniqueName"] call MFUNC(ping)
- * [MyObject, "UniqueName", true, 70, "ColorGrey"] call MFUNC(ping)
+ * [MyObject] call MFUNC(ping)
+ * [MyObject, true, 70, "ColorGrey"] call MFUNC(ping)
  */
 ```
 
 ---
 
 ## Usage
-The ping function creates an expanding circle from a designated object, with it's own unique name. It can be ran globally or locally and the maximum dimensions of the circle can be increased up to 120. The colour of the ping can also be changed by using the list provided [here](https://community.bistudio.com/wiki/Arma_3:_CfgMarkerColors)
+The ping function creates an expanding circle from a designated object. It can be ran globally or locally and the maximum dimensions of the circle can be increased up to 120. The colour of the ping can also be changed by using the list provided [here](https://community.bistudio.com/wiki/Arma_3:_CfgMarkerColors)
 
 Each object "ping" can only run once, not multiple times. This can be checked by using `MyObject getVariable [QMGVAR(pingInProgress), false]`
 
@@ -38,12 +37,12 @@ If the object is deleted (not killed) the ping will stop immediately. Dead objec
 
 **Example:**
 ```sqf
-[MyObject, "MyUniqueName"] call MFUNC(ping);
+[MyObject] call MFUNC(ping);
 ```
 
 **Advanced Example**
 ```sqf
-[MyObject, "MyUniqueName", true, 120, "ColorPink"] call MFUNC(ping);
+[MyObject, true, 120, "ColorPink"] call MFUNC(ping);
 ```
 
 This example will give you a ping that is global, quite large and pink.
@@ -55,7 +54,7 @@ private _action = [
     "Ping Muh Object",
     "",
     {
-        [MyObject, "MyUniqueName"] call MFUNC(ping);
+        [MyObject] call MFUNC(ping);
         MyObject setVariable [QGVAR(missionTime), CBA_missionTime, true];
     },
     {
