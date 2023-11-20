@@ -33,7 +33,7 @@ This page will explain the usage of the Hunt function. It can automatically be c
 ## Usage
 This function will take a provided group or select the closest player group within a set radius and actively hunt them down until one group is dead.
 
-The defaults provided are quite performance friendly but it is still good practice to not have too many "hunter" groups at once.
+The defaults provided are quite performance friendly, but because the performance of this function doesn't scale well it is now locked to a maximum of 6 hunter groups at any one time.
 
 **Called from a trigger with a server check or `initServer.sqf`**
 
