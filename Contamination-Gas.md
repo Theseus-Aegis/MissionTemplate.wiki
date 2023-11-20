@@ -14,7 +14,7 @@ This page will explain the usage of the Contamination Gas function.
  *
  * Arguments:
  * 0: Marker <STRING>
- * 1: Colour RGBA <ARRAY> (default: [1, 1, 0, 0.06])
+ * 1: Colour RGBA <ARRAY> (default: [1, 1, 0, 0.04])
  * 2: Gas cloud size <NUMBER> (default: 1)
  *
  * Return Value:
