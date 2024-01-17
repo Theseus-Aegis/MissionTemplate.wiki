@@ -9,6 +9,7 @@
 - **[[Functions Library]]**
     - [[Base Spectator]]
     - [[Bomber]]
+    - [[Car Alarm]]
     - [[Caves]]
     - [[Collect Intel]]
     - [[Connect Battery To Defusable]]
