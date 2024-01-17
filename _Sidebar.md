@@ -22,6 +22,7 @@
     - [[Force Shooting]]
     - [[Ground Fog]]
     - [[Hunt]]
+    - [[Lock Doors]]
     - [[Mark Buildings]]
     - [[Monitor Units]]
     - [[Mortar Strike]]
