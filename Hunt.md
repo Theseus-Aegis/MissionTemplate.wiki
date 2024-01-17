@@ -8,6 +8,7 @@ This page will explain the usage of the Hunt function. It can automatically be c
  * Author: Mike
  * Has an enemy group hunt a player group.
  * If no hunted group is given it will select nearest player group within a given distance and target those.
+ * Hunt groups are capped to a maximum of 6 for performance reasons.
  *
  * Call from Trigger with (isServer) check.
  *
