@@ -40,7 +40,7 @@ Mission Example with 70 Enemies:
 
 
 Mission Examples with 150 Enemies:    
-`Est. Enemy Force: Company Sized Element`    
+`Est. Enemy Force: Company Sized Element (100-150)`    
 or    
 `Est. Enemy Force: Platoon Sized Element (32 - 50), Company Sized Element (100-150)`
 
