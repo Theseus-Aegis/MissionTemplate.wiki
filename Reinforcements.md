@@ -54,12 +54,11 @@ if (isServer) then {
     [_x, true] call MFUNC(reinforcements);
 } forEach [My_Group_One, My_Group_Two, My_Group_Three];
 
-// Unhiding Units
-if (isServer) then {
-    {
-         [_x, false] call TAC_Mission_fnc_reinforcements;
-    } forEach [My_Group_One, My_Group_Two, My_Group_Three];
-};
+// Unhiding Units (Trigger)
+if (!isServer) exitWith {};
+{
+    [_x, false] call TAC_Mission_fnc_reinforcements;
+} forEach [My_Group_One, My_Group_Two, My_Group_Three];
 ```
 
 **Staggered unhiding**    
@@ -67,24 +66,33 @@ Note: the 10/20 in the waitAndExecute function is done in seconds, and the delay
 
 While activating 1 or 2 groups will not be noticeable the more you activate at once the more noticeable it will become. i.e 5 groups of 10 men at once is noticeable. 2 groups is not. In this case the example below should **always** be used.
 
+Alternatively you can also use the [Reinforcement Waves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcement-Waves) function, it will stagger out unhiding the units every X seconds you wish. (See alternative example, will unhide all 6 groups 2 seconds apart.)    
+
+**Example:**
+
 ```sqf
-if (isServer) then {
+if (!isServer) exitWith {};
+{
+    [_x, false] call TAC_Mission_fnc_reinforcements;
+} forEach [Example_Group_1, Example_Group_2];
+
+[{
     {
         [_x, false] call TAC_Mission_fnc_reinforcements;
-    } forEach [Example_Group_1, Example_Group_2];
+    } forEach [Example_Group_3, Example_Group_4];
+}, [], 10] call CBA_fnc_waitAndExecute;
 
-    [{
-        {
-            [_x, false] call TAC_Mission_fnc_reinforcements;
-        } forEach [Example_Group_3, Example_Group_4];
-    }, [], 10] call CBA_fnc_waitAndExecute;
+[{
+    {
+        [_x, false] call TAC_Mission_fnc_reinforcements;
+    } forEach [Example_Group_5, Example_Group_6];
+}, [], 20] call CBA_fnc_waitAndExecute;
+```
 
-    [{
-        {
-            [_x, false] call TAC_Mission_fnc_reinforcements;
-        } forEach [Example_Group_5, Example_Group_6];
-    }, [], 20] call CBA_fnc_waitAndExecute;
-};
+**Alternative Example:**
+```sqf
+if (!isServer) exitWith {};
+[[Example_Group_1, Example_Group_2, Example_Group_3, Example_Group_4, Example_Group_5, Example_Group_6], 2] call TAC_Mission_fnc_reinforcementWaves;
 ```
 
 **Distance Checking**
