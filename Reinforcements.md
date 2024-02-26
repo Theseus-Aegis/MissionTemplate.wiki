@@ -49,12 +49,12 @@ if (isServer) then {
 
 **Multiple Groups**
 ```sqf
-// Hiding Units
+// Hiding Groups
 {
     [_x, true] call MFUNC(reinforcements);
 } forEach [My_Group_One, My_Group_Two, My_Group_Three];
 
-// Unhiding Units (Trigger)
+// Unhiding Groups (via Trigger)
 if (!isServer) exitWith {};
 {
     [_x, false] call TAC_Mission_fnc_reinforcements;
