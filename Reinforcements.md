@@ -41,7 +41,9 @@ When unhiding units you can also immediately have them "hunt" for players instea
 **Examples:**
 ```sqf
 [My_Group, true] call MFUNC(reinforcements); // Will hide units.
+```
 
+```sqf
 if (!isServer) exitWith {};
 [My_Group, false] call TAC_Mission_fnc_reinforcements; // Will unhide units.
 ```
