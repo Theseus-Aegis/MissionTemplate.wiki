@@ -33,7 +33,7 @@ This function will simulate stealing intel from laptops or screens by updating t
 
 The UI is linux and cannot be changed, only the filesize and download time can be altered.
 
-The second parameter of the function is the texture source. To find this open the attributes of the screen you want to use >> Object Specific >> Texture `#0`, this is the number you use otherwise you will be texturing something else.
+The second parameter of the function is the texture source. To find this open the attributes of the screen you want to use >> Object Specific >> Texture `#0`, this is the number you use otherwise you will be texturing something else. (Note: Do not use the # in the function call..)
 
 **NOTE:** This entire function was designed for use with the "Rugged Laptops", it has been tested on the following:
 - PC Set (Screen)
