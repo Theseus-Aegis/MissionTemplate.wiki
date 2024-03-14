@@ -49,17 +49,17 @@ or
 **Enemy Vehicles**    
 This is for us to know what to expect when fighting enemy vehicles.
 
-- No Armour Capabilities
+- **No Armour Capabilities**
     - Transports
     - Civilian Technicals
-- Improvised Armored Capabilities
+- **Improvised Armored Capabilities**
     - Up-Armoured Offroads
-- Light Armored Support Capabilities
+- **Light Armored Support Capabilities**
     - M-ATV
     - Fennek
     - Karatel
     - Otokar ARMA
-- Heavy Armored Support Capabilities
+- **Heavy Armored Support Capabilities**
     - Pandur
     - Namer
     - Leopard 2SG
