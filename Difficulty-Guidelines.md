@@ -51,7 +51,7 @@ This is for us to know what to expect when fighting enemy vehicles.
 
 - No Armour Capabilities (Transports and Civilian Technicals)
 - Improvised Armored Capabilities (Offroads (Armoured))
-- Light Armored Support Capabilities (Light APCs and armored transports [M-ATV, Fennek, Karatel])
+- Light Armored Support Capabilities (Light APCs and armored transports [M-ATV, Fennek, Karatel, Otokar ARMA])
 - Heavy Armored Support Capabilities (Heavy APCS [Pandur, Namer, Leopard 2SG])
 
 Mission Example with Offroads and Pandur APCs:    
