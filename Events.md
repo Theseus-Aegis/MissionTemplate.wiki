@@ -3,7 +3,7 @@
 These events are designed for when locality will be an issue, call them only on one machine using the examples provided, target event can be done on a group or unit.
 - `allowFleeing`
 ```sqf
-[QMGVAR(allowFleeing), [_hunters, 0], _hunters] call CBA_fnc_targetEvent;
+[QMGVAR(allowFleeing), [_group, 0], _group] call CBA_fnc_targetEvent;
 ```
 
 - `disableAI`
@@ -38,7 +38,7 @@ These events are designed for when locality will be an issue, call them only on 
 
 - `setCombatMode`
 ```sqf
-[QMGVAR(setCombatMode), [_hunters, "RED"], _hunters] call CBA_fnc_targetEvent;
+[QMGVAR(setCombatMode), [_group, "RED"], _group] call CBA_fnc_targetEvent;
 ```
 
 
