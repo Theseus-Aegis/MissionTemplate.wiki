@@ -28,3 +28,5 @@ Your mission should pass this quality control before you submit it for playing.
 Script commands useful for mission making.
 * [ArmaQDL](https://github.com/Theseus-Aegis/MissionTemplate/wiki/ArmaQDL)    
 How to test your missions locally in an "easy way" with a full dedicated server.
+* [Events](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Events) 
+Custom events provided in TAC Mods to handle locality issues.
