@@ -9,20 +9,22 @@ This page will explain the usage of the Respirator Effects function.
  * Specified masks protect from a contamination zone while providing HUD/Sound effects.
  * Requires a marker covering an area named for damage to take effect. Can be used for multiple marker zones.
  * Provides Burn damage on Head/Torso if inside a zone without a mask.
+ * Markers array provided will be converted into GVAR(respiratorMarkers) so it can be edited after mission start.
  *
  * Call from initPlayerLocal.sqf
  *
  * Arguments:
- * 0: Markers <ARRAY>
+ * 0: Markers <ARRAY> (default: [])
  * 1: Damage Per Tick <NUMBER> (default: 0.15)
  * 2: Damage Tick Rate <NUMBER> (default: 10)
+ * 3: Use Additional Effect <BOOL> (default: false)
  *
  * Return Value:
  * None
  *
  * Example:
- * [["MyMarker"]] call MFUNC(respiratorEffects)
- * [["MyMarker", "MyMarkerTwo"], 0.6, 5] call MFUNC(respiratorEffects)
+ * [["MyMarker1", "MyMarker2"]] call MFUNC(respiratorEffects)
+ * [["MyMarker"], 0.6, 5, true] call MFUNC(respiratorEffects)
  */
 ```
 
@@ -31,7 +33,7 @@ This page will explain the usage of the Respirator Effects function.
 ## Usage
 This function adds an overlay and sound effects when wearing gas masks from contact DLC. It only functions once the mask is equipped.
 
-This function takes an array of markers which are dangerous zones, only within these zones will you take damage without a respirator.
+This function takes an array of markers which are dangerous zones, only within these zones will you take damage without a respirator, if you only want the mask effect but no damage simply provide no marker areas to the function.
 
 This function deals Burn damage to the Head/Torso.
 
@@ -48,6 +50,8 @@ Additionally the mask sounds can be disabled by using
 ```sqf
 ace_player setVariable ["TAC_Mission_enableMaskSounds", false];
 ```
+
+The markers array can also be edited on the fly by editing `MGVAR(respiratorMarkers)`.
 
 **Call from `initPlayerLocal.sqf`**
 
