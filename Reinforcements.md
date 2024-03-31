@@ -35,7 +35,7 @@ Upon unhiding units you can add a "distance" check for nearby players, if they a
 
 **Examples:**
 ```sqf
-[My_Group, true] call MFUNC(reinforcements); // Will hide units.
+[My_Group] call MFUNC(reinforcements); // Will hide units.
 ```
 
 ```sqf
@@ -46,15 +46,11 @@ if (!isServer) exitWith {};
 **Multiple Groups**
 ```sqf
 // Hiding Groups
-{
-    [_x, true] call MFUNC(reinforcements);
-} forEach [My_Group_One, My_Group_Two, My_Group_Three];
+[[My_Group_One, My_Group_Two, My_Group_Three]] call MFUNC(reinforcements);
 
 // Unhiding Groups (via Trigger)
 if (!isServer) exitWith {};
-{
-    [_x, false] call TAC_Mission_fnc_reinforcements;
-} forEach [My_Group_One, My_Group_Two, My_Group_Three];
+[[My_Group_One, My_Group_Two, My_Group_Three], false] call TAC_Mission_fnc_reinforcements;
 ```
 
 **Staggered unhiding**    
@@ -68,20 +64,14 @@ Alternatively you can also use the [Reinforcement Waves](https://github.com/Thes
 
 ```sqf
 if (!isServer) exitWith {};
-{
-    [_x, false] call TAC_Mission_fnc_reinforcements;
-} forEach [Example_Group_1, Example_Group_2];
+[[Example_Group_1, Example_Group_2], false] call TAC_Mission_fnc_reinforcements;
 
 [{
-    {
-        [_x, false] call TAC_Mission_fnc_reinforcements;
-    } forEach [Example_Group_3, Example_Group_4];
+    [[Example_Group_3, Example_Group_4], false] call TAC_Mission_fnc_reinforcements;
 }, [], 10] call CBA_fnc_waitAndExecute;
 
 [{
-    {
-        [_x, false] call TAC_Mission_fnc_reinforcements;
-    } forEach [Example_Group_5, Example_Group_6];
+    [[Example_Group_5, Example_Group_6], false] call TAC_Mission_fnc_reinforcements;
 }, [], 20] call CBA_fnc_waitAndExecute;
 ```
 
