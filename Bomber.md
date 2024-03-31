@@ -21,8 +21,8 @@ This page will explain the usage of the Bomber function.
  * None
  *
  * Example:
- * [bomber] call MFUNC(bomber);
- * [bomber, 15, 50, 50] call MFUNC(bomber);
+ * [bomber] call MFUNC(bomber)
+ * [bomber, 15, 50, 50] call MFUNC(bomber)
  */
 ```
 
