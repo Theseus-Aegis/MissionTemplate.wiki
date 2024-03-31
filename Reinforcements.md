@@ -10,20 +10,17 @@ This page will explain the usage of the Reinforcements function.
  * Call from initServer.sqf
  *
  * Arguments:
- * 0: Group <GROUP>
- * 1: Disable <BOOL>
+ * 0: Groups <ARRAY>
+ * 1: Disable <BOOL> (default: true)
  * 2: Distance <NUMBER> (default: 0)
- * 3: Move to Nearest Player <BOOL> (default: false)
- * 4: Distance to search for player <NUMBER> (default: 1000)
  *
  * Return Value:
  * None
  *
  * Example:
- * [Test_Group_1, true] call MFUNC(reinforcements)
- * [Test_Group_1, false] call MFUNC(reinforcements)
- * [Test_Group_1, false, 50] call MFUNC(reinforcements)
- * [Test_Group_1, false, 0, true, 2000] call MFUNC(reinforcements)
+ * [[Group_1, Group_2]] call MFUNC(reinforcements)
+ * [[Group_1, Group_2], false] call MFUNC(reinforcements)
+ * [[Group_1, Group_2], false, 50] call MFUNC(reinforcements)
  */
 ```
 
@@ -33,8 +30,6 @@ This page will explain the usage of the Reinforcements function.
 This function will hide or unhide a group of units for use later, preserving behaviour, loadouts and waypoints. Will also do the same to vehicles provided a group member is inside one.
 
 Upon unhiding units you can add a "distance" check for nearby players, if they are closer than the number specified they will not be unhidden. The distance check parameter should never be used for hiding units on mission start, only unhiding them.
-
-When unhiding units you can also immediately have them "hunt" for players instead of relying on waypoints.
 
 **Call from trigger with Server check or `initServer.sqf`**
 
@@ -100,13 +95,5 @@ if (!isServer) exitWith {};
 ```sqf
 if (isServer) then {
     [Example_Group_1, false, 500] call TAC_Mission_fnc_reinforcements;
-};
-```
-
-**Hunting**    
-This codeblock will "look" for players within a 1000m radius and hunt the nearest ones.
-```sqf
-if (isServer) then {
-    [Example_Group_1, false, 100, true, 2000] call TAC_Mission_fnc_reinforcements;
 };
 ```
