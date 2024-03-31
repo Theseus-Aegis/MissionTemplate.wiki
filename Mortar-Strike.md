@@ -6,48 +6,41 @@ This page will explain the usage of the Mortar Strike function.
 ```sqf
 /*
  * Author: Mike, Jonpas
- * Orders mortars to fire on an area.
- * If amount fired is 0 the amount is randomly selected between 1-8
- * Markers must be either Area Markers (Ellipse or Rectangle)
- * Marker array can be set in init.sqf (See Example 2)
- * Marker array is randomly selected but all rounds fire on the same marker.
- * Ammo types are listed as HE (0), Smoke (1), Ilumination (2)
- * Barrage will have mortars select a new target for every round fired.
- * 1 Barrage will fire all shells at 1 target.
- * Using this script requires "force ace_mk6mortar_useAmmoHandling = false;" in cba_settings.sqf
- * This function also covers the use of D30 Artillery.
+ * Orders mortars to fire on an area. Each round will be fired at a different point on a random marker provided.
+ * If amount is 0 then it will choose randomly between 1-8.
+ * Ammo types are: HE (0), Smoke (1), Illumination (2)
+ * This function also covers the CUP D30 Artillery.
  *
+ * Call on the server.
  *
  * Arguments:
  * 0: Mortar <OBJECT>
  * 1: Marker Array <ARRAY>
- * 2: Amount <NUMBER>
+ * 2: Rounds to fire <NUMBER>
  * 3: Ammo Type <NUMBER>
- * 4: Barrages <NUMBER>
  *
  * Return Value:
- * None
+ * 0: ETA (seconds) <NUMBER>
+ * 1: Amount <NUMBER>
  *
  * Examples:
- * [Mortar1, ["Marker1", "Marker2"], 0, 0, 2] call MFUNC(mortarStrike)
- * [Mortar1, tac_MarkerArray, 0, 0, 1] call MFUNC(mortarStrike)
+ * [My_Mortar, ["My_Marker", "My_Marker_1"], 5, 0] call MFUNC(mortarStrike)
+ * [My_Mortar, GVAR(markerArray)] call MFUNC(mortarStrike)
  */
 ```
 
 ---
 
 ## Usage
-This function is designed for usage with the standard vanilla Mortar. It won't work with any others.
+This function is designed for usage with the standard vanilla Mortar or the CUP D30 Artillery.
 
-It takes the area of preplaced marker(s) and gets positions based on the outside of the radius. If you use 1 barrage for 10 shells all shells will land at the same point, if you want different landing zones you would do 1 barrage per shell.
+It takes the area of preplaced marker(s) and will randomly select a position within the area, each shot will choose a different location to target.
 
 For amount of rounds fired if you enter 0 it will randomly select an amount from 1-8.
 
 It can also fire HE, Smoke and Illumination rounds. By default it will fire HE.
 
-The amount of barrages must be 1 or more, 0 will not fire.
-
-**Called globally from a trigger.**
+**Call only on the server**
 
 **Example:**
 ```sqf
@@ -56,5 +49,5 @@ The amount of barrages must be 1 or more, 0 will not fire.
 
 **Example without defaults and multiple positions**
 ```sqf
-[My_Mortar, ["MyMarker", "MyMarker2"], 0, 0, 2] call TAC_Mission_fnc_mortarStrike;
+[My_Mortar, ["MyMarker", "MyMarker2"], 5, 0] call TAC_Mission_fnc_mortarStrike;
 ```
