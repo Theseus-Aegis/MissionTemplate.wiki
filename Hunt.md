@@ -1,4 +1,4 @@
-This page will explain the usage of the Hunt function. It can automatically be called from the Reinforcements function too.
+This page will explain the usage of the Hunt function.
 
 
 ---
@@ -10,11 +10,11 @@ This page will explain the usage of the Hunt function. It can automatically be c
  * If no hunted group is given it will select nearest player group within a given distance and target those.
  * Hunt groups are capped to a maximum of 6 for performance reasons.
  *
- * Call from Trigger with (isServer) check.
+ * Call on the server.
  *
  * Arguments
  * 0: Hunter Group <GROUP>
- * 1: Waypoint Refresh <NUMBER> (Optional - Default: 5)
+ * 1: Waypoint Refresh <NUMBER> (Optional - Default: 10)
  * 2: Hunted Group <GROUP> (Optional - Default grpNull)
  * 2: Search Distance <NUMBER> (Optional - Default 1000)
  *
