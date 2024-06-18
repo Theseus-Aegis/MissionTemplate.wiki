@@ -33,6 +33,7 @@
     - [[Reinforcement Waves]]
     - [[Respirator Effects]]
     - [[Set Sleeping]]
+    - [[Sound Source]]
     - [[Surrender]]
     - [[Switch Action]]
     - [[Teleport]]
