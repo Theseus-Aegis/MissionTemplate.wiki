@@ -22,6 +22,14 @@ This page will guide you on making missions for Theseus.
 </details>
 
 <details>
+<summary><h4>VIP Missions</h4></summary>
+
+- These are missions which utilise the persistent gear system while playing as Theseus, while others play as enemy forces and someone plays the VIP as Independent or Civilian.    
+
+- Naming Convention: `tac_vip_MissionName`
+</details>
+
+<details>
 <summary><h4>Non-Contract Missions</h4></summary>
 
 - These are missions which are not using persistence.
