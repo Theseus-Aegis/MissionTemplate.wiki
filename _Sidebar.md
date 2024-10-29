@@ -10,6 +10,7 @@
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Car Alarm]]
+    - [[Chemical Detector]]
     - [[Collect Intel]]
     - [[Connect Battery To Defusable]]
     - [[Contamination Gas]]
