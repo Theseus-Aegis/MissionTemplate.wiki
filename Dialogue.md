@@ -27,7 +27,7 @@ This page will explain the usage of the Dialogue function. Note; this does not i
  * None
  *
  * Example:
- * ["John James", "I hate all of you.", "#fffffff", 3] call MFUNC(dialogue)
+ * ["John James", "I hate all of you."] call MFUNC(dialogue)
  */
 ```
 
