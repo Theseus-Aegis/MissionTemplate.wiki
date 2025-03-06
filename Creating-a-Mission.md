@@ -81,6 +81,11 @@ This page will guide you on making missions for Theseus.
 
 ---
 
+## **Before you start**
+Ensure you read what's on the [quality checklist](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Quality-Checklist) to prevent having to rework your mission.
+
+---
+
 ## **Basic Information**
 Any mission will require it's basic information which is located inside `script_component.hpp` (Previously located in `description.ext` before v4.0.0)
 
