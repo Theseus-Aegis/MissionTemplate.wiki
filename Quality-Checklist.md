@@ -86,6 +86,12 @@ If specific slots require a specific DLC simply add it to the role description: 
 
 ---
 
+## **Editor init fields**
+
+No mission should utilise editor init fields, they run each time a player connects and will result in unwanted behaviour. Plus there are functions for everything and it makes reviewing it much easier.
+
+---
+
 ### **Limited-Slot Non-Contracts**
 
 If your mission is designed based around a small team and **the current mission master has allowed it**, you must navigate to `description.ext`
