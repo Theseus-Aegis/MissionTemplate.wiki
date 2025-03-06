@@ -88,7 +88,7 @@ If specific slots require a specific DLC simply add it to the role description: 
 
 ## **Editor init fields**
 
-No mission should utilise editor init fields, they run each time a player connects and will result in unwanted behaviour. Plus there are functions for everything and it makes reviewing it much easier.
+No mission should utilise editor init fields, they run each time a player connects and will result in unwanted behaviour. Plus there are functions for everything and it makes reviewing it much easier. The autotest will also snitch on you for doing this.
 
 ---
 
