@@ -7,6 +7,7 @@
 - **[[Contract Missions]]**
 - **[[Difficulty Guidelines]]**
 - **[[Functions Library]]**
+    - [[Ambient Effects]]
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Car Alarm]]
