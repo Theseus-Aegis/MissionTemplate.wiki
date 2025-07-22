@@ -24,6 +24,7 @@
     - [[Force Shooting]]
     - [[Ground Fog]]
     - [[Hunt]]
+    - [[In Area]]
     - [[Lock Doors]]
     - [[Mark Buildings]]
     - [[Monitor Units]]
