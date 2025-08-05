@@ -1,4 +1,4 @@
-This page will explain the usage of the Bomber function.
+This page will explain the usage of the Ambient Effects function.
 
 
 ---
