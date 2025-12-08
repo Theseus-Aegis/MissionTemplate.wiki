@@ -5,6 +5,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad18.png]]
 
+---
 
 ### Night
 
@@ -13,6 +14,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad19.png]]
 
+---
 
 ### NVG
 
@@ -21,6 +23,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad20.png]]
 
+---
 
 ### Clear
 
@@ -29,6 +32,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad28.png]]
 
+---
 
 ### Fog
 
@@ -37,6 +41,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad29.png]]
 
+---
 
 ### Overcast
 
@@ -45,6 +50,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad30.png]]
 
+---
 
 ### Rain
 
@@ -53,6 +59,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad31.png]]
 
+---
 
 ### Storm
 

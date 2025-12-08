@@ -5,6 +5,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad1.png]]
 
+---
 
 ### Airport
 
@@ -13,6 +14,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad21.png]]
 
+---
 
 ### Industrial
 
@@ -21,6 +23,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad22.png]]
 
+---
 
 ### Mediterranean
 
@@ -29,6 +32,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad23.png]]
 
+---
 
 ### Middle East
 
@@ -37,6 +41,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad24.png]]
 
+---
 
 ### Middle East (Modern)
 
@@ -45,6 +50,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad25.png]]
 
+---
 
 ### Seaport
 
@@ -53,6 +59,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad26.png]]
 
+---
 
 ### Tropical
 

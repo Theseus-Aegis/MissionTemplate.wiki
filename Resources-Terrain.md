@@ -5,6 +5,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad10.png]]
 
+---
 
 ### Coast
 
@@ -13,6 +14,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad11.png]]
 
+---
 
 ### Desert
 
@@ -21,6 +23,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad12.png]]
 
+---
 
 ### Highland
 
@@ -29,6 +32,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad13.png]]
 
+---
 
 ### Mediterranean
 
@@ -37,6 +41,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad14.png]]
 
+---
 
 ### Snow
 
@@ -45,6 +50,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad15.png]]
 
+---
 
 ### Tropical
 
@@ -53,6 +59,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad16.png]]
 
+---
 
 ### Woodland
 
@@ -61,6 +68,7 @@
 
 [[/Images/TACResources/previews/missionloads/MissionLoad17.png]]
 
+---
 
 ### Underground
 
