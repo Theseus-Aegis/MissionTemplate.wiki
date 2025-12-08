@@ -6,6 +6,7 @@
 - **[[Creating A Mission]]**
 - **[[Contract Missions]]**
 - **[[Difficulty Guidelines]]**
+- **[[Events]]**
 - **[[Functions Library]]**
     - [[Ambient Effects]]
     - [[Base Spectator]]
