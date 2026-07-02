@@ -31,9 +31,7 @@ This page will explain the usage of the Bomber function.
 ## Usage
 This function will actively turn any unit (armed or otherwise) into a suicide bomber. It will add a suicide vest to the unit.
 
-When calling this function the default values are considered fair and optimal. Deviating from these will probably result in either unfair or strange behaviour.
-
-Bombers that are killed will explode immediately, ones knocked unconscious will be killed by the function itself and will explode at a random point in the next 5 minutes.
+It will pick a random player within its radius, begin screaming and start running at them. If it dies it explodes, if it goes unconscious it explodes, if it reaches its detonation radius to its target, it explodes!
 
 **Called from initServer.sqf**
 
