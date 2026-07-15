@@ -21,6 +21,7 @@ This is for us to understand if EOD is required and what kind of EOD, contracts 
 - EOD Bot
 - Defusal Kit
 - EOD Bot + Defusal Kit
+- IEDD Notebook
 
 Mission Example with mines indoors and outdoors:    
 `EOD Required: EOD Bot + Defusal Kit`
