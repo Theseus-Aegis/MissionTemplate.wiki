@@ -9,6 +9,8 @@
 - **[[Events]]**
 - **[[Functions Library]]**
     - [[Ambient Effects]]
+    - [[Battlefield Memorial]]
+    - [[Blacklist Headless]]
     - [[Base Spectator]]
     - [[Bomber]]
     - [[Car Alarm]]
