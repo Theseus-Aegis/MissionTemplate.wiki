@@ -17,6 +17,7 @@
     - [[Connect Battery To Defusable]]
     - [[Contamination Gas]]
     - [[Count Alive]]
+    - [[Degraded Vehicle]]
     - [[Dialogue]]
     - [[Disable AI]]
     - [[Download Intel]]
