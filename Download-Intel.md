@@ -46,7 +46,7 @@ The second parameter of the function is the texture source. To find this open th
 It was tested on dual-screen objects, they aren't big enough and should not be used.
 
 ### Available variables
-There are variables available during the progress of the download.
+There are variables available during the progress of the download. (Events are also available)
 - `_myObject getVariable ["tac_mission_downloadIntel_complete", false];` (Global: [BOOL])
 - `_myObject getVariable ["tac_mission_downloadIntel_active", false];` (Global: [BOOL])
 - `_myObject getVariable ["tac_mission_downloadIntel_stage", -1];` (Server only: [NUMBER])
@@ -74,7 +74,7 @@ The parameters are:
 - 2: Filesize (Number shown in GB)
 - 3: Download Time (Time to download in seconds)
 
-Events (Only available to the server):
+### Events (Only available to the server):
 
 Started Event has the intel object and the player who started it.
 ```sqf
