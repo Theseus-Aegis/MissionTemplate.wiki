@@ -31,6 +31,7 @@
     - [[Mark Buildings]]
     - [[Monitor Units]]
     - [[Mortar Strike]]
+    - [[Paradrop]]
     - [[Ping]]
     - [[Players]]
     - [[Reaction]]
