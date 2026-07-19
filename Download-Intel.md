@@ -73,3 +73,26 @@ The parameters are:
 - 1: TextureSource (See above for information)
 - 2: Filesize (Number shown in GB)
 - 3: Download Time (Time to download in seconds)
+
+Events:
+
+Started Event has the intel object and the player who started it.
+```sqf
+["tac_mission_downloadIntel_started", {
+    params ["_object", "_player"];
+}] call CBA_fnc_addEventHandler;
+```
+
+Stage Increase has the intel object and the stage it's at (0-10)
+```sqf
+["tac_mission_downloadIntel_stageIncrease", {
+    params ["_object", "_stage"];
+}] call CBA_fnc_addEventHandler;
+```
+
+Completed only has the intel object.
+```sqf
+["tac_mission_downloadIntel_completed", {
+    params ["_object"];
+}] call CBA_fnc_addEventHandler;
+```
