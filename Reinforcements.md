@@ -54,4 +54,4 @@ if (!isServer) exitWith {};
 ```
 
 **Staggered unhiding**    
-For staggered unhiding see the [ReinforcementWaves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcement-Waves) function.
+For staggered unhiding see the [Reinforcement Waves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcement-Waves) function.
