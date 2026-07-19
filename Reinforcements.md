@@ -46,11 +46,11 @@ if (!isServer) exitWith {};
 **Multiple Groups**
 ```sqf
 // Hiding Groups
-[[My_Group_One, My_Group_Two, My_Group_Three]] call MFUNC(reinforcements);
+[[My_Group_One, My_Group_Two]] call MFUNC(reinforcements);
 
 // Unhiding Groups (via Trigger)
 if (!isServer) exitWith {};
-[[My_Group_One, My_Group_Two, My_Group_Three], false] call TAC_Mission_fnc_reinforcements;
+[[My_Group_One, My_Group_Two], false] call TAC_Mission_fnc_reinforcements;
 ```
 
 **Staggered unhiding**    
