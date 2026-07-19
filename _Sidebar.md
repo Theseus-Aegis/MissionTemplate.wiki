@@ -26,6 +26,7 @@
     - [[Ground Fog]]
     - [[Hunt]]
     - [[In Area]]
+    - [[In Area All]]
     - [[Lock Doors]]
     - [[Mark Buildings]]
     - [[Monitor Units]]
