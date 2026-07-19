@@ -1,4 +1,4 @@
-This page will explain the usage of the Ambient Effects function.
+This page will explain the usage of the in Area All function.
 
 
 ---
