@@ -17,6 +17,7 @@
     - [[Connect Battery To Defusable]]
     - [[Contamination Gas]]
     - [[Count Alive]]
+    - [[Debug Trigger Area]]
     - [[Degraded Vehicle]]
     - [[Dialogue]]
     - [[Disable AI]]
