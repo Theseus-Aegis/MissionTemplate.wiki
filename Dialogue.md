@@ -34,7 +34,9 @@ This page will explain the usage of the Dialogue function. Note; this does not i
 ## Usage
 This function will display text on-screen to mimick speech. It requires a speaker and speech with optional colour and how long it remains on screen. Colour schemes are listed above as hex codes.
 
-If this is called via an ACE action then use the first example. If it's called from a trigger globally use the second example.
+If this is designed to be global it needs to be called only on 1 machine, I.e; ACE Action or Server only check.
+
+If it's designed to only show for certain people, use the second example. I.e; Within a trigger.
 
 Example 1:
 ```sqf
