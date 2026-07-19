@@ -27,6 +27,7 @@
     - [[Hunt]]
     - [[In Area]]
     - [[In Area All]]
+    - [[Leaflet]]
     - [[Lock Doors]]
     - [[Mark Buildings]]
     - [[Monitor Units]]
