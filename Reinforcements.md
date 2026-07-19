@@ -29,7 +29,7 @@ This page will explain the usage of the Reinforcements function.
 ## Usage
 This function will hide or unhide a group of units for use later, preserving behaviour, loadouts and waypoints. Will also do the same to vehicles provided a group member is inside one.
 
-Upon unhiding units you can add a "distance" check for nearby players, if they are closer than the number specified they will not be unhidden. The distance check parameter should never be used for hiding units on mission start, only unhiding them.
+Reinforcements has a failsafe for unhiding more than 2 groups at once as this causes lagspikes/desync. This will simply pass your groups to `reinforcementWaves` with a 1.5s delay per group.
 
 **Call from trigger with Server check or `initServer.sqf`**
 
@@ -54,36 +54,4 @@ if (!isServer) exitWith {};
 ```
 
 **Staggered unhiding**    
-Note: the 10/20 in the waitAndExecute function is done in seconds, and the delay is from when the trigger is activated, not the last thing that ran.
-
-While activating 1 or 2 groups will not be noticeable the more you activate at once the more noticeable it will become. i.e 5 groups of 10 men at once is noticeable. 2 groups is not. In this case the example below should **always** be used.
-
-Alternatively you can also use the [Reinforcement Waves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcement-Waves) function, it will stagger out unhiding the units every X seconds you wish. (See alternative example, will unhide all 6 groups 2 seconds apart.)    
-
-**Example:**
-
-```sqf
-if (!isServer) exitWith {};
-[[Example_Group_1, Example_Group_2], false] call TAC_Mission_fnc_reinforcements;
-
-[{
-    [[Example_Group_3, Example_Group_4], false] call TAC_Mission_fnc_reinforcements;
-}, [], 10] call CBA_fnc_waitAndExecute;
-
-[{
-    [[Example_Group_5, Example_Group_6], false] call TAC_Mission_fnc_reinforcements;
-}, [], 20] call CBA_fnc_waitAndExecute;
-```
-
-**Alternative Example:**
-```sqf
-if (!isServer) exitWith {};
-[[Example_Group_1, Example_Group_2, Example_Group_3, Example_Group_4, Example_Group_5, Example_Group_6], 2] call TAC_Mission_fnc_reinforcementWaves;
-```
-
-**Distance Checking**
-```sqf
-if (isServer) then {
-    [Example_Group_1, false, 500] call TAC_Mission_fnc_reinforcements;
-};
-```
+For staggered unhiding see the [ReinforcementWaves](https://github.com/Theseus-Aegis/MissionTemplate/wiki/Reinforcement-Waves) function.
