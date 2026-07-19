@@ -74,7 +74,7 @@ The parameters are:
 - 2: Filesize (Number shown in GB)
 - 3: Download Time (Time to download in seconds)
 
-Events:
+Events (Only available to the server):
 
 Started Event has the intel object and the player who started it.
 ```sqf
