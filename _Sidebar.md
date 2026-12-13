@@ -9,6 +9,7 @@
 - **[[Events]]**
 - **[[Functions Library]]**
     - [[Ambient Effects]]
+    - [[Artillery]]
     - [[Battlefield Memorial]]
     - [[Blacklist Headless]]
     - [[Base Spectator]]
@@ -27,6 +28,7 @@
     - [[Earthquake]]
     - [[Enable AI]]
     - [[Force Shooting]]
+    - [[Garrison]]
     - [[Ground Fog]]
     - [[Hunt]]
     - [[In Area]]
